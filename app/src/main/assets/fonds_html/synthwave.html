@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Synthwave</title>
+<meta name="ecran-option" content="ciel1 | couleur | Haut du ciel | #12002e">
+<meta name="ecran-option" content="ciel2 | couleur | Horizon | #ff2e88">
+<meta name="ecran-option" content="soleil | couleur | Soleil | #ffd23f">
+<meta name="ecran-option" content="grille | couleur | Grille | #22e6ff">
+<meta name="ecran-option" content="vitesse | curseur | Vitesse | 1 | 0 | 4">
+<meta name="ecran-option" content="heure | interrupteur | Afficher l'heure | oui">
+<style>
+  html, body { height: 100%; overflow: hidden; background: #000; }
+  .ciel { position: absolute; inset: 0 0 42% 0; background: linear-gradient(var(--ciel1), var(--ciel2)); overflow: hidden; }
+  .soleil { position: absolute; left: 50%; bottom: -13vh; width: 62vh; height: 62vh; margin-left: calc(-31vh + var(--marge-gauche, 0px) / 2); border-radius: 50%;
+    background: linear-gradient(var(--soleil) 30%, var(--ciel2)); -webkit-mask: repeating-linear-gradient(#000 0 5vh, #000 5vh 6vh, transparent 6vh 7.4vh); }
+  .sol { position: absolute; inset: 58% 0 0 0; width: 100%; height: 42%; background: #07010f; border-top: 1.5px solid var(--grille); box-shadow: 0 0 5vh var(--grille); }
+  #h { position: absolute; left: var(--marge-gauche, 0px); right: 0; top: 9%; text-align: center; font: italic 800 17vw/1 sans-serif; color: #fff; letter-spacing: -.02em; text-shadow: 0 0 .22em var(--ciel2), 0 .05em 0 var(--grille); }
+</style>
+</head>
+<body>
+<div class="ciel"><div class="soleil"></div></div><canvas class="sol" id="p"></canvas><div id="h"></div>
+<script>
+  const p = document.getElementById('p'), x = p.getContext('2d'), h = document.getElementById('h');
+  let L, H, avant = 0, pos = 0;
+  function taille() { const r = Math.min(devicePixelRatio || 1, 3); L = innerWidth; H = innerHeight * .42; p.width = L * r; p.height = H * r; x.setTransform(r, 0, 0, r, 0, 0); }
+  taille(); addEventListener('resize', taille);
+  function image(t) {
+    const dt = Math.min(100, t - avant); avant = t;
+    pos = (pos + dt * .0007 * ecran.options.vitesse) % 1;
+    const cx = L / 2 + ((ecran.marges && ecran.marges.gauche) || 0) / 2;
+    x.clearRect(0, 0, L, H); x.strokeStyle = ecran.options.grille; x.lineWidth = 1.3;
+    for (let i = -14; i <= 14; i++) { x.globalAlpha = .75; x.beginPath(); x.moveTo(cx + i * L * .035, 0); x.lineTo(cx + i * L * .26, H); x.stroke(); }
+    for (let i = 0; i < 14; i++) { const z = 14 - i - pos, y = H * 1.0 / Math.max(z, .01); if (y > H * 1.05) continue; x.globalAlpha = Math.min(1, .25 + y / H); x.beginPath(); x.moveTo(0, y); x.lineTo(L, y); x.stroke(); }
+    requestAnimationFrame(image);
+  }
+  requestAnimationFrame(image);
+  function maj() { h.textContent = ecran.options.heure ? new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }) : ''; }
+  maj(); setInterval(maj, 1000); addEventListener('ecran', maj);
+</script>
+</body>
+</html>

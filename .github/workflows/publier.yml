@@ -1,0 +1,56 @@
+# Publie un APK signé quand un tag de version est envoyé, par exemple v0.8.0.
+# Secrets nécessaires : ANDROID_RELEASE_KEYSTORE (clé en base64) et ANDROID_RELEASE_PASSWORD.
+name: Publier une version
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  compiler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier que le tag correspond à la version de l'app
+        run: |
+          version=$(sed -n 's/.*versionName = "\(.*\)"/\1/p' app/build.gradle.kts)
+          if [[ "$GITHUB_REF_NAME" != "v$version" ]]; then
+            echo "::error::Le tag $GITHUB_REF_NAME ne correspond pas à la version $version de app/build.gradle.kts"
+            exit 1
+          fi
+      - uses: ./.github/actions/android-toolchain
+      - run: bash ./gradlew --no-daemon :app:testDebugUnitTest :app:assembleRelease
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apk-non-signe
+          path: app/build/outputs/apk/release/app-release-unsigned.apk
+          retention-days: 1
+          if-no-files-found: error
+
+  publier:
+    needs: compiler
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: apk-non-signe
+          path: ${{ runner.temp }}/apk
+      - name: Préparer les outils Android
+        run: |
+          if [[ ! -x "$ANDROID_HOME/build-tools/36.0.0/apksigner" ]]; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;36.0.0"
+          fi
+      - name: Signer
+        env:
+          ANDROID_RELEASE_KEYSTORE: ${{ secrets.ANDROID_RELEASE_KEYSTORE }}
+          ANDROID_RELEASE_PASSWORD: ${{ secrets.ANDROID_RELEASE_PASSWORD }}
+        run: bash .github/scripts/sign-apk.sh "$RUNNER_TEMP/apk/app-release-unsigned.apk" "$RUNNER_TEMP/TennoDuo.apk"
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" "$RUNNER_TEMP/TennoDuo.apk" --verify-tag --title "TennoDuo ${GITHUB_REF_NAME#v}" --generate-notes

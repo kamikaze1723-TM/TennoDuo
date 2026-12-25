@@ -1,0 +1,4 @@
+<resources>
+    <string name="lock_admin_name">TennoDuo : verrouillage d’écran</string>
+    <string name="lock_admin_description">Permet à l’action « Verrouiller l’appareil de façon sécurisée » de verrouiller votre écran.</string>
+</resources>

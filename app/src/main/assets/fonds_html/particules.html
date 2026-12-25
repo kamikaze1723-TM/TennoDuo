@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Particules</title>
+<meta name="ecran-option" content="point | couleur | Points | #ffffff">
+<meta name="ecran-option" content="lien | couleur | Liaisons | #ff7a45">
+<meta name="ecran-option" content="fond1 | couleur | Fond, en haut | #1b1035">
+<meta name="ecran-option" content="fond2 | couleur | Fond, en bas | #05020f">
+<meta name="ecran-option" content="nombre | curseur | Nombre de points | 55 | 10 | 140">
+<meta name="ecran-option" content="vitesse | curseur | Vitesse | 1 | 0 | 4">
+<meta name="ecran-option" content="doigt | choix | Au toucher | Attirer | Attirer, Repousser">
+<style>
+  html, body { height: 100%; overflow: hidden; background: linear-gradient(var(--fond1), var(--fond2)); touch-action: none; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+  const c = document.getElementById('c'), x = c.getContext('2d');
+  let L, H, pts = [], doigt = null;
+  function taille() { const r = Math.min(devicePixelRatio || 1, 3); L = innerWidth; H = innerHeight; c.width = L * r; c.height = H * r; x.setTransform(r, 0, 0, r, 0, 0); }
+  taille(); addEventListener('resize', taille);
+  const nouveau = () => ({ x: Math.random() * L, y: Math.random() * H, a: Math.random() * 6.28, vx: 0, vy: 0 });
+  addEventListener('pointerdown', e => doigt = e); addEventListener('pointermove', e => { if (doigt) doigt = e; });
+  addEventListener('pointerup', () => doigt = null); addEventListener('pointercancel', () => doigt = null);
+  function image() {
+    const o = ecran.options, n = Math.round(o.nombre), portee = 62;
+    while (pts.length < n) pts.push(nouveau()); pts.length = n;
+    x.clearRect(0, 0, L, H);
+    for (const p of pts) {
+      if (doigt) {
+        const dx = doigt.clientX - p.x, dy = doigt.clientY - p.y, d = Math.hypot(dx, dy) + 1;
+        const f = (o.doigt === 'Repousser' ? -1 : 1) * Math.min(.5, 14 / d); p.vx += dx / d * f; p.vy += dy / d * f;
+      }
+      p.vx *= .94; p.vy *= .94;
+      p.x += Math.cos(p.a) * .35 * o.vitesse + p.vx; p.y += Math.sin(p.a) * .35 * o.vitesse + p.vy;
+      if (p.x < 0) p.x += L; if (p.x > L) p.x -= L; if (p.y < 0) p.y += H; if (p.y > H) p.y -= H;
+    }
+    x.strokeStyle = o.lien; x.lineWidth = .9;
+    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+      const d = Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y);
+      if (d < portee) { x.globalAlpha = 1 - d / portee; x.beginPath(); x.moveTo(pts[i].x, pts[i].y); x.lineTo(pts[j].x, pts[j].y); x.stroke(); }
+    }
+    x.globalAlpha = 1; x.fillStyle = o.point;
+    for (const p of pts) { x.beginPath(); x.arc(p.x, p.y, 1.7, 0, 6.29); x.fill(); }
+    requestAnimationFrame(image);
+  }
+  requestAnimationFrame(image);
+</script>
+</body>
+</html>

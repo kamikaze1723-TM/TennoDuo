@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Aurore</title>
+<meta name="ecran-option" content="couleur1 | couleur | Première couleur | #1de9b6">
+<meta name="ecran-option" content="couleur2 | couleur | Deuxième couleur | #7c4dff">
+<meta name="ecran-option" content="couleur3 | couleur | Troisième couleur | #ff4f9a">
+<meta name="ecran-option" content="vitesse | curseur | Vitesse | 1 | 0.2 | 3">
+<meta name="ecran-option" content="horloge | interrupteur | Afficher l'horloge | oui">
+<meta name="ecran-option" content="mot | texte | Texte sous l'heure | ">
+<style>
+  html, body { height: 100%; overflow: hidden; background: #05060f; color: #fff; }
+  .voile { position: absolute; inset: -40%; filter: blur(38px); mix-blend-mode: screen; }
+  .voile i { position: absolute; width: 62%; height: 46%; border-radius: 50%; opacity: .62; animation: derive calc(16s / var(--vitesse, 1)) ease-in-out infinite alternate; }
+  .voile i:nth-child(1) { left: 6%; top: 22%; background: var(--couleur1); }
+  .voile i:nth-child(2) { left: 38%; top: 34%; background: var(--couleur2); animation-duration: calc(21s / var(--vitesse, 1)); animation-direction: alternate-reverse; }
+  .voile i:nth-child(3) { left: 24%; top: 50%; background: var(--couleur3); animation-duration: calc(27s / var(--vitesse, 1)); }
+  @keyframes derive { from { transform: translate(-16%, -10%) rotate(-14deg) scale(1.1, .7); } to { transform: translate(18%, 12%) rotate(16deg) scale(.85, 1.2); } }
+  main { position: absolute; inset: 0; left: var(--marge-gauche, 0px); display: grid; place-content: center; text-align: center; font-family: sans-serif-thin, "Roboto", sans-serif; }
+  #h { font-size: 24vw; line-height: .95; font-weight: 200; letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+  #d { font: 500 4.6vw/1.4 sans-serif; opacity: .86; }
+</style>
+</head>
+<body>
+<div class="voile"><i></i><i></i><i></i></div>
+<main><div id="h"></div><div id="d"></div></main>
+<script>
+  const h = document.getElementById('h'), d = document.getElementById('d');
+  function maj() {
+    const t = new Date(), o = ecran.options;
+    document.querySelector('main').style.display = o.horloge ? '' : 'none';
+    h.textContent = t.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+    d.textContent = o.mot || t.toLocaleDateString(navigator.language, { weekday: 'long', day: 'numeric', month: 'long' });
+  }
+  maj(); setInterval(maj, 1000); addEventListener('ecran', maj);
+</script>
+</body>
+</html>

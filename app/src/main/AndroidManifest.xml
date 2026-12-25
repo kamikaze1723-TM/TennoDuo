@@ -1,0 +1,276 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+    <queries>
+        <package android:name="com.android.settings" />
+        <package android:name="moe.shizuku.privileged.api" />
+        <package android:name="io.github.sds100.keymapper" />
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <intent><action android:name="android.intent.action.CREATE_SHORTCUT" /></intent>
+        <intent><action android:name="android.service.quicksettings.action.QS_TILE" /></intent>
+        <intent><action android:name="android.media.action.STILL_IMAGE_CAMERA" /></intent>
+        <intent><action android:name="android.media.action.STILL_IMAGE_CAMERA_SECURE" /></intent>
+        <intent><action android:name="android.settings.SETTINGS" /></intent>
+        <intent><action android:name="android.settings.WIFI_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.BLUETOOTH_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.DISPLAY_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.SOUND_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.ACCESSIBILITY_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.APPLICATION_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.LOCATION_SOURCE_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.NFC_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.SECURITY_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.BATTERY_SAVER_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.INTERNAL_STORAGE_SETTINGS" /></intent>
+        <intent><action android:name="android.settings.WIRELESS_SETTINGS" /></intent>
+    </queries>
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <application
+        android:name=".RemapperApplication"
+        android:allowBackup="false"
+        android:networkSecurityConfig="@xml/request_network_security"
+        android:fullBackupContent="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.Remapper"
+        android:localeConfig="@xml/locales_config"
+        android:supportsRtl="true">
+        <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.rear-pins"
+            android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/rear_pin_paths" />
+        </provider>
+        <activity android:name=".backscreen.dashboard.PinActivity" android:exported="true" android:label="@string/pin_label">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="image/*" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <receiver android:name=".UpdateResultReceiver" android:exported="false" />
+        <!--
+            Xiaomi's opt-in for showing activities on the rear display (found in the open source
+            MiRearScreenSwitcher app). Lets RearHostActivity be launched straight there.
+        -->
+        <meta-data
+            android:name="miui.rear.policy"
+            android:value="1" />
+
+        <activity
+            android:name=".backscreen.RearScreenActivity"
+            android:enabled="@bool/rear_screen_supported"
+            android:exported="false"
+            android:theme="@style/Theme.Remapper.Rear" />
+
+        <!--
+            The app's tiles and its notification open it through this private name, which no
+            other app can use; MainActivity acts on what they ask only when it comes this way
+            (see LaunchCommand).
+        -->
+        <activity-alias
+            android:name=".backscreen.CommandLaunch"
+            android:enabled="@bool/rear_screen_supported"
+            android:exported="false"
+            android:targetActivity=".backscreen.RearScreenActivity" />
+
+        <!--
+            Exported only so the Shizuku shell process can launch it: the shell can't start an
+            activity that isn't. On either screen it closes itself at once unless it carries the
+            token this app's service gave that launch, and the main screen only ever sees it
+            on its way to the back screen.
+        -->
+        <activity
+            android:name=".backscreen.rear.RearHostActivity"
+            android:enabled="@bool/rear_screen_supported"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:taskAffinity="${applicationId}.backscreen.rear"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen">
+            <!--
+                HyperOS reads this as an integer: 1 allows launching straight onto the rear
+                display, but only while the phone is unlocked (when locked it only allows its
+                own built-in list of apps). KeeperService falls back to launch-and-move then.
+            -->
+            <meta-data
+                android:name="miui.rear.policy"
+                android:value="1" />
+        </activity>
+
+        <service
+            android:name=".backscreen.core.KeeperService"
+            android:enabled="@bool/rear_screen_supported"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Shows a user-chosen image, a clock and a charging animation on the phone's rear display, and moves the app in use there and back when the user asks" />
+        </service>
+
+        <!--
+            Notifications on the back screen. Reads new notifications only once you allow
+            Notification access (one tap through Shizuku, or in Settings), and only while that
+            section is on. Nothing is stored or sent anywhere. It asks for notifications that
+            alert or are conversations, so by default silent and ongoing ones don't reach it.
+            That's only a default, which Settings can change; the app leaves them out anyway.
+        -->
+        <service
+            android:name=".backscreen.notifications.RearNotificationListener"
+            android:enabled="@bool/rear_screen_supported"
+            android:exported="true"
+            android:label="@string/rear_listener_name"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.notification.default_filter_types"
+                android:value="conversations|alerting" />
+        </service>
+
+        <!-- Schedule alarms; the system broadcasts below mean the alarm must be set again. -->
+        <receiver
+            android:name=".backscreen.ScheduleReceiver"
+            android:enabled="@bool/rear_screen_supported"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- The back screen clock's per-minute alarm. -->
+        <receiver
+            android:name=".backscreen.wallpaper.ClockAlarmReceiver"
+            android:enabled="@bool/rear_screen_supported"
+            android:exported="false" />
+
+        <!-- Home screen on/off widget. -->
+        <receiver
+            android:name=".backscreen.ToggleWidget"
+            android:enabled="@bool/rear_screen_supported"
+            android:exported="true"
+            android:label="@string/rear_screen_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/rear_toggle_widget_info" />
+        </receiver>
+
+        <!-- Quick Settings on/off tile. -->
+        <service
+            android:name=".backscreen.ToggleTile"
+            android:enabled="@bool/rear_screen_supported"
+            android:exported="true"
+            android:icon="@drawable/rear_ic_tile"
+            android:label="@string/rear_tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="true" />
+        </service>
+
+        <!-- Quick Settings tile for Quick Switch: the app in use to the back screen and back. -->
+        <service
+            android:name=".backscreen.mirror.QuickSwitchTile"
+            android:enabled="@bool/rear_screen_supported"
+            android:exported="true"
+            android:icon="@drawable/rear_ic_swap"
+            android:label="@string/rear_mirror_switch"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.TOGGLEABLE_TILE"
+                android:value="true" />
+        </service>
+
+        <provider android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="${applicationId}.shizuku"
+            android:enabled="true"
+            android:exported="true"
+            android:multiprocess="false"
+            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+        <service android:name=".runtime.RemapService" android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="User-enabled physical AI button remapping with an emergency stop and a leased Shizuku input helper" />
+        </service>
+        <service
+            android:name=".runtime.StartupRecoveryService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Waits for the user-managed Shizuku service after an opted-in reboot, then restores the user's enabled button and rear-display features" />
+        </service>
+        <receiver android:name=".runtime.StartupReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+        <service android:name=".MediaSessionListener"
+            android:label="@string/media_listener_name"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:exported="false">
+            <intent-filter><action android:name="android.service.notification.NotificationListenerService" /></intent-filter>
+        </service>
+        <service android:name=".runtime.ButtonAccessibilityService"
+            android:label="@string/button_accessibility_name"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:exported="true">
+            <intent-filter><action android:name="android.accessibilityservice.AccessibilityService" /></intent-filter>
+            <meta-data android:name="android.accessibilityservice"
+                android:resource="@xml/button_accessibility_service" />
+        </service>
+        <receiver android:name=".DeviceAdminLock"
+            android:label="@string/lock_admin_name"
+            android:description="@string/lock_admin_description"
+            android:exported="true" android:permission="android.permission.BIND_DEVICE_ADMIN">
+            <meta-data android:name="android.app.device_admin" android:resource="@xml/lock_admin_policies" />
+            <intent-filter><action android:name="android.app.action.DEVICE_ADMIN_ENABLED" /></intent-filter>
+        </receiver>
+        <receiver android:name=".runtime.StopRemappingReceiver" android:exported="false" />
+    </application>
+</manifest>

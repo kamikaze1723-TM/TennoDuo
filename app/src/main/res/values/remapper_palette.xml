@@ -1,0 +1,29 @@
+<resources>
+    <color name="window_accent">#FF1F62D6</color>
+    <color name="remapper_on_primary">#FFFFFFFF</color>
+    <color name="remapper_primary_container">#FFDCE9FF</color>
+    <color name="remapper_on_primary_container">#FF0E3B8C</color>
+    <color name="remapper_secondary">#FF4A5B75</color>
+    <color name="remapper_on_secondary">#FFFFFFFF</color>
+    <color name="remapper_secondary_container">#FFE1E9F5</color>
+    <color name="remapper_on_secondary_container">#FF1D2B40</color>
+    <color name="remapper_surface">#FFF1F4F9</color>
+    <color name="window_background">#FFF1F4F9</color>
+    <color name="remapper_surface_container_lowest">#FFFFFFFF</color>
+    <color name="remapper_surface_container">#FFFFFFFF</color>
+    <color name="remapper_surface_container_low">#FFF8FAFD</color>
+    <color name="remapper_surface_container_high">#FFE6ECF5</color>
+    <color name="remapper_surface_container_highest">#FFD7E1EE</color>
+    <color name="remapper_surface_variant">#FFE6ECF5</color>
+    <color name="remapper_on_background">#FF101722</color>
+    <color name="remapper_on_surface">#FF101722</color>
+    <color name="remapper_on_surface_variant">#FF536178</color>
+    <color name="remapper_outline">#FF7B8AA1</color>
+    <color name="remapper_outline_variant">#FFDCE4EF</color>
+    <color name="remapper_inverse_surface">#FF1A2331</color>
+    <color name="remapper_inverse_on_surface">#FFF1F4F9</color>
+    <color name="remapper_error">#FFB3261E</color>
+    <color name="remapper_on_error">#FFFFFFFF</color>
+    <color name="remapper_error_container">#FFFFDAD6</color>
+    <color name="remapper_on_error_container">#FF5B1414</color>
+</resources>

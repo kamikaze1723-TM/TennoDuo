@@ -1,0 +1,1523 @@
+# français<tabulation>traduction ; {0}, {1}… sont des valeurs, \n un retour à la ligne
+Rechercher	Buscar
+Rechercher une app installée	Buscar una app instalada
+Rechercher un raccourci	Buscar un acceso directo
+Rechercher une tuile du centre de contrôle	Buscar un mosaico del centro de control
+Rechercher un paramètre système	Buscar un ajuste del sistema
+Aucun résultat	Sin resultados
+Aucun créateur de raccourcis n’est installé. Android réserve aussi les raccourcis du lanceur aux apps autorisées.	No hay ningún creador de accesos directos instalado. Android también reserva los accesos directos del launcher a las apps autorizadas.
+Cet appareil ne propose aucune page de paramètres compatible.	Este dispositivo no ofrece ninguna página de ajustes compatible.
+Aucune entrée disponible	No hay entradas disponibles
+Tout	Todo
+Apps	Apps
+Centre de contrôle	Centro de control
+Actions du bouton	Acciones del botón
+Avancé	Avanzado
+Nécessite l’accès Ne pas déranger	Requiere acceso a No molestar
+Retirer l’action de ce geste	Quitar la acción de este gesto
+Rechercher des actions et des apps	Buscar acciones y apps
+Paramètres	Ajustes
+Applications installées	Aplicaciones instaladas
+Raccourcis d’apps	Accesos directos de apps
+Tuiles installées du centre de contrôle	Mosaicos instalados del centro de control
+Pages de paramètres	Páginas de ajustes
+Aucune action correspondante	Ninguna acción coincide
+Accueil des paramètres	Inicio de los ajustes
+Affichage	Pantalla
+Son et vibration	Sonido y vibración
+Accessibilité	Accesibilidad
+Applications	Aplicaciones
+Localisation	Ubicación
+Sécurité	Seguridad
+Économie de batterie	Ahorro de batería
+Stockage	Almacenamiento
+Connexions sans fil	Conexiones inalámbricas
+Mode avion	Modo avión
+Réseaux mobiles	Redes móviles
+Consommation des données	Uso de datos
+Éclairage nocturne	Luz nocturna
+Sous-titres	Subtítulos
+Diffusion	Enviar pantalla
+À propos du téléphone	Acerca del teléfono
+Date et heure	Fecha y hora
+Claviers	Teclados
+Clavier physique	Teclado físico
+Langues	Idiomas
+Carte mémoire	Tarjeta de memoria
+Impression	Impresión
+Confidentialité	Privacidad
+Comptes et synchronisation	Cuentas y sincronización
+Utilisateurs	Usuarios
+Écran d’accueil par défaut	Pantalla de inicio predeterminada
+Apps par défaut	Apps predeterminadas
+Superposition aux autres apps	Mostrar sobre otras apps
+Modifier les paramètres système	Modificar ajustes del sistema
+Accès aux notifications	Acceso a las notificaciones
+Accès Ne pas déranger	Acceso a No molestar
+Optimisation de la batterie	Optimización de la batería
+Options pour les développeurs	Opciones de desarrollador
+Ajout d’une empreinte	Registro de huella
+Accès aux données d’utilisation	Acceso al uso
+Panneau Internet	Panel de Internet
+Panneau du volume	Panel de volumen
+Panneau Wi-Fi	Panel de Wi-Fi
+Panneau NFC	Panel de NFC
+Nom de paquet d’application invalide	Paquete de aplicación no válido
+Saisissez un URI d’intent Android, avec sa section #Intent; et ;end	Escribe un URI de intent de Android, con su sección #Intent; y ;end
+Utilisez un URI content au lieu d’un URI file	Usa un URI content en lugar de un URI file
+L’action est trop longue	La acción es demasiado larga
+L’action contient un caractère de contrôle	La acción contiene un carácter de control
+Données d’action supplémentaires inattendues	Datos de acción adicionales inesperados
+Libellé d’action invalide	Nombre de acción no válido
+Saisissez une adresse web complète commençant par https:// ou http://	Escribe una dirección web completa que empiece por https:// o http://
+L’identifiant du raccourci est vide	El identificador del acceso directo está vacío
+Page de paramètres inconnue	Página de ajustes desconocida
+Commande absente de la liste autorisée	El comando no está en la lista permitida
+Cette action n’accepte pas de valeur	Esta acción no admite ningún valor
+Identifiant d’action en double	Identificador de acción duplicado
+Action inconnue : {0}	Acción desconocida: {0}
+Cette action ne prend aucun paramètre	Esta acción no tiene parámetros
+Choisissez une option disponible	Elige una opción disponible
+Saisissez une valeur	Escribe un valor
+Saisissez un nombre entier	Escribe un número entero
+Saisissez un intervalle entre 1 et 3600 secondes	Escribe un intervalo entre 1 y 3600 segundos
+Choisissez un son dans le sélecteur d’Android	Elige un sonido en el selector de Android
+Association Key Mapper	Asignación de Key Mapper
+Dans Key Mapper, configurez cette action, autorisez le déclenchement par d’autres apps, puis collez ici l’UID de l’association.	En Key Mapper, configura esta acción, permite que otras apps la activen y pega aquí el UID de la asignación.
+Saisissez l’UID complet de l’association Key Mapper	Escribe el UID completo de la asignación de Key Mapper
+Installez Key Mapper et activez le déclenchement externe pour cette association	Instala Key Mapper y activa el disparo externo para esta asignación
+Déclencheur envoyé à Key Mapper	Disparador enviado a Key Mapper
+Installez une version compatible de Key Mapper pour cette commande	Instala una versión de Key Mapper compatible con este control
+Commande envoyée à Key Mapper	Control enviado a Key Mapper
+L’app n’a renvoyé aucun raccourci exécutable	La app no devolvió ningún acceso directo ejecutable
+L’app a renvoyé un raccourci impossible à enregistrer comme URI d’intent Android	La app devolvió un acceso directo que no se puede guardar como URI de intent de Android
+Le raccourci n’a pas pu être lu	No se pudo leer el acceso directo
+Cette entrée est indisponible	Esta entrada no está disponible
+Choisir une application	Elegir aplicación
+Choisir une action	Elegir acción
+Nécessaire pour les interruptions et certains changements du mode silencieux.	Necesario para las interrupciones y algunos cambios del modo silencio.
+Ouvrir l’accès Ne pas déranger	Abrir el acceso a No molestar
+Ce paramètre est indisponible	Este ajuste no está disponible
+Adresse du site	Dirección del sitio web
+URI d’intent	URI de intent
+Enregistrer l’action	Guardar acción
+Action invalide	Acción no válida
+Redirection manquante	Falta la redirección
+Hôte de téléchargement inattendu	Servidor de descarga inesperado
+Trop de redirections	Demasiadas redirecciones
+App démarrée · {0} · {1} · Android {2}	App iniciada · {0} · {1} · Android {2}
+App	App
+Shizuku	Shizuku
+Bouton IA	Botón IA
+Écran arrière	Pantalla trasera
+Teinte	Tono
+Saturation	Saturación
+Luminosité	Brillo
+Code couleur	Código de color
+Choisir	Elegir
+Annuler	Cancelar
+, choisie	, seleccionado
+Couleur principale	Color principal
+Bleu d’origine	Azul original
+Autre couleur	Otro color
+Mode	Modo
+Noir complet	Negro puro
+Remplace le gris par du noir en mode sombre, idéal sur un écran OLED	Sustituye el gris por negro en modo oscuro, ideal en una pantalla OLED
+Contour des blocs	Contorno de los bloques
+Barre du bas sans texte	Barra inferior sin texto
+Arrondi des blocs · {0}	Esquinas de los bloques · {0}
+Arrondi des blocs	Esquinas de los bloques
+Taille du texte · {0} %	Tamaño del texto · {0} %
+Taille du texte	Tamaño del texto
+Rétablir l’apparence d’origine	Restaurar el aspecto original
+Nécessite : 	Requiere: 
+Ce paramètre est indisponible sur votre appareil	Este ajuste no está disponible en tu dispositivo
+Autorisation accordée	Permiso concedido
+Autorisation indisponible. Vous pouvez vérifier les autorisations de l’app dans les paramètres.	Permiso no disponible. Puedes revisar los permisos de la app en Ajustes.
+accès aux notifications	acceso a las notificaciones
+Ouvrir l’accès aux notifications	Abrir el acceso a las notificaciones
+ne pas déranger	no molestar
+modifier les paramètres système	modificar ajustes del sistema
+Autoriser la modification des paramètres système	Permitir modificar los ajustes del sistema
+Ouvrir Key Mapper	Abrir Key Mapper
+Android 17 exige l’accès au réseau local pour les appareils du LAN. Les adresses publiques fonctionnent sans cette autorisation.	Android 17 exige acceso a la red local para los dispositivos de la LAN. Las direcciones públicas funcionan sin ese permiso.
+Cette action lit la fenêtre active déverrouillée au moment de son exécution.	Esta acción lee la ventana activa desbloqueada cuando se ejecuta.
+Activer les interactions avec l’interface	Activar las interacciones con la interfaz
+Ouvrir les paramètres d’accessibilité	Abrir los ajustes de accesibilidad
+L’autorisation de verrouillage d’écran est activée.	El permiso de bloqueo de pantalla está activado.
+Autoriser le verrouillage	Permitir el bloqueo
+Ouvrir les autorisations de l’app	Abrir los permisos de la app
+Autoriser l’accès au réseau local	Permitir el acceso a la red local
+Demander l’autorisation	Solicitar permiso
+Valeur invalide	Valor no válido
+Fichier audio	Archivo de audio
+Impossible de conserver l’accès à ce fichier audio. Choisissez un fichier d’une autre source.	No se puede conservar el acceso a ese archivo de audio. Elige un archivo de otro origen.
+Son du système	Sonido del sistema
+Secondes	Segundos
+Coordonnées	Coordenadas
+UID de l’association ou du groupe	UID de la asignación o del grupo
+Valeur	Valor
+Choisir un fichier audio	Elegir archivo de audio
+Choisir un son du système	Elegir sonido del sistema
+Aucun sélecteur Android compatible n’est installé	No hay ningún selector de Android compatible instalado
+Trop de profils d’app	Demasiados perfiles de app
+La configuration dépasse 64 Kio	La configuración supera los 64 KiB
+Un objet de configuration JSON est attendu	Se esperaba un objeto de configuración JSON
+Contenu inattendu après la configuration	Contenido inesperado después de la configuración
+Format ou version de configuration non pris en charge	Formato o versión de configuración no compatible
+Délai invalide pour 	Tiempo no válido para 
+Réglage de vibration invalide	Ajuste de vibración no válido
+Aucune action	Ninguna acción
+Ouvrir l’appareil photo	Abrir la cámara
+Basculer la lampe torche	Alternar la linterna
+Ouvrir une application	Abrir una aplicación
+Lancer un raccourci	Iniciar un acceso directo
+Tuile du centre de contrôle	Mosaico del centro de control
+Basculer le mode silencieux	Alternar el modo silencio
+Basculer Ne pas déranger	Alternar No molestar
+Ouvrir un site web	Abrir un sitio web
+Lancer un intent Android	Lanzar un intent de Android
+Exécuter une commande shell	Ejecutar un comando de shell
+Ouvrir un paramètre système	Abrir un ajuste del sistema
+Action du bouton	Acción del botón
+Suite d’actions	Secuencia de acciones
+Appui simple	Pulsación simple
+Double appui	Doble pulsación
+Appui long	Pulsación larga
+Triple appui	Triple pulsación
+Fermer	Cerrar
+Retour	Atrás
+À confirmer dans les paramètres Android	Confirmar en los ajustes de Android
+Autorisations du téléphone	Permisos del teléfono
+Associations	Asignaciones
+Navigation	Navegación
+Appareil	Dispositivo
+Connectivité	Conectividad
+Basculer	Alternar
+Activer	Activar
+Désactiver	Desactivar
+Suspendre	Pausar
+Reprendre	Reanudar
+le Wi-Fi	el Wi-Fi
+le Bluetooth	el Bluetooth
+les données mobiles	los datos móviles
+le mode avion	el modo avión
+le NFC	el NFC
+le point d’accès Wi-Fi	el punto de acceso Wi-Fi
+Android 16+ · autorisation de partage de connexion	Android 16+ · permiso para compartir conexión
+la luminosité automatique	el brillo automático
+la rotation automatique	la rotación automática
+l’éclairage nocturne	la luz nocturna
+Augmenter la luminosité	Subir el brillo
+Variation en pourcentage (1–100)	Cambio en porcentaje (1–100)
+Diminuer la luminosité	Bajar el brillo
+Passer en portrait	Poner en vertical
+Passer en paysage	Poner en horizontal
+Définir l’orientation de l’écran	Definir la orientación de la pantalla
+Alterner les orientations	Alternar orientaciones
+Aller à l’accueil	Ir al inicio
+Ouvrir les apps récentes	Abrir las apps recientes
+Revenir à la dernière app	Volver a la última app
+Basculer l’écran partagé	Alternar pantalla dividida
+Ouvrir le menu de l’app	Abrir el menú de la app
+Ouvrir toutes les apps	Abrir todas las apps
+Appuyer sur le bouton du casque	Pulsar el botón de los auriculares
+Haut	Arriba
+Bas	Abajo
+Gauche	Izquierda
+Droite	Derecha
+Sélectionner	Seleccionar
+Envoyer une touche de navigation	Enviar una tecla de navegación
+Lancer le raccourci d’accessibilité	Ejecutar el atajo de accesibilidad
+Appuyer sur le bouton d’accessibilité	Pulsar el botón de accesibilidad
+Choisir une action du bouton d’accessibilité	Elegir una acción del botón de accesibilidad
+Interface	Interfaz
+Nécessite Android 12 ou plus récent.	Requiere Android 12 o posterior.
+Ouvrir les notifications	Abrir las notificaciones
+Ouvrir les réglages rapides	Abrir los ajustes rápidos
+Fermer le volet de notifications	Cerrar el panel de notificaciones
+Basculer le volet de notifications	Alternar el panel de notificaciones
+Basculer les réglages rapides	Alternar los ajustes rápidos
+Prendre une capture d’écran	Hacer una captura de pantalla
+Verrouiller l’écran	Bloquear la pantalla
+Afficher le menu Marche/Arrêt	Mostrar el menú de apagado
+Ouvrir les commandes des appareils	Abrir los controles de dispositivos
+Verrouiller l’appareil de façon sécurisée	Bloquear el dispositivo de forma segura
+Administrateur de l’appareil (verrouillage uniquement)	Administrador del dispositivo (solo bloqueo)
+Recadrer l’écran avant vers l’arrière	Recortar la pantalla frontal hacia atrás
+Service d’accessibilité facultatif	Servicio de accesibilidad opcional
+Transfert et Shizuku	Duplicado y Shizuku
+Basculer le fond de l’écran arrière	Alternar el fondo de la pantalla trasera
+Ouvrir l’assistant	Abrir el asistente
+Ouvrir l’assistant vocal	Abrir el asistente de voz
+Ouvrir les infos d’une app	Abrir la información de una app
+Envoyer un broadcast Android	Enviar un broadcast de Android
+Automatisation	Automatización
+URI d’intent Android explicite, avec un paquet ou un composant	URI de intent de Android explícito, con un paquete o componente
+Démarrer un service Android	Iniciar un servicio de Android
+URI d’intent Android explicite, avec un composant cible	URI de intent de Android explícito, con un componente de destino
+Modifier un paramètre système	Modificar un ajuste del sistema
+Paramètre système Android modifiable, sous la forme nom=valeur	Ajuste del sistema Android modificable, con la forma nombre=valor
+Allumer la lampe torche	Encender la linterna
+Lampe torche	Linterna
+Éteindre la lampe torche	Apagar la linterna
+Régler l’intensité de la lampe torche	Cambiar la intensidad de la linterna
+Intensité en pourcentage (1–100). Nécessite un flash à intensité variable et Android 13+.	Intensidad en porcentaje (1–100). Requiere un flash de intensidad variable y Android 13+.
+Ouvrir le clavier téléphonique	Abrir el marcador telefónico
+Téléphone	Teléfono
+Numéro de téléphone	Número de teléfono
+Passer un appel	Hacer una llamada
+Répondre à l’appel	Responder a la llamada
+Raccrocher	Colgar
+Envoyer un SMS	Enviar un SMS
+Autorisation SMS	Permiso de SMS
+Numéro de téléphone | message	Número de teléfono | mensaje
+Rédiger un SMS	Redactar un SMS
+Afficher un message	Mostrar un mensaje
+Message	Mensaje
+Créer une notification	Crear una notificación
+Texte de la notification	Texto de la notificación
+Vibrer	Vibrar
+Durée en millisecondes (1–5000)	Duración en milisegundos (1–5000)
+Envoyer une requête HTTP	Enviar una petición HTTP
+URL pour un GET, ou JSON avec url, method, headers et body. HTTP n’est pas chiffré. La requête part à chaque geste associé.	URL para GET, o JSON con url, method, headers y body. HTTP no va cifrado. La petición se envía con cada gesto asignado.
+Définir une variable	Definir una variable
+Variables	Variables
+nom=valeur. Utilisez {nom} dans un message ou une notification.	nombre=valor. Usa {nombre} en un mensaje o una notificación.
+Modifier une variable numérique	Modificar una variable numérica
+nom=quantité à ajouter (peut être négative)	nombre=cantidad que se suma (puede ser negativa)
+Déclencher une association Key Mapper	Activar una asignación de Key Mapper
+les associations Key Mapper	las asignaciones de Key Mapper
+un groupe Key Mapper	un grupo de Key Mapper
+une association Key Mapper	una asignación de Key Mapper
+Collez l’UID du groupe Key Mapper	Pega el UID del grupo de Key Mapper
+Collez l’UID de l’association Key Mapper	Pega el UID de la asignación de Key Mapper
+Allumer ou éteindre l’écran	Encender o apagar la pantalla
+Forcer l’arrêt d’une app	Forzar la detención de una app
+Fermer une app et la retirer des récentes	Cerrar una app y quitarla de las recientes
+Éteindre l’appareil	Apagar el dispositivo
+Redémarrer l’appareil	Reiniciar el dispositivo
+Confirmé	Confirmado
+Saisissez numéro | message	Escribe número | mensaje
+Saisissez un pourcentage de 1 à 100	Escribe un porcentaje de 1 a 100
+Saisissez de 1 à 5000 millisecondes	Escribe de 1 a 5000 milisegundos
+Saisissez nom=valeur	Escribe nombre=valor
+Utilisez un nombre entier, positif ou négatif	Usa un número entero, positivo o negativo
+Saisissez un numéro de téléphone	Escribe un número de teléfono
+Saisissez une URL HTTP ou HTTPS	Escribe una URL HTTP o HTTPS
+Méthode HTTP non prise en charge	Método HTTP no compatible
+Utilisez une méthode qui accepte un corps de requête	Usa un método que admita un cuerpo de petición
+En-tête HTTP invalide	Cabecera HTTP no válida
+Saisissez un URI d’intent Android	Escribe un URI de intent de Android
+Choisissez une cible explicite	Elige un destino explícito
+Utilisez un URI content	Usa un URI content
+Confirmez le point d’accès dans les paramètres	Confirma el punto de acceso en Ajustes
+Confirmez « 	Confirma « 
+ » dans les paramètres	» en Ajustes
+Activez d’abord le transfert dans les réglages de l’écran arrière	Activa primero el duplicado en los ajustes de la pantalla trasera
+Quick Switch demandé	Quick Switch solicitado
+Bascule du fond de l’écran arrière demandée	Cambio del fondo de la pantalla trasera solicitado
+Broadcast envoyé	Broadcast enviado
+Service indisponible	Servicio no disponible
+Démarrage du service demandé	Inicio del servicio solicitado
+Message affiché	Mensaje mostrado
+Autorisez les notifications de l’app	Permite las notificaciones de la app
+Notification envoyée	Notificación enviada
+Vibration demandée	Vibración solicitada
+Réponse HTTP 	Respuesta HTTP 
+La variable ne contient pas un nombre	La variable no contiene un número
+{0} mise à jour	{0} actualizada
+Accordez l’autorisation Téléphone pour utiliser cette action	Concede el permiso de Teléfono para usar esta acción
+Android n’a mis fin à aucun appel	Android no finalizó ninguna llamada
+Action d’appel demandée	Acción de llamada solicitada
+SMS transmis à la SIM sélectionnée	SMS enviado a la SIM seleccionada
+Action d’appareil non gérée : {0}	Acción de dispositivo no gestionada: {0}
+Accordez l’autorisation de l’action dans le sélecteur ou les paramètres de l’app	Concede el permiso de la acción en el selector o en los ajustes de la app
+Activez le service d’accessibilité facultatif pour cette action.	Activa el servicio de accesibilidad opcional para esta acción.
+Nécessite Android 12 ou plus récent	Requiere Android 12 o posterior
+Action de navigation inconnue	Acción de navegación desconocida
+Android ne propose pas « {0} » dans l’état actuel	Android no ofrece «{0}» en el estado actual
+Impossible de changer d’app depuis les récentes	No se pudo cambiar de app desde las recientes
+« {0} » demandé	«{0}» solicitado
+Commandes des appareils demandées	Controles de dispositivos solicitados
+Autorisez l’app à modifier les paramètres système	Permite que la app modifique los ajustes del sistema
+Android a refusé le réglage	Android rechazó el ajuste
+Action d’affichage inconnue	Acción de pantalla desconocida
+Réglage mis à jour	Ajuste actualizado
+Activez l’administrateur de l’appareil (verrouillage uniquement) pour cette action	Activa el administrador del dispositivo (solo bloqueo) para esta acción
+Verrouillage de l’écran demandé	Bloqueo de pantalla solicitado
+Journal	Registro
+L’activité de l’app apparaîtra ici.	La actividad de la app aparecerá aquí.
+Voir le journal	Ver el registro
+Diagnostic	Diagnóstico
+Copier le journal	Copiar el registro
+Diagnostic TennoDuo	Diagnóstico de TennoDuo
+Journal copié	Registro copiado
+Horloge	Reloj
+Numérique	Digital
+Aiguilles	Agujas
+12 heures	12 horas
+24 heures	24 horas
+Système	Sistema
+Désactivé	Desactivado
+Lignes CRT	Líneas CRT
+Lumières quand il est sur la table	Luces sobre la mesa
+Couleur unie	Color liso
+Fond d’écran	Fondo de pantalla
+Couleur du fond animé	Color del fondo animado
+Parallaxe à l’inclinaison	Paralaje al inclinar
+Photo	Foto
+Vidéo	Vídeo
+Boucle	Bucle
+À l’envers	Invertido
+Une fois	Una vez
+Aller-retour	Ida y vuelta
+Remplir	Rellenar
+Adapter	Ajustar
+Automatique	Automático
+Pluie	Lluvia
+Neige	Nieve
+Orage	Tormenta
+Soie	Seda
+Vagues d’argile	Olas de arcilla
+Métal doux	Metal suave
+Lente	Lenta
+Moyenne	Media
+Rapide	Rápida
+Chaleureux	Cálido
+Sombre	Oscuro
+Lueur des bords	Brillo de los bordes
+Date	Fecha
+Batterie	Batería
+Météo	Tiempo
+Icônes de notification	Iconos de notificación
+Grille	Cuadrícula
+Carrousel	Carrusel
+Pleine	Completa
+Sans les caméras	Sin las cámaras
+Afficher la date	Mostrar la fecha
+Pourcentage de batterie	Porcentaje de batería
+Always-on	Always-on
+Mode poche	Modo bolsillo
+Mat	Mate
+Verre	Cristal
+Session	Sesión
+Semaine	Semana
+Semaine (ciblée)	Semana (específica)
+Masqué	Oculto
+Utilisation	Uso
+Avant remise à zéro	Hasta el reinicio
+Pousse	Brote
+Luciole	Luciérnaga
+Chat	Gato
+Bureau	Escritorio
+Casque	Auriculares
+Nuit	Noche
+En charge	Cargando
+Heures de nuit	Horas nocturnas
+Lecture en cours	Reproduciendo
+Verrouillé	Bloqueado
+Compacte	Compacta
+Étendue	Ampliada
+Action à l’appui	Acción al pulsar
+Action au maintien	Acción al mantener
+Pochette	Carátula
+Vinyle	Vinilo
+Titre	Título
+Artiste	Artista
+Boutons de lecture	Botones de reproducción
+Progression	Progreso
+Volume	Volumen
+Paroles	Letra
+Appels et alarmes	Llamadas y alarmas
+Navigation et trajets	Navegación y trayectos
+Minuteurs et téléchargements	Temporizadores y descargas
+Garder la page active allumée	Mantener encendida la página activa
+Synchroniser les suppressions	Sincronizar los descartes
+Bannières par-dessus les apps arrière	Avisos sobre las apps traseras
+Musique	Música
+Lumière	Luz
+Accueil	Inicio
+Petite	Pequeña
+Grande	Grande
+Prochaine alarme	Próxima alarma
+Sortie audio	Salida de audio
+Agenda	Agenda
+Batterie des accessoires	Batería de los accesorios
+En lecture	Reproduciendo ahora
+Cartes connectées	Tarjetas conectadas
+Galerie d’images	Galería de imágenes
+Thème	Tema
+Terre cuite	Terracota
+Abricot	Albaricoque
+Sauge	Salvia
+Ivoire	Marfil
+Anthracite	Antracita
+Personnalisée	Personalizado
+Point d’accès Wi-Fi activé	Punto de acceso Wi-Fi activado
+Point d’accès Wi-Fi désactivé	Punto de acceso Wi-Fi desactivado
+Saisie et gestes	Entrada y gestos
+Clavier	Teclado
+Android 13+, Accessibilité et un champ de texte actif	Android 13+, Accesibilidad y un campo de texto activo
+Service d’accessibilité activé	Servicio de accesibilidad activado
+Mot précédent	Palabra anterior
+Mot suivant	Palabra siguiente
+Début de ligne	Inicio de línea
+Fin de ligne	Fin de línea
+Début du document	Inicio del documento
+Fin du document	Fin del documento
+Action actuelle du champ	Acción actual del campo
+Aller	Ir
+Envoyer	Enviar
+Suivant	Siguiente
+Terminé	Listo
+Précédent	Anterior
+Envoyer un code de touche au champ	Enviar un código de tecla al campo
+Code KeyEvent d’Android, par exemple 66 pour Entrée	Código KeyEvent de Android, por ejemplo 66 para Intro
+Envoyer une touche avec modificateurs	Enviar una tecla con modificadores
+Nom de touche Android avec modificateurs facultatifs, par exemple CTRL+SHIFT+KEYCODE_Z	Nombre de tecla de Android con modificadores opcionales, por ejemplo CTRL+SHIFT+KEYCODE_Z
+Saisir du texte	Escribir texto
+Texte à insérer dans le champ actif	Texto que se inserta en el campo activo
+Toucher l’écran	Tocar la pantalla
+x,y en pourcentage de l’écran, ex. 50,50. Durée facultative en ms à la fin.	x,y en porcentajes de la pantalla, p. ej. 50,50. Duración opcional en ms al final.
+Balayer l’écran	Deslizar en la pantalla
+x1,y1,x2,y2 en pourcentage, ex. 20,80,80,20. Durée facultative en ms à la fin.	x1,y1,x2,y2 en porcentajes, p. ej. 20,80,80,20. Duración opcional en ms al final.
+Pincer l’écran	Pellizcar la pantalla
+centreX,centreY,rayonDépart,rayonFin en pourcentage, ex. 50,50,5,30. Durée facultative en ms.	centroX,centroY,radioInicial,radioFinal en porcentajes, p. ej. 50,50,5,30. Duración opcional en ms.
+Couper le texte sélectionné	Cortar el texto seleccionado
+Copier le texte sélectionné	Copiar el texto seleccionado
+Coller dans le champ	Pegar en el campo
+Sélectionner tout le texte	Seleccionar todo el texto
+Sélectionner le mot sous le curseur	Seleccionar la palabra bajo el cursor
+Déplacer le curseur	Mover el cursor
+Absorber ce geste sans action	Absorber este gesto sin acción
+Exécuter l’action du champ	Ejecutar la acción del campo
+Afficher le clavier pendant la saisie	Mostrar el teclado al escribir
+Masquer le clavier	Ocultar el teclado
+Basculer l’affichage du clavier	Alternar la visibilidad del teclado
+Afficher le sélecteur de clavier	Mostrar el selector de teclado
+Sélecteur de clavier Android	Selector de teclado de Android
+Changer de clavier	Cambiar de teclado
+Identifiant d’un clavier activé, ex. com.example.keyboard/.InputService	Identificador de un teclado activado, p. ej. com.example.keyboard/.InputService
+Alterner les claviers activés	Alternar los teclados activados
+Changer la langue du clavier	Cambiar el idioma del teclado
+Interagir avec un élément d’une app	Interactuar con un elemento de una app
+Saisissez {0} pourcentages séparés par des virgules et une durée facultative	Escribe {0} porcentajes separados por comas y una duración opcional
+Les coordonnées doivent être comprises entre 0 et 100	Las coordenadas deben estar entre 0 y 100
+La durée doit être de 30 à 2000 ms	La duración debe ser de 30 a 2000 ms
+Utilisez deux rayons différents et positifs	Usa dos radios distintos y positivos
+Choisissez un code KeyEvent reconnu par Android	Elige un código KeyEvent reconocido por Android
+Les modificateurs possibles sont CTRL, ALT, SHIFT et META	Los modificadores posibles son CTRL, ALT, SHIFT y META
+Saisissez l’identifiant d’un clavier activé	Escribe el identificador de un teclado activado
+Geste absorbé	Gesto absorbido
+Déverrouillez l’écran pour cette interaction	Desbloquea la pantalla para esta interacción
+Sélecteur de clavier demandé	Selector de teclado solicitado
+Activez TennoDuo dans les paramètres d’accessibilité	Activa TennoDuo en los ajustes de accesibilidad
+Android a refusé le changement d’affichage du clavier	Android rechazó el cambio de visibilidad del teclado
+Clavier masqué	Teclado oculto
+Clavier autorisé pour les champs actifs	Teclado permitido en los campos activos
+Aucun clavier activé n’est disponible	No hay ningún teclado activado disponible
+Activez le clavier choisi dans les paramètres Android	Activa el teclado elegido en los ajustes de Android
+Android a refusé ce changement de clavier	Android rechazó este cambio de teclado
+Clavier changé pour {0}	Teclado cambiado a {0}
+Les actions de champ nécessitent Android 13 ou plus récent	Las acciones de campo requieren Android 13 o posterior
+Écran principal indisponible	Pantalla principal no disponible
+Le pincement dépasserait le bord de l’écran	El pellizco saldría del borde de la pantalla
+Geste annulé ou indisponible	Gesto cancelado o no disponible
+Geste tactile effectué	Gesto táctil realizado
+Sélectionnez d’abord un champ de texte	Selecciona primero un campo de texto
+Déplacement de curseur inconnu	Movimiento del cursor desconocido
+Action de champ inconnue	Acción de campo desconocida
+Le champ n’indique aucune action	El campo no indica ninguna acción
+Interaction inconnue	Interacción desconocida
+Envoyé au champ actif	Enviado al campo activo
+La sélection de mot est indisponible dans les champs protégés	La selección de palabras no está disponible en campos protegidos
+Le champ n’a fourni aucune sélection de texte	El campo no proporcionó ninguna selección de texto
+Le champ n’a pas fourni la position du texte	El campo no proporcionó la posición del texto
+Annulez la sélection en cours avant de sélectionner un mot	Anula la selección actual antes de seleccionar una palabra
+Aucun mot sous le curseur	No hay ninguna palabra bajo el cursor
+Limites du mot indisponibles	Límites de la palabra no disponibles
+Impossible d’ouvrir ce fichier	No se puede abrir este archivo
+Pour mettre à jour, autorisez cette app à installer depuis cette source, puis revenez ici.	Para actualizar, permite que esta app instale desde este origen y vuelve aquí.
+Réglages enregistrés	Ajustes guardados
+Réglages non enregistrés ({0})	Ajustes no guardados ({0})
+Enregistrement impossible : 	No se pudo guardar: 
+Cet écran est indisponible sur votre appareil	Esta pantalla no está disponible en tu dispositivo
+Le sélecteur de documents d’Android est indisponible sur cet appareil	El selector de documentos de Android no está disponible en este dispositivo
+Ouvrez les paramètres Android, autorisez cette app à installer des apps inconnues, puis réessayez.	Abre los ajustes de Android, permite que esta app instale apps desconocidas e inténtalo de nuevo.
+Impossible d’ouvrir la destination	No se puede abrir el destino
+Configuration exportée	Configuración exportada
+Échec de l’export : 	Error al exportar: 
+Échec de l’import : 	Error al importar: 
+Comportement d’origine de Xiaomi rétabli	Comportamiento original de Xiaomi restaurado
+Importer la configuration ?	¿Importar la configuración?
+Vos gestes et délais seront remplacés. Vérifiez les actions avant de réactiver la personnalisation.	Se sustituirán tus gestos y tiempos. Revisa las acciones antes de volver a activar la personalización.
+Importer	Importar
+Configuration importée	Configuración importada
+Réinitialiser ?	¿Restablecer?
+Les actions de tous les boutons, les délais, le démarrage, l’apparence, les fonctions de l’écran arrière et les horaires seront réinitialisés. Vos fichiers de fond d’écran restent disponibles.	Se restablecerán las acciones de todos los botones, los tiempos, el inicio, la apariencia, las funciones de la pantalla trasera y los horarios. Tus archivos de fondo siguen disponibles.
+Réinitialiser	Restablecer
+Tous les réglages ont été réinitialisés	Todos los ajustes se han restablecido
+Réglages réinitialisés	Ajustes restablecidos
+Échec de la réinitialisation ({0})	Error al restablecer ({0})
+Réinitialisation incomplète : 	Restablecimiento incompleto: 
+Boutons	Botones
+Réglages	Ajustes
+Quand les actions s’exécutent	Cuándo se ejecutan las acciones
+Exécuter aussi l’action de Xiaomi	Ejecutar también la acción de Xiaomi
+Laisse passer le bouton IA pendant les actions personnalisées	Deja pasar el botón IA durante las acciones personalizadas
+Profils par app	Perfiles por app
+Utilise toutes les actions par défaut	Usa todas las acciones predeterminadas
+1 geste personnalisé	1 gesto personalizado
+{0} gestes personnalisés	{0} gestos personalizados
+Ajouter un profil d’app	Añadir un perfil de app
+Change les gestes quand une app choisie est au premier plan	Cambia los gestos cuando una app elegida está en primer plano
+Choisir une app	Elegir una app
+Par défaut · 	Predeterminado · 
+Rétablir par défaut : 	Usar el valor predeterminado: 
+Supprimer le profil	Eliminar el perfil
+Sonnerie et Ne pas déranger	Timbre y No molestar
+Secondes (1–3600)	Segundos (1–3600)
+Lecture ou pause	Reproducir o pausar
+Lecture	Reproducir
+Pause	Pausa
+Piste suivante	Pista siguiente
+Piste précédente	Pista anterior
+Avance rapide	Avance rápido
+Retour rapide	Retroceso rápido
+Arrêter la lecture	Detener la reproducción
+Flux actuel	Flujo actual
+Média	Multimedia
+Sonnerie	Timbre
+Notification	Notificación
+Alarme	Alarma
+Appel	Llamada
+Tonalités	Tonos de marcado
+{0} · avec panneau	{0} · con panel
+{0} · sans panneau	{0} · sin panel
+Priorités uniquement	Solo prioritarias
+Alarmes uniquement	Solo alarmas
+Silence total	Silencio total
+{0} dans une app	{0} en una app
+Avancer	Avanzar
+Reculer	Retroceder
+Lire un fichier audio	Reproducir un archivo de audio
+Jouer une sonnerie	Reproducir un tono
+Arrêter le son de l’app	Detener el sonido de la app
+Effacer les notifications	Borrar las notificaciones
+Notifications	Notificaciones
+Effacer la dernière notification	Borrar la última notificación
+Augmenter le volume	Subir el volumen
+Diminuer le volume	Bajar el volumen
+Couper le son	Silenciar
+Rétablir le son	Restaurar el sonido
+Basculer le son	Alternar el sonido
+Augmenter un flux de volume	Subir un flujo de volumen
+Diminuer un flux de volume	Bajar un flujo de volumen
+Afficher le panneau du volume	Mostrar el panel de volumen
+Couper le micro	Silenciar el micrófono
+Réactiver le micro	Reactivar el micrófono
+Basculer le micro	Alternar el micrófono
+Définir le mode de sonnerie	Definir el modo de timbre
+Normal	Normal
+Silencieux	Silencio
+Alterner normal, vibreur et silencieux	Alternar normal, vibración y silencio
+Alterner vibreur et sonnerie	Alternar vibración y timbre
+Basculer le mode Ne pas déranger	Alternar el modo No molestar
+Activer le mode Ne pas déranger	Activar el modo No molestar
+Désactiver Ne pas déranger (de l’app)	Desactivar No molestar (de la app)
+Son de l’app arrêté	Sonido de la app detenido
+Action audio inconnue	Acción de audio desconocida
+Activez l’accès aux notifications dans les paramètres	Activa el acceso a las notificaciones en Ajustes
+En attente de la connexion du lecteur de notifications	Esperando la conexión del lector de notificaciones
+Aucune notification à effacer	No hay notificaciones que borrar
+Suppression de {0} notification(s) demandée	Borrado de {0} notificación(es) solicitado
+Aucune lecture en cours	No hay ninguna reproducción en curso
+Ouvrez l’app choisie et lancez une lecture	Abre la app elegida e inicia una reproducción
+Le lecteur n’indique pas son état	El reproductor no indica su estado
+Cette lecture ne permet pas d’avancer ou de reculer	Esta reproducción no permite avanzar ni retroceder
+Déplacement demandé à {0}	Desplazamiento solicitado a {0}
+Commande multimédia inconnue	Control multimedia desconocido
+La lecture choisie a refusé : {0}	La reproducción elegida rechazó: {0}
+{0} : demandé	{0}: solicitado
+Action de micro inconnue	Acción de micrófono desconocida
+Android ou l’interrupteur de confidentialité du micro a conservé le réglage actuel	Android o el interruptor de privacidad del micrófono mantuvo el ajuste actual
+Micro coupé	Micrófono silenciado
+Micro réactivé	Micrófono reactivado
+Panneau du volume demandé	Panel de volumen solicitado
+L’appareil utilise un volume fixe	El dispositivo usa un volumen fijo
+Android a limité ce changement de volume. Vérifiez l’accès Ne pas déranger et le flux choisi.	Android limitó este cambio de volumen. Revisa el acceso a No molestar y el flujo elegido.
+Réglage demandé : {0}	Ajuste solicitado: {0}
+Mode de sonnerie inconnu	Modo de timbre desconocido
+Android exige l’accès Ne pas déranger pour changer ce mode de sonnerie	Android exige acceso a No molestar para cambiar este modo de timbre
+Android a conservé le mode de sonnerie actuel	Android mantuvo el modo de timbre actual
+Sonnerie : {0}	Timbre: {0}
+Accordez l’accès Ne pas déranger dans les paramètres	Concede el acceso a No molestar en Ajustes
+Action Ne pas déranger inconnue	Acción de No molestar desconocida
+Ne pas déranger activé par l’app	No molestar activado por la app
+Ne pas déranger désactivé par l’app	No molestar desactivado por la app
+Lecture impossible. Choisissez à nouveau le fichier ou la sonnerie.	No se puede reproducir este audio. Vuelve a elegir el archivo o el tono.
+Son en cours de lecture	Sonido en reproducción
+Shizuku prêt	Shizuku listo
+Shizuku à configurer	Shizuku sin configurar
+Fond personnalisé	Fondo personalizado
+L’écran arrière de Xiaomi est affiché	Se muestra la pantalla trasera de Xiaomi
+Changer le fond	Cambiar el fondo
+Thèmes	Temas
+Éléments	Elementos
+Comportement de Xiaomi	Comportamiento de Xiaomi
+Comportement normal	Comportamiento normal
+Choisir l’action	Elegir la acción
+IA	IA
+Délais, conditions et profils par app	Tiempos, condiciones y perfiles por app
+Dernière action : {0}	Última acción: {0}
+Personnaliser {0}	Personalizar {0}
+l’allumage	el botón de encendido
+Comportement normal d’Android	Comportamiento normal de Android
+Choisissez une action pour un geste	Elige una acción para un gesto
+En attente du service d’accessibilité	Esperando el servicio de accesibilidad
+En attente de Shizuku	Esperando a Shizuku
+Actif	Activo
+Réactivez le service d’accessibilité	Vuelve a activar el servicio de accesibilidad
+Activez le service d’accessibilité	Activa el servicio de accesibilidad
+Il a été activé avant cette version. Désactivez-le, puis activez-le à nouveau pour qu’il reçoive les boutons de volume.	Se activó antes de esta versión. Desactívalo y vuelve a activarlo para que reciba los botones de volumen.
+Cherchez « TennoDuo ». S’il est grisé : Infos sur l’appli → ⋮ → Autoriser les paramètres restreints.	Busca «TennoDuo». Si aparece en gris: Información de la app → ⋮ → Permitir ajustes restringidos.
+Ouvrir l’accessibilité	Abrir accesibilidad
+Gestes	Gestos
+Monte le volume	Sube el volumen
+Baisse le volume	Baja el volumen
+Règle le volume en continu	Cambia el volumen de forma continua
+Options	Opciones
+Volume sans attente	Volumen sin espera
+Le volume change dès l’appui, puis revient si un geste est reconnu	El volumen cambia al pulsar y vuelve atrás si se reconoce un gesto
+Seulement déverrouillé	Solo desbloqueado
+Garde le volume normal sur l’écran de verrouillage	Mantiene el volumen normal en la pantalla de bloqueo
+Rallumer l’écran	Encender la pantalla
+Rallume l’écran avant l’action si les appuis l’ont éteint	Enciende la pantalla antes de la acción si las pulsaciones la apagaron
+Confirme qu’un geste a été reconnu	Confirma que se ha reconocido un gesto
+Intervalle entre appuis	Intervalo entre pulsaciones
+Écart maximal entre deux appuis d’un même geste.	Intervalo máximo entre dos pulsaciones del mismo gesto.
+Durée de maintien avant l’appui long.	Tiempo que hay que mantener antes de la pulsación larga.
+Fonctionne quand l’écran est allumé. Pendant un appel ou une sonnerie, les boutons gardent leur rôle normal. Des appuis rapprochés pour changer vite le volume comptent comme un double ou un triple appui si vous leur avez donné une action.	Funciona con la pantalla encendida. Durante una llamada o cuando suena el timbre, los botones conservan su función normal. Las pulsaciones seguidas para cambiar rápido el volumen cuentan como doble o triple pulsación si les has dado una acción.
+Android garde toujours l’action normale du bouton : l’écran s’allume ou s’éteint à chaque appui, et l’appui long ouvre le menu ou l’assistant. Si HyperOS lance déjà quelque chose au double appui, désactivez-le dans ses raccourcis de gestes. Cinq appuis rapides peuvent déclencher l’appel d’urgence.	Android siempre conserva la acción normal del botón: la pantalla se enciende o se apaga con cada pulsación, y la pulsación larga abre el menú o el asistente. Si HyperOS ya inicia algo con la doble pulsación, desactívalo en sus atajos de gestos. Cinco pulsaciones rápidas pueden activar la llamada de emergencia.
+TennoDuo {0} · par TennoCore, d’après Xiaomi Action Remapper de nezorflame · GPLv3	TennoDuo {0} · por TennoCore, basado en Xiaomi Action Remapper de nezorflame · GPLv3
+Retour aux réglages	Volver a los ajustes
+Exporter le bouton IA	Exportar el botón IA
+Enregistre ses gestes et ses délais dans un fichier JSON	Guarda sus gestos y tiempos en un archivo JSON
+Importer le bouton IA	Importar el botón IA
+Vérifier une configuration enregistrée	Revisar una configuración guardada
+Rétablir le comportement de Xiaomi	Restaurar el comportamiento de Xiaomi
+Libère le bouton IA et conserve vos actions	Libera el botón IA y conserva tus acciones
+Tout réinitialiser	Restablecer todo
+Boutons, app et écran arrière	Botones, app y pantalla trasera
+L’app suit la langue du téléphone. En choisir une autre nécessite Android 13 ou plus récent.	La app sigue el idioma del teléfono. Elegir otro requiere Android 13 o posterior.
+Langue du téléphone	Idioma del teléfono
+Une langue du téléphone absente de cette liste s’affiche en anglais. Quelques messages techniques restent en anglais.	Si el idioma del teléfono no está en esta lista, la app se muestra en inglés. Algunos mensajes técnicos siguen en inglés.
+Apparence	Apariencia
+Couleur, mode sombre, arrondis, taille du texte	Color, modo oscuro, esquinas, tamaño del texto
+Langue	Idioma
+Démarrage	Inicio automático
+Reprendre les fonctions après un redémarrage	Reanudar las funciones después de un reinicio
+Autorisations	Permisos
+Accessibilité, notifications, Ne pas déranger	Accesibilidad, notificaciones, No molestar
+Sauvegarde	Copia de seguridad
+Exporter, importer ou réinitialiser	Exportar, importar o restablecer
+État des boutons, de l’écran arrière et journal	Estado de los botones y la pantalla trasera, y registro
+Raccourci d’app	Acceso directo de app
+Indisponible · {0}	No disponible · {0}
+ · attente 	 · espera 
+\nRépéter 	\nRepetir 
+ fois	 veces
+ étapes	 pasos
+{0} · À ajouter d’abord au centre de contrôle	{0} · Añádelo primero al centro de control
+Tuile du centre de contrôle invalide	Mosaico del centro de control no válido
+Composant de tuile invalide	Componente de mosaico no válido
+Classe de tuile invalide	Clase de mosaico no válida
+Utilisez le composant exact de la tuile	Usa el componente exacto del mosaico
+Un téléphone posé face contre table, avec l’horloge et le fond de l’app sur son écran arrière	Un teléfono boca abajo con el reloj y el fondo de la app en su pantalla trasera
+Nécessite Android 15 ou plus récent	Requiere Android 15 o posterior
+Personnaliser le bouton IA	Personalizar el botón IA
+Actions personnalisées et action de Xiaomi actives	Acciones personalizadas y acción de Xiaomi activas
+Actions personnalisées actives	Acciones personalizadas activas
+Démarrage…	Iniciando…
+En pause	En pausa
+Comportement d’origine de Xiaomi	Comportamiento original de Xiaomi
+Fonctionner avec Xiaomi	Funcionar junto a Xiaomi
+Non attribué	Sin asignar
+Test du bouton physique	Prueba del botón físico
+Arrêter l’écoute	Detener la escucha
+Tester le bouton	Probar el botón
+Téléchargement de la mise à jour · {0} %	Descargando la actualización · {0} %
+Installation de la mise à jour	Instalando la actualización
+Mise à jour disponible	Actualización disponible
+Installée {0} · Disponible {1}	Instalada {0} · Disponible {1}
+Mettre à jour	Actualizar
+Plus tard	Más tarde
+Installez et démarrez Shizuku pour attribuer des gestes.	Instala e inicia Shizuku para asignar gestos.
+Démarrez le service Shizuku, puis revenez ici.	Inicia el servicio Shizuku y vuelve aquí.
+En attente de confirmation.	Esperando confirmación.
+Autorisez l’accès pour que l’app puisse lire le bouton IA.	Permite el acceso para que la app pueda leer el botón IA.
+Configuration de Shizuku	Configuración de Shizuku
+Installer Shizuku	Instalar Shizuku
+Démarrer Shizuku	Iniciar Shizuku
+Autoriser Shizuku	Autorizar Shizuku
+Ouvrir Shizuku	Abrir Shizuku
+Personnalisation du bouton	Personalización del botón
+Autorisé	Autorizado
+Démarré · autorisez l’accès dans Écran arrière	En marcha · concede el acceso en Pantalla trasera
+Déconnecté	Desconectado
+Connexion d’entrée	Conexión de entrada
+Shizuku autorisé	Shizuku autorizado
+État du bouton	Estado del botón
+Personnalisation active	Personalización activa
+Test en lecture seule actif	Prueba de solo lectura activa
+Connexion à la source d’entrée…	Conectando con la fuente de entrada…
+Prêt à tester	Listo para probar
+Test du bouton en direct	Prueba del botón en directo
+Bouton visé	Botón objetivo
+gpio-keys · code Linux 689 (0x2B1)	gpio-keys · código Linux 689 (0x2B1)
+Écoute jusqu’à 60 secondes sans changer le comportement normal du bouton.	Escucha hasta 60 segundos sin cambiar el comportamiento normal del botón.
+Écouter sans personnaliser	Escuchar sin personalizar
+Appuyez sur le bouton IA pour voir ses événements.	Pulsa el botón IA para ver sus eventos.
+Lancez l’écoute ou activez la personnalisation pour voir les événements.	Inicia la escucha o activa la personalización para ver los eventos.
+Terminez la configuration pour tester le bouton.	Termina la configuración para probar el botón.
+Dernière action	Última acción
+Désactivation d’urgence	Desactivación de emergencia
+Ouvrir les réglages de l’écran arrière	Abrir los ajustes de la pantalla trasera
+Dépannage	Solución de problemas
+Aucun événement du bouton IA	Ningún evento del botón IA
+Arrêtez l’Expert System Bridge de Key Mapper s’il est actif, puis relancez un test.	Detén el Expert System Bridge de Key Mapper si está activo y repite la prueba.
+Après un redémarrage du téléphone	Después de reiniciar el teléfono
+Démarrez Shizuku, puis revenez ici et touchez « Reprendre ».	Inicia Shizuku, vuelve aquí y toca «Reanudar».
+Écart maximal entre deux appuis. À 0 ms, chaque appui compte seul.	Intervalo máximo entre dos pulsaciones. Con 0 ms, cada pulsación cuenta por separado.
+Durée de maintien avant l’appui long. À 0 ms, il se déclenche dès la pression.	Tiempo que hay que mantener antes de la pulsación larga. Con 0 ms, se activa al pulsar.
+Anti-rebond	Antirrebote
+Ignore les rebonds après le relâchement. À 0 ms, ce filtre est désactivé.	Ignora los rebotes al soltar. Con 0 ms, este filtro está desactivado.
+Retour haptique	Respuesta háptica
+Vibre quand un geste est reconnu	Vibra cuando se reconoce un gesto
+Service d’accessibilité	Servicio de accesibilidad
+Activé	Activado
+Nécessaire pour les boutons de volume et d’allumage, et pour les profils par app	Necesario para los botones de volumen y encendido, y para los perfiles por app
+Interactions avec l’interface	Interacciones con la interfaz
+Facultatif. Permet aux actions sur les éléments d’app et le volet de lire la fenêtre active déverrouillée.	Opcional. Permite que las acciones sobre elementos de apps y el panel lean la ventana activa desbloqueada.
+Nécessaire pour Ne pas déranger et certains changements du mode silencieux	Necesario para No molestar y algunos cambios del modo silencio
+Facultatif. Affiche le bouton Arrêter et les actions qui demandent un appui.	Opcional. Muestra el botón Detener y las acciones que requieren un toque.
+Infos sur l’app	Información de la app
+Activez le démarrage automatique et choisissez « Aucune restriction » pour la batterie si HyperOS le propose.	Activa el inicio automático y elige «Sin restricciones» para la batería si HyperOS lo ofrece.
+Lancer au démarrage	Iniciar al arrancar
+Après un redémarrage, attend Shizuku et rétablit les fonctions laissées actives. Le démarrage automatique de HyperOS doit aussi être autorisé.	Tras un reinicio, espera a Shizuku y restaura las funciones que dejaste activas. También hay que permitir el inicio automático de HyperOS.
+À l’ouverture de l’app	Al abrir la app
+Les fonctions actives reprennent dès que Shizuku est prêt	Las funciones activas se reanudan en cuanto Shizuku está listo
+Choisissez entre 1 et {0} étapes	Elige entre 1 y {0} pasos
+Choisissez entre 1 et {0} répétitions	Elige entre 1 y {0} repeticiones
+Une suite ne peut pas contenir une autre suite	Una secuencia no puede contener otra secuencia
+Le délai doit être compris entre 0 et {0} ms	La espera debe estar entre 0 y {0} ms
+Le temps total entre les actions ne doit pas dépasser une minute	El tiempo total entre acciones no debe superar un minuto
+La suite est trop longue pour être enregistrée	La secuencia es demasiado larga para guardarla
+Étape {0} : {1}	Paso {0}: {1}
+{0} actions effectuées · {1}	{0} acciones realizadas · {1}
+Suite invalide	Secuencia no válida
+Un objet de suite est attendu	Se esperaba un objeto de secuencia
+Format de suite invalide	Formato de secuencia no válido
+Nombre de répétitions invalide	Número de repeticiones no válido
+Longueur de suite invalide	Longitud de secuencia no válida
+Délai d’étape invalide	Espera del paso no válida
+Étape {0}	Paso {0}
+Délai {0} ms	Espera {0} ms
+Retirer	Quitar
+Ajouter une action	Añadir una acción
+Répétitions	Repeticiones
+Moins de répétitions	Menos repeticiones
+Plus de répétitions	Más repeticiones
+Enregistrer la suite	Guardar la secuencia
+Délai avant l’action suivante	Espera antes de la acción siguiente
+Millisecondes (0–10000)	Milisegundos (0–10000)
+Appliquer	Aplicar
+vers le haut	hacia arriba
+vers le bas	hacia abajo
+à gauche	a la izquierda
+à droite	a la derecha
+balayer 	deslizar 
+ puis 	 y después 
+appui	toque
+double appui	doble toque
+triple appui	triple toque
+ maintenu	 mantenido
+{0} à 1 doigt	{0} con 1 dedo
+{0} à {1} doigts	{0} con {1} dedos
+Effectuer un geste TalkBack	Hacer un gesto de TalkBack
+Accessibilité · exploration tactile	Accesibilidad · exploración táctil
+Activez le service d’accessibilité de l’app	Activa el servicio de accesibilidad de la app
+Activez d’abord l’exploration tactile de TalkBack	Activa primero la exploración táctil de TalkBack
+Android a annulé le geste TalkBack	Android canceló el gesto de TalkBack
+{0} envoyé à l’exploration tactile	{0} enviado a la exploración táctil
+Toujours	Siempre
+Écran allumé	Pantalla encendida
+Écran éteint	Pantalla apagada
+Appareil déverrouillé	Dispositivo desbloqueado
+Appareil verrouillé	Dispositivo bloqueado
+Aucune lecture	Sin reproducción
+Connecté en Wi-Fi	Conectado por Wi-Fi
+Non connecté en Wi-Fi	No conectado por Wi-Fi
+Hors charge	Sin cargar
+Portrait	Vertical
+Paysage	Horizontal
+Casque connecté	Auriculares conectados
+Casque déconnecté	Auriculares desconectados
+Le téléchargement ne correspond pas à l’APK publiée. Touchez « Mettre à jour » pour réessayer.	La descarga no coincide con el APK publicado. Toca «Actualizar» para volver a intentarlo.
+Téléchargement impossible. Vérifiez la connexion et l’espace libre, puis réessayez.	No se pudo descargar. Revisa la conexión y el espacio libre e inténtalo de nuevo.
+Android n’a pas pu ouvrir la confirmation. Réessayez.	Android no pudo abrir la confirmación. Inténtalo de nuevo.
+Mise à jour annulée. Vous pouvez réessayer.	Actualización cancelada. Puedes volver a intentarlo.
+Libérez de l’espace, puis réessayez.	Libera espacio e inténtalo de nuevo.
+Android a bloqué cette mise à jour. Vérifiez les autorisations d’installation.	Android bloqueó esta actualización. Revisa los permisos de instalación.
+L’APK est incompatible avec l’app installée : leur signature diffère.	El APK no es compatible con la app instalada: la firma es distinta.
+Android n’a pas pu installer la mise à jour. Votre version actuelle est toujours installée.	Android no pudo instalar la actualización. Tu versión actual sigue instalada.
+Appel téléphonique	Llamada telefónica
+Déverrouillez pour plus de détails	Desbloquea para ver más detalles
+Haut-parleur	Altavoz
+L’app Téléphone gère le son de cet appel	La app Teléfono gestiona el sonido de esta llamada
+Espace	Espacio
+Entrée	Intro
+Masquer	Ocultar
+Le flux dépasse 256 Ko	El flujo supera los 256 KB
+Un objet JSON est attendu	Se esperaba un objeto JSON
+Enregistrez un jeton pour ce serveur	Guarda un token para este servidor
+Une liste d’entités est attendue	Se esperaba una lista de entidades
+Saisissez une adresse HTTPS	Escribe una dirección HTTPS
+Le serveur a répondu {0}	El servidor respondió {0}
+À proximité	Cerca
+Choisissez une ville ou autorisez la position approximative	Elige una ciudad o permite la ubicación aproximada
+Ville introuvable	Ciudad no encontrada
+Dégagé	Despejado
+Nuageux	Nublado
+Brouillard	Niebla
+Identifiant d’entité invalide	Identificador de entidad no válido
+Service invalide	Servicio no válido
+Le chemin de la valeur n’existe pas	La ruta del valor no existe
+Choisissez un champ texte ou numérique	Elige un campo de texto o numérico
+Ouvrez à nouveau le fichier	Vuelve a abrir el archivo
+Aucun relevé pour cette période	Sin lectura para este periodo
+Aucun pourcentage d’utilisation pour cette période	Sin porcentaje de uso para este periodo
+Luminosité automatique	Brillo automático
+Capture de l’écran arrière enregistrée	Captura de la pantalla trasera guardada
+Capture d’écran	Captura de pantalla
+Enregistrement de l’écran arrière sauvegardé	Grabación de la pantalla trasera guardada
+Enregistrement arrêté	Grabación detenida
+Filmer 1 min	Grabar 1 min
+Arrêter l’enregistrement	Detener la grabación
+Commandes rapides	Controles rápidos
+Mode silencieux	Modo silencio
+Mode sonore mis à jour	Modo de sonido actualizado
+Données mobiles	Datos móviles
+Autorisez d’abord l’accès à Shizuku	Autoriza primero el acceso a Shizuku
+Shizuku déconnecté	Shizuku desconectado
+Choisissez une action sur l’écran avant	Elige una acción en la pantalla frontal
+Déverrouillez le téléphone pour cette action	Desbloquea el teléfono para esta acción
+EEE d MMM	EEE d MMM
+Apps épinglées	Apps fijadas
+Choisir les apps épinglées	Elegir las apps fijadas
+Balayer vers le haut pour ouvrir les apps	Deslizar hacia arriba para abrir las apps
+Disposition et clavier	Disposición y teclado
+Disposition	Disposición
+Colonnes	Columnas
+Afficher le nom des apps	Mostrar el nombre de las apps
+Ouvrir le clavier à l’arrière	Abrir el teclado detrás
+Clavier arrière compact	Teclado trasero compacto
+Utilisez le clavier compact si ce téléphone affiche le clavier système à l’avant.	Usa el teclado compacto si este teléfono muestra el teclado del sistema delante.
+Affichage par app	Pantalla por app
+Densité	Densidad
+Largeur de la fenêtre	Anchura de la ventana
+Désépingler	Desfijar
+Épingler des apps	Fijar apps
+Rechercher une app	Buscar una app
+Afficher l’horloge personnalisée	Mostrar el reloj personalizado
+Format de l’heure	Formato de la hora
+Importer une police	Importar una fuente
+Utiliser la police du système	Usar la fuente del sistema
+Police	Fuente
+Couleur de l’horloge	Color del reloj
+Seconde couleur	Segundo color
+Taille et position	Tamaño y posición
+Taille	Tamaño
+Position horizontale	Posición horizontal
+Position verticale	Posición vertical
+Rotation	Rotación
+Style de l’horloge	Estilo del reloj
+Épaisseur	Grosor
+Espacement	Espaciado
+Ombre	Sombra
+Format de la date	Formato de la fecha
+Plaque derrière l’horloge	Placa detrás del reloj
+Couleur de la plaque	Color de la placa
+Opacité de la plaque	Opacidad de la placa
+Couleur	Color
+Forme	Forma
+Angle	Ángulo
+Trois couleurs	Tres colores
+Faire tourner le dégradé	Girar el degradado
+Première couleur	Primer color
+Couleur du fond	Color de fondo
+Deuxième couleur	Segundo color
+Troisième couleur	Tercer color
+Couleur secondaire	Color secundario
+Vitesse de l’animation	Velocidad de la animación
+Choisir une vidéo	Elegir un vídeo
+Choisir une photo	Elegir una foto
+Cadrage	Encuadre
+Zoom	Zoom
+Décalage horizontal	Desplazamiento horizontal
+Décalage vertical	Desplazamiento vertical
+Lecture de la vidéo	Reproducción del vídeo
+Début (s)	Inicio (s)
+Fin (s)	Fin (s)
+Retouches	Retoques
+Contraste, couleurs et flou	Contraste, colores y desenfoque
+Contraste	Contraste
+Flou	Desenfoque
+Voile et vignette	Velo y viñeta
+Voile de couleur	Velo de color
+Couleur du voile	Color del velo
+Vignette	Viñeta
+Annuler les retouches	Deshacer los retoques
+Effets du fond d’écran	Efectos del fondo
+Effet météo	Efecto meteorológico
+Finition des cartes	Acabado de las tarjetas
+Délai d’inactivité (secondes)	Tiempo de inactividad (segundos)
+Cadran assombri	Esfera atenuada
+Utiliser la position approximative	Usar la ubicación aproximada
+Ville	Ciudad
+Température	Temperatura
+Open-Meteo utilise le lieu choisi pour fournir la météo actuelle.	Open-Meteo usa el lugar elegido para dar el tiempo actual.
+Adresse HTTPS du serveur	Dirección HTTPS del servidor
+Identifiant de l’entité	Identificador de la entidad
+Jeton d’accès	Token de acceso
+Enregistrer le jeton	Guardar el token
+Oublier le jeton	Olvidar el token
+Parcourir les entités	Explorar las entidades
+Choisir une entité	Elegir una entidad
+Rechercher une entité	Buscar una entidad
+Chargement des entités…	Cargando entidades…
+Action à l’appui (domaine.service)	Acción al pulsar (dominio.servicio)
+JSON personnalisé	JSON personalizado
+URL HTTPS du flux	URL HTTPS del flujo
+Chemin de la valeur	Ruta del valor
+Libellé de la carte	Nombre de la tarjeta
+État	Estado
+Anneaux d’utilisation Claude	Anillos de uso de Claude
+Dessiner des anneaux autour des caméras	Dibujar anillos alrededor de las cámaras
+Afficher les anneaux sur le fond	Mostrar los anillos sobre el fondo
+Animer les compagnons	Animar a los compañeros
+Centre des caméras depuis la gauche (%)	Centro de las cámaras desde la izquierda (%)
+Centre de la caméra du haut (%)	Centro de la cámara superior (%)
+Centre de la caméra du bas (%)	Centro de la cámara inferior (%)
+Rayon (% de la hauteur)	Radio (% de la altura)
+Choisissez un fichier JSON de barre d’état ou un flux HTTPS pour chaque compte. L’écran arrière lit ses champs rate_limits.	Elige un archivo JSON de barra de estado o un flujo HTTPS para cada cuenta. La pantalla trasera lee sus campos rate_limits.
+Compte {0}	Cuenta {0}
+Nom du compte	Nombre de la cuenta
+Choisir un fichier JSON	Elegir un archivo JSON
+Retirer le fichier	Quitar el archivo
+Mesure	Medida
+Couleur de l’anneau	Color del anillo
+Afficher le compagnon	Mostrar el compañero
+Compagnon	Compañero
+Activer le profil	Activar el perfil
+Déclencheur	Activador
+À l’activation	Al activarse
+Inactivité (secondes)	Inactividad (segundos)
+Aperçu de l’écran arrière	Vista previa de la pantalla trasera
+Choisir un fond d’écran	Elegir un fondo de pantalla
+Déplié	Desplegado
+Replié	Plegado
+Raccourcis	Atajos
+Afficher le fond sur l’écran arrière	Mostrar el fondo en la pantalla trasera
+Configurer l’écran arrière	Configurar la pantalla trasera
+L’écran arrière de Xiaomi est affiché pour l’instant	Por ahora se muestra la pantalla trasera de Xiaomi
+Autorisez Shizuku pour utiliser l’écran arrière	Autoriza Shizuku para usar la pantalla trasera
+Horloge de la galerie	Reloj de la galería
+Cartes d’aperçu	Tarjetas rápidas
+Aperçu du fond	Vista previa del fondo
+Aperçu des cartes	Vista previa de las tarjetas
+Comportement des cartes	Comportamiento de las tarjetas
+Taille des cartes	Tamaño de las tarjetas
+Autoriser les infos des accessoires	Permitir la información de los accesorios
+Autoriser l’accès à l’agenda	Permitir el acceso a la agenda
+Afficher les titres des événements une fois déverrouillé	Mostrar los títulos de los eventos al desbloquear
+Lecteur	Reproductor
+Paroles synchronisées via LRCLIB	Letra sincronizada mediante LRCLIB
+La recherche de paroles envoie le titre, l’artiste et l’album à LRCLIB.	La búsqueda de letras envía el título, el artista y el álbum a LRCLIB.
+Couleurs du lecteur	Colores del reproductor
+Accès	Acceso
+Aperçu des activités	Vista previa de las actividades
+Aperçu des notifications	Vista previa de las notificaciones
+Autoriser les curseurs d’appel et d’alarme une fois verrouillé	Permitir los controles de llamada y alarma con el teléfono bloqueado
+Actions épinglées	Acciones fijadas
+Libellé de la tuile	Nombre del mosaico
+Icône	Icono
+Disponible une fois verrouillé	Disponible con el teléfono bloqueado
+Modifier	Cambiar
+Photos, GIF et rotation	Fotos, GIF y rotación
+Partager vers l’arrière	Compartir hacia atrás
+Partagez un texte ou une image depuis n’importe quelle app vers « Épingler à l’arrière ». Recadrez la photo, puis ouvrez « Notes et photos épinglées » à l’arrière.	Comparte un texto o una imagen desde cualquier app con «Fijar detrás». Recorta la foto y abre «Notas y fotos fijadas» en la pantalla trasera.
+Balayer à trois doigts vers le haut pour recadrer	Deslizar tres dedos hacia arriba para recortar
+L’exploration tactile d’Android change le fonctionnement des appuis et des gestes tant que ce raccourci est actif. Vous pouvez aussi attribuer « Recadrer l’écran avant vers l’arrière » au bouton IA.	La exploración táctil de Android cambia los toques y gestos mientras este atajo está activo. También puedes asignar «Recortar la pantalla frontal hacia atrás» al botón IA.
+Taille des notes	Tamaño de las notas
+Écrire une note ou choisir une photo	Escribir una nota o elegir una foto
+Raccourcis des panneaux	Atajos de los paneles
+Choisissez ce qui s’ouvre depuis le bouton des panneaux. Le fond d’écran reste visible.	Elige qué se abre desde el botón de los paneles. El fondo sigue visible.
+Aperçu · {0}	Vista previa · {0}
+Retour à « {0} »	Volver a «{0}»
+Sur le fond d’écran	Sobre el fondo de pantalla
+Bannières de notification	Avisos de notificación
+Animation de charge	Animación de carga
+Anneaux des caméras	Anillos de las cámaras
+Couleur, transparence et bouton d’ouverture	Color, transparencia y botón de apertura
+Contenu des panneaux	Contenido de los paneles
+Balayage vers l’appareil photo	Deslizar hacia la cámara
+Tuile Quick Switch	Mosaico Quick Switch
+Choisir l’ordre ou ajouter le jardin	Elegir el orden o añadir el jardín
+Comportement de l’écran	Comportamiento de la pantalla
+Durées et configuration	Tiempos y configuración
+Réveil, horaires et reprise	Encendido, horarios y reanudación
+Rétablir l’écran arrière de Xiaomi	Restaurar la pantalla trasera de Xiaomi
+Configurer : {0}	Configurar: {0}
+Afficher les apps épinglées dans les panneaux	Mostrar las apps fijadas en los paneles
+Afficher dans les panneaux : {0}	Mostrar en los paneles: {0}
+Autoriser les médias et les cartes	Permitir multimedia y tarjetas
+Choisissez « TennoDuo : médias et notifications ».	Elige «TennoDuo: multimedia y notificaciones».
+Panneaux	Paneles
+Couleur du panneau	Color del panel
+Opacité du panneau	Opacidad del panel
+Arrondi	Esquinas
+Largeur maximale	Anchura máxima
+Hauteur maximale	Altura máxima
+Bouton des panneaux	Botón de los paneles
+Emplacement	Posición
+Opacité	Opacidad
+Couleur du bouton	Color del botón
+Avancer {0}	Adelantar {0}
+Couleur choisie	Color elegido
+Horloge et cartes	Reloj y tarjetas
+Activités en direct et notifications	Actividades en directo y notificaciones
+Ouvrir une app	Abrir una app
+Notes et photos épinglées	Notas y fotos fijadas
+Cartes connectées et anneaux	Tarjetas conectadas y anillos
+Always-on et mode poche	Always-on y modo bolsillo
+Profils automatiques	Perfiles automáticos
+Éléments libres	Elementos libres
+Style des panneaux	Estilo de los paneles
+Fond	Fondo
+Plus	Más
+Activités en direct	Actividades en directo
+Jardin à toucher	Jardín táctil
+Aucune alarme	Ninguna alarma
+Accès à l’agenda désactivé	Acceso a la agenda desactivado
+Aucun événement cette semaine	Ningún evento esta semana
+Événement	Evento
+Événement de l’agenda	Evento de la agenda
+ · maintenant	 · ahora
+ · dans {0} min	 · en {0} min
+Agenda indisponible	Agenda no disponible
+Heure	Hora
+Heures seules	Solo las horas
+Minutes	Minutos
+Heure en lettres	Hora en palabras
+Date longue	Fecha larga
+Jour	Día
+Numéro du jour	Número del día
+Mois	Mes
+Année	Año
+État de charge	Estado de carga
+Titre en lecture	Título en reproducción
+Salutation	Saludo
+Format libre	Formato libre
+EEEE d MMMM	EEEE, d 'de' MMMM
+Bonjour	Hola
+Bonsoir	Buenas noches
+Modifier : {0}	Cambiar: {0}
+Éléments sur le fond	Elementos sobre el fondo
+Posez l’heure, une phrase, la batterie ou une image où vous voulez.	Coloca la hora, una frase, la batería o una imagen donde quieras.
+Texte vide	Texto vacío
+Ajouter	Añadir
+Faites glisser l’élément dans l’aperçu pour le placer.	Arrastra el elemento en la vista previa para colocarlo.
+Texte	Texto
+Insérer une information	Insertar información
+Format libre : HH heures, mm minutes, EEEE jour, d numéro, MMMM mois. Le texte fixe va entre apostrophes.	Formato libre: HH horas, mm minutos, EEEE día, d número, MMMM mes. El texto fijo va entre apóstrofos.
+Choisir une image	Elegir una imagen
+Changer d’image	Cambiar la imagen
+Style du texte	Estilo del texto
+Espacement des lettres	Espaciado entre letras
+Plaque derrière le texte	Placa detrás del texto
+Horizontale	Horizontal
+Verticale	Vertical
+Dupliquer	Duplicar
+Premier plan	Traer al frente
+Supprimer	Eliminar
+Tous les éléments	Todos los elementos
+Aucun fichier choisi	Ningún archivo elegido
+Impossible d’ouvrir {0}	No se puede abrir {0}
+Impossible d’ouvrir ce dossier	No se puede abrir esta carpeta
+Trop de sous-dossiers	Demasiadas subcarpetas
+Aucune page .html trouvée	No se encontró ninguna página .html
+Impossible d’enregistrer ce fond	No se pudo guardar este fondo
+Impossible de relire ce fond	No se pudo volver a leer este fondo
+Trop de fichiers (maximum {0})	Demasiados archivos (máximo {0})
+Ce fond dépasse 200 Mo	Este fondo supera los 200 MB
+Chemin de fichier refusé	Ruta de archivo rechazada
+Nom de fichier réservé	Nombre de archivo reservado
+Impossible d’enregistrer la page	No se pudo guardar la página
+Aurore	Aurora
+Voiles lumineux et grande horloge	Velos luminosos y reloj grande
+Orbite	Órbita
+Anneaux qui suivent l’heure et la batterie	Anillos que siguen la hora y la batería
+Terminal	Terminal
+Pluie de code et informations du téléphone	Lluvia de código e información del teléfono
+Particules	Partículas
+Un réseau qui réagit au doigt	Una red que reacciona al dedo
+Synthwave	Synthwave
+Soleil rétro et grille en mouvement	Sol retro y cuadrícula en movimiento
+Page de départ	Página inicial
+Un modèle commenté pour créer le vôtre	Un modelo comentado para crear el tuyo
+Activez le service d’accessibilité facultatif de l’app	Activa el servicio de accesibilidad opcional de la app
+Déverrouillez le téléphone avant la capture	Desbloquea el teléfono antes de la captura
+Capture d’écran indisponible ({0})	Captura de pantalla no disponible ({0})
+Recadrage d’écran	Recorte de pantalla
+Impossible d’ouvrir l’éditeur de recadrage	No se pudo abrir el editor de recorte
+Choisissez la zone à épingler	Elige la zona que quieres fijar
+Image de l’activité	Imagen de la actividad
+Autorisez l’accès aux médias et notifications sur l’écran avant.	Permite el acceso a multimedia y notificaciones en la pantalla frontal.
+Impossible d’effacer	No se pudo borrar
+Vos trajets, appels, minuteurs et livraisons apparaîtront ici.	Tus trayectos, llamadas, temporizadores y entregas aparecerán aquí.
+Vous êtes à jour.	Estás al día.
+Tout effacer	Borrar todo
+Cette action a expiré	Esta acción ha caducado
+Effacer	Borrar
+Lancez une musique ou un podcast, et autorisez l’accès aux médias dans les paramètres.	Pon música o un pódcast y permite el acceso multimedia en Ajustes.
+Pochette de l’album	Carátula del álbum
+Volume · {0}	Volumen · {0}
+Aucune parole synchronisée	Sin letra sincronizada
+En attente des paroles	Esperando la letra
+Choisissez une image dans le sélecteur du système	Elige una imagen en el selector del sistema
+Cette image n’a pas pu être ouverte.	No se pudo abrir esta imagen.
+Épingler à l’arrière	Fijar detrás
+Note	Nota
+Recadrage horizontal	Recorte horizontal
+Recadrage vertical	Recorte vertical
+Choisir une image ou une capture	Elegir una imagen o captura
+Utiliser du texte	Usar texto
+Impossible d’enregistrer cet élément	No se pudo guardar este elemento
+Partagez une note, un billet ou une photo vers « Épingler à l’arrière ».	Comparte una nota, una entrada o una foto con «Fijar detrás».
+Photo épinglée	Foto fijada
+Déverrouillez et ouvrez l’écran arrière	Desbloquea y abre la pantalla trasera
+Capture de l’écran arrière indisponible	Captura de la pantalla trasera no disponible
+Fermer le panneau	Cerrar el panel
+Ouvrir les panneaux	Abrir los paneles
+Aucun panneau disponible.	Ningún panel disponible.
+Déverrouillez pour voir : {0}	Desbloquea para ver: {0}
+Déverrouiller	Desbloquear
+Action indisponible	Acción no disponible
+Aucune carte à afficher.	No hay tarjetas que mostrar.
+Haut-parleur du téléphone	Altavoz del teléfono
+Actualisation…	Actualizando…
+Niveau inconnu	Nivel desconocido
+Épinglez des apps dans Écran arrière → Ouvrir une app.	Fija apps en Pantalla trasera → Abrir una app.
+Indisponible	No disponible
+Connexion…	Conectando…
+Exécuter l’action	Ejecutar la acción
+Mis à jour à 	Actualizado a las 
+Lecture…	Leyendo…
+{0} min avant remise à zéro	{0} min hasta el reinicio
+Ajoutez une entité Home Assistant, un flux JSON ou une source d’utilisation dans Cartes connectées.	Añade una entidad de Home Assistant, un flujo JSON o una fuente de uso en Tarjetas conectadas.
+Actualiser	Actualizar
+Touchez la fleur · {0}   Record {1}	Toca la flor · {0}   Récord {1}
+Déverrouillez le téléphone pour ouvrir une app	Desbloquea el teléfono para abrir una app
+Le service de l’écran arrière est indisponible	El servicio de la pantalla trasera no está disponible
+Écran arrière indisponible	Pantalla trasera no disponible
+L’app n’est plus installée	La app ya no está instalada
+Une autre app occupe l’écran arrière	Otra app ocupa la pantalla trasera
+Cet écran a refusé son clavier	Esta pantalla rechazó su teclado
+Le clavier système ne peut pas s’ouvrir ici. Le clavier arrière compact est disponible dans les réglages « Ouvrir une app ».	El teclado del sistema no puede abrirse aquí. El teclado trasero compacto está en los ajustes de «Abrir una app».
+« {0} » ajouté	«{0}» añadido
+Code	Código
+Importer .html ou .zip	Importar .html o .zip
+Importer un dossier	Importar una carpeta
+Pour une page avec des images, des styles ou des scripts à part, sélectionnez tous les fichiers ensemble, ou importez le .zip ou le dossier.	Si la página tiene imágenes, estilos o scripts aparte, selecciona todos los archivos juntos, o importa el .zip o la carpeta.
+Ajouter un exemple	Añadir un ejemplo
+Erreur dans la page	Error en la página
+Recharger la page	Recargar la página
+Réglages de « {0} »	Ajustes de «{0}»
+Valeurs par défaut	Valores predeterminados
+Affichage de la page	Visualización de la página
+Échelle	Escala
+Images par seconde	Imágenes por segundo
+Réagir au toucher	Reaccionar al tacto
+Fond transparent, sur la galerie	Fondo transparente, sobre la galería
+Son	Sonido
+Partager batterie, musique et météo avec la page	Compartir batería, música y tiempo con la página
+Autoriser Internet	Permitir Internet
+Par défaut, les connexions de la page sont bloquées. Si vous autorisez Internet, elle peut contacter n’importe quel site et lui transmettre les données partagées ci-dessus : ne le faites que pour une page de confiance. Ce choix ne vaut que pour cette page.	De forma predeterminada, las conexiones de la página están bloqueadas. Si permites Internet, puede contactar con cualquier sitio y enviarle los datos compartidos arriba: hazlo solo con una página de confianza. Esta opción solo vale para esta página.
+Supprimer « {0} » ?	¿Eliminar «{0}»?
+La copie enregistrée dans l’app est supprimée. Votre fichier d’origine n’est pas touché.	Se elimina la copia guardada en la app. Tu archivo original no se toca.
+Cette page est trop longue pour l’éditeur. Modifiez-la ailleurs, puis importez-la à nouveau.	Esta página es demasiado larga para el editor. Edítala en otro sitio y vuelve a importarla.
+CODE HTML	CÓDIGO HTML
+Enregistré	Guardado
+Enregistrer et afficher	Guardar y mostrar
+Page enregistrée et rechargée	Página guardada y recargada
+Ce fichier est trop gros pour un thème	Este archivo es demasiado grande para un tema
+Ce fichier n’est pas un thème	Este archivo no es un tema
+Thème importé	Tema importado
+Mon thème	Mi tema
+Impossible d’écrire ce fichier	No se puede escribir este archivo
+Thème exporté	Tema exportado
+« {0} » ajouté à vos thèmes	«{0}» añadido a tus temas
+Revenir à l’apparence précédente	Volver al aspecto anterior
+Thèmes prêts à l’emploi	Temas listos para usar
+Mes thèmes	Mis temas
+Nom du thème	Nombre del tema
+Thème enregistré	Tema guardado
+Enregistrer l’apparence actuelle	Guardar el aspecto actual
+Exporter	Exportar
+Le fichier exporté ne contient ni vos images, ni vos polices, ni vos pages HTML.	El archivo exportado no contiene tus imágenes, fuentes ni páginas HTML.
+Choisissez une page HTML	Elige una página HTML
+Le moteur web d’Android (WebView) est indisponible.	El motor web de Android (WebView) no está disponible.
+ (ligne {0})	 (línea {0})
+La page s’est arrêtée. Elle utilise peut-être trop de mémoire.	La página se detuvo. Puede que use demasiada memoria.
+Internet désactivé	Internet desactivado
+Introuvable	No encontrado
+Action du bouton désactivée	Acción del botón desactivada
+Les suites doivent être exécutées par la session active	Las secuencias debe ejecutarlas la sesión activa
+Cette ancienne action demande des droits indisponibles via l’accessibilité. Choisissez une nouvelle action.	Esta acción antigua necesita permisos no disponibles mediante accesibilidad. Elige otra acción.
+Déverrouillez l’écran pour faire une capture.	Desbloquea la pantalla para hacer una captura.
+Capture d’écran demandée	Captura de pantalla solicitada
+ : demandé	: solicitado
+Appareil photo sécurisé demandé	Cámara segura solicitada
+Appareil photo demandé	Cámara solicitada
+Cette app ou ce profil ne peut pas être lancé	No se puede iniciar esta app o este perfil
+Application	Aplicación
+Lancement de l’application demandé	Inicio de la aplicación solicitado
+Sonnerie coupée	Timbre silenciado
+Sonnerie normale	Timbre normal
+Accordez l’accès Ne pas déranger dans les paramètres Android	Concede el acceso a No molestar en los ajustes de Android
+Choisissez une URL HTTP ou HTTPS	Elige una URL HTTP o HTTPS
+Lien web	Enlace web
+Ouverture du lien demandée	Apertura del enlace solicitada
+Action de paramètres invalide	Acción de ajustes no válida
+Page de paramètres indisponible sur cet appareil	Página de ajustes no disponible en este dispositivo
+Paramètres Android	Ajustes de Android
+Page de paramètres demandée	Página de ajustes solicitada
+Intent personnalisé	Intent personalizado
+Android n’a pas accordé l’accès aux raccourcis	Android no ha concedido el acceso a los accesos directos
+Lancement du raccourci demandé	Inicio del acceso directo solicitado
+Ce raccourci n’est plus disponible	Este acceso directo ya no está disponible
+Ouvrez l’app pour lancer ce raccourci sur cette version d’Android	Abre la app para iniciar este acceso directo en esta versión de Android
+Cette ancienne action exécute une commande shell. Choisissez une action prise en charge.	Esta acción antigua ejecuta un comando de shell. Elige una acción compatible.
+Service de l’appareil photo indisponible	Servicio de cámara no disponible
+Lampe torche indisponible ou appareil photo utilisé	Linterna no disponible o cámara en uso
+Le réglage d’intensité nécessite Android 13+	El ajuste de intensidad requiere Android 13+
+Ce flash a une intensité fixe	Este flash tiene una intensidad fija
+Lampe torche au niveau {0} sur {1}	Linterna al nivel {0} de {1}
+Lampe torche allumée	Linterna encendida
+Lampe torche éteinte	Linterna apagada
+Les URI file ne sont pas pris en charge	Los URI file no son compatibles
+Lancement demandé : {0}	Inicio solicitado: {0}
+Action Shizuku inconnue	Acción de Shizuku desconocida
+Un test en lecture seule ne peut pas capturer le bouton	Una prueba de solo lectura no puede capturar el botón
+Session déjà utilisée	Sesión ya utilizada
+Arrêté	Detenido
+Bibliothèque native indisponible : {0}	Biblioteca nativa no disponible: {0}
+Échec de la session d’entrée : {0}	Error de la sesión de entrada: {0}
+Une URL HTTP ou HTTPS est attendue	Se esperaba una URL HTTP o HTTPS
+Error: La tuile n’est plus installée	Error: El mosaico ya no está instalado
+Ce composant n’est pas une tuile activée du centre de contrôle	Este componente no es un mosaico activado del centro de control
+cette tuile	este mosaico
+Error: Ajoutez d’abord {0} au centre de contrôle	Error: Añade primero {0} al centro de control
+Session de personnalisation inactive	Sesión de personalización inactiva
+Error: l’action précédente est encore en cours	Error: la acción anterior sigue en curso
+Error: l’action a pris trop de temps	Error: la acción tardó demasiado
+Couper le son des médias	Silenciar multimedia
+Augmenter le volume des médias	Subir el volumen multimedia
+Diminuer le volume des médias	Bajar el volumen multimedia
+Écran d’accueil	Pantalla de inicio
+Lire le modèle de l’appareil	Leer el modelo del dispositivo
+Lire la version d’Android	Leer la versión de Android
+Arrêt de la session d’entrée…	Deteniendo la sesión de entrada…
+Connexion au bouton IA…	Conectando con el botón IA…
+Android a refusé de démarrer le service d’entrée : {0}	Android rechazó iniciar el servicio de entrada: {0}
+Service de personnalisation démarré	Servicio de personalización iniciado
+Service de test en lecture seule démarré	Servicio de prueba de solo lectura iniciado
+Personnalisation désactivée. L’action d’origine de Xiaomi est disponible.	Personalización desactivada. La acción original de Xiaomi está disponible.
+Le mode du bouton a changé. Touchez « Reprendre » pour l’appliquer.	El modo del botón ha cambiado. Toca «Reanudar» para aplicarlo.
+Impossible de démarrer la session d’entrée : {0}	No se pudo iniciar la sesión de entrada: {0}
+Connexion de l’assistant pour une interception sûre	Conectando el asistente para una intercepción segura
+Connexion de l’assistant pour fonctionner avec Xiaomi	Conectando el asistente para funcionar junto a Xiaomi
+Connexion de l’assistant pour le test du bouton	Conectando el asistente para la prueba del botón
+Personnalisation active · Arrêter rétablit le bouton d’origine	Personalización activa · Detener restaura el botón original
+Personnalisation active · l’action d’origine s’exécute aussi	Personalización activa · la acción original también se ejecuta
+Test du bouton en lecture seule · se termine après une minute	Prueba del botón de solo lectura · termina tras un minuto
+Test du bouton terminé. Les événements récents restent visibles.	Prueba del botón terminada. Los eventos recientes siguen visibles.
+Assistant d’entrée connecté	Asistente de entrada conectado
+L’assistant d’entrée n’a pas pu démarrer : {0}	No se pudo iniciar el asistente de entrada: {0}
+Shizuku n’a pas pu se connecter à l’assistant d’entrée : {0}	Shizuku no pudo conectar con el asistente de entrada: {0}
+L’assistant d’entrée n’a pas démarré. Vérifiez Shizuku et réessayez.	El asistente de entrada no se inició. Revisa Shizuku e inténtalo de nuevo.
+L’assistant d’entrée ne répond plus. Le bouton d’origine a été rétabli.	El asistente de entrada dejó de responder. Se ha restaurado el botón original.
+Assistant d’entrée déconnecté. Vérifiez Shizuku et réessayez.	Asistente de entrada desconectado. Revisa Shizuku e inténtalo de nuevo.
+Shizuku déconnecté. Redémarrez-le et reprenez depuis la page Bouton.	Shizuku desconectado. Reinícialo y reanuda desde la página Botones.
+Test du bouton arrêté.	Prueba del botón detenida.
+Arrêt d’urgence. Bouton IA maintenu huit secondes.	Parada de emergencia. Botón IA mantenido ocho segundos.
+La suite a pris trop de temps	La secuencia tardó demasiado
+Suite arrêtée après un changement de configuration	Secuencia detenida tras un cambio de configuración
+Action indisponible : {0}	Acción no disponible: {0}
+Ignoré : {0} ({1})	Omitido: {0} ({1})
+File d’actions occupée. Appuyez à nouveau.	Cola de acciones ocupada. Pulsa de nuevo.
+Lancez le test pour vérifier le bouton IA.	Inicia la prueba para comprobar el botón IA.
+Shizuku s’est déconnecté pendant le démarrage.	Shizuku se desconectó durante el inicio.
+Accès à Shizuku accordé. Démarrage du test du bouton…	Acceso a Shizuku concedido. Iniciando la prueba del botón…
+Accès à Shizuku refusé. Autorisez-le pour lire le bouton IA.	Acceso a Shizuku rechazado. Permítelo para leer el botón IA.
+Connecté et autorisé	Conectado y autorizado
+Connecté · autorisation requise	Conectado · se requiere autorización
+Installé et déconnecté	Instalado y desconectado
+Reprise de la personnalisation enregistrée	Reanudando la personalización guardada
+Mettez à jour Shizuku vers la version 13 ou plus récente.	Actualiza Shizuku a la versión 13 o posterior.
+Ouvrez « Applications autorisées » dans Shizuku et autorisez TennoDuo.	Abre «Aplicaciones autorizadas» en Shizuku y permite TennoDuo.
+Demande d’autorisation	Solicitando autorización
+Shizuku n’a pas pu demander l’accès : {0}	Shizuku no pudo solicitar el acceso: {0}
+Ouvrez Paramètres Android → Accessibilité → TennoDuo.	Abre Ajustes de Android → Accesibilidad → TennoDuo.
+Démarrez Shizuku et autorisez l’accès avant d’activer la personnalisation.	Inicia Shizuku y autoriza el acceso antes de activar la personalización.
+Impossible d’enregistrer les réglages ({0}).	No se pudieron guardar los ajustes ({0}).
+Démarrez d’abord Shizuku et autorisez l’accès.	Inicia primero Shizuku y autoriza el acceso.
+Connexion au bouton physique…	Conectando con el botón físico…
+Personnalisation arrêtée. Impossible d’enregistrer la désactivation : {0}	Personalización detenida. No se pudo guardar la desactivación: {0}
+Actions du bouton et rappels	Acciones del botón y recordatorios
+Arrêter le test	Detener la prueba
+Arrêter	Detener
+Activez les notifications d’actions du bouton pour ouvrir cette action en arrière-plan.	Activa las notificaciones de acciones del botón para abrir esta acción en segundo plano.
+Appuyez pour ouvrir	Toca para abrir
+Touchez la notification pour ouvrir {0}	Toca la notificación para abrir {0}
+Téléphone redémarré · reprise des fonctions actives	Teléfono reiniciado · reanudando las funciones activas
+Android a bloqué la reprise au démarrage ({0})	Android bloqueó la reanudación al arrancar ({0})
+En attente de Shizuku pour rétablir les fonctions actives	Esperando a Shizuku para restaurar las funciones activas
+Écran arrière rétabli au démarrage	Pantalla trasera restaurada al arrancar
+En attente de Shizuku · ouvrez-le pour terminer le démarrage	Esperando a Shizuku · ábrelo para terminar el inicio
+Shizuku prêt · reprise de la personnalisation du bouton	Shizuku listo · reanudando la personalización del botón
+Démarrage automatique	Inicio automático
+Personnalisation arrêtée depuis la notification.	Personalización detenida desde la notificación.
+Action demandée	Acción solicitada
+Ouverture demandée	Apertura solicitada
+Bouton d’allumage : lecture impossible ({0})	Botón de encendido: no se puede leer ({0})
+Bouton d’allumage : écoute active	Botón de encendido: escucha activa
+Volume +	Volumen +
+Volume −	Volumen −
+Allumage	Encendido
+Saisissez un objet JSON de sélection d’élément	Escribe un objeto JSON de selección de elemento
+Saisissez le paquet cible	Escribe el paquete de destino
+Champ de sélection invalide	Campo de selección no válido
+Choisissez un identifiant de ressource ou un texte exact	Elige un identificador de recurso o un texto exacto
+Saisissez un identifiant complet comme package.name:id/next	Escribe un identificador completo como package.name:id/next
+Choisissez click, long_click, focus, select, scroll_forward ou scroll_backward	Elige click, long_click, focus, select, scroll_forward o scroll_backward
+Activez les interactions avec l’interface dans les réglages de l’app	Activa las interacciones con la interfaz en los ajustes de la app
+Activez TennoDuo dans les paramètres d’accessibilité d’Android	Activa TennoDuo en los ajustes de accesibilidad de Android
+Désactivez puis réactivez le service d’accessibilité de l’app pour mettre à jour ses autorisations	Desactiva y vuelve a activar el servicio de accesibilidad de la app para actualizar sus permisos
+Déverrouillez l’écran pour cette action	Desbloquea la pantalla para esta acción
+Aucune fenêtre d’application active	Ninguna ventana de aplicación activa
+Ouvrez l’app configurée avant d’utiliser cette action	Abre la app configurada antes de usar esta acción
+Aucun élément visible ne correspond	Ningún elemento visible coincide
+Plusieurs éléments visibles correspondent. Utilisez un identifiant unique.	Coinciden varios elementos visibles. Usa un identificador único.
+L’élément choisi ne permet pas cette opération	El elemento elegido no permite esta operación
+Action sur l’élément demandée	Acción sobre el elemento solicitada
+Impossible d’identifier la fenêtre active	No se puede identificar la ventana activa
+Android a refusé l’action sur le volet	Android rechazó la acción sobre el panel
+Fermeture du volet demandée	Cierre del panel solicitado
+Réglages rapides demandés	Ajustes rápidos solicitados
+Notifications demandées	Notificaciones solicitadas
+Clair	Claro
+Digital	Digital
+Analog	Agujas
+Empilée	Apilado
+En lettres	En palabras
+Rétro	Retro
+Arcs	Arcos
+Binaire	Binario
+Fine	Fina
+Légère	Ligera
+Normale	Normal
+Grasse	Negrita
+Noire	Extranegrita
+Serif	Serif
+Monospace	Monoespaciada
+Condensée	Condensada
+Cursive	Cursiva
+Courte	Corta
+Longue	Larga
+Chiffres	Cifras
+Jour seul	Solo el día
+Jour et mois	Día y mes
+d MMMM	d 'de' MMMM
+dd/MM/yyyy	dd/MM/yyyy
+Bas droite	Abajo a la derecha
+Bas gauche	Abajo a la izquierda
+Bas centre	Abajo en el centro
+Haut droite	Arriba a la derecha
+Haut gauche	Arriba a la izquierda
+Milieu droite	Centro derecha
+En bas	Abajo
+Au centre	En el centro
+En haut	Arriba
+Linéaire	Lineal
+Radial	Radial
+Dégradé	Degradado
+Aurore boréale	Aurora boreal
+Plasma	Plasma
+Étoiles	Estrellas
+Grille néon	Cuadrícula neón
+Lave	Lava
+Vagues	Olas
+Page HTML	Página HTML
+Anneau de batterie	Anillo de batería
+Barre de batterie	Barra de batería
+Barre des secondes	Barra de segundos
+Image	Imagen
+Pixels réels	Píxeles reales
+Nuit OLED	Noche OLED
+Néon	Neón
+Coucher de soleil	Atardecer
+Affiche	Póster
+Taille de l'heure	Tamaño de la hora
+Anneau des secondes	Anillo de segundos
+Poussière d'étoiles	Polvo de estrellas
+Vitesse	Velocidad
+Afficher l'horloge	Mostrar el reloj
+Texte sous l'heure	Texto bajo la hora
+Densité de la pluie	Densidad de la lluvia
+Nom d'utilisateur	Nombre de usuario
+Lignes d'écran cathodique	Líneas de pantalla CRT
+Points	Puntos
+Liaisons	Enlaces
+Fond, en haut	Fondo, arriba
+Fond, en bas	Fondo, abajo
+Nombre de points	Número de puntos
+Au toucher	Al tocar
+Attirer	Atraer
+Repousser	Repeler
+Haut du ciel	Parte alta del cielo
+Horizon	Horizonte
+Soleil	Sol
+Afficher l'heure	Mostrar la hora
+Position	Posición
+Choisir une langue ou en ajouter une	Elegir un idioma o añadir uno
+Ce fichier est trop gros pour une langue	Este archivo es demasiado grande para un idioma
+Ce fichier n’est pas un JSON valide	Este archivo no es un JSON válido
+Ce fichier n’est pas une langue de l’app. Partez du modèle exporté.	Este archivo no es un idioma de la app. Parte del modelo exportado.
+Remplacez « xx » par le code de votre langue, par exemple « it »	Sustituye «xx» por el código de tu idioma, por ejemplo «it»
+Code de langue invalide. Exemples : « it », « pl », « pt-BR ».	Código de idioma no válido. Ejemplos: «it», «pl», «pt-BR».
+Donnez un nom à la langue dans « nom »	Da un nombre al idioma en «nom»
+Aucun texte reconnu dans ce fichier	Ningún texto reconocido en este archivo
+« {0} » ajouté : {1} textes sur {2}.	«{0}» añadido: {1} textos de {2}.
+{0} textes ignorés : inconnus, ou leurs repères comme {1} ont changé.	{0} textos omitidos: desconocidos, o sus marcas como {1} han cambiado.
+Modèle exporté	Modelo exportado
+Ajouter une langue	Añadir un idioma
+Exporter le modèle	Exportar el modelo
+Un fichier .json avec tous les textes, à traduire	Un archivo .json con todos los textos para traducir
+Importer une langue	Importar un idioma
+Choisir un fichier .json traduit	Elegir un archivo .json traducido
+Dans le fichier, remplacez le code et le nom de la langue, puis traduisez seulement le texte à droite de chaque « : ». Un texte manquant s’affiche en anglais. Avec le code d’une langue déjà présente, comme « es », le fichier corrige ses textes.	En el archivo, cambia el código y el nombre del idioma y traduce solo el texto a la derecha de cada «:». Los textos que falten se muestran en inglés. Con el código de un idioma ya presente, como «es», el archivo corrige sus textos.
+Le fichier d’origine n’est pas touché. Vous pourrez l’importer à nouveau.	El archivo original no se toca. Podrás importarlo de nuevo.
+{0} {1}	{0} {1}

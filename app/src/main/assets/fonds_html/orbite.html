@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Orbite</title>
+<meta name="ecran-option" content="accent | couleur | Couleur principale | #4cc9ff">
+<meta name="ecran-option" content="second | couleur | Couleur secondaire | #ffb454">
+<meta name="ecran-option" content="fond | couleur | Fond | #060a12">
+<meta name="ecran-option" content="secondes | interrupteur | Anneau des secondes | oui">
+<meta name="ecran-option" content="poussiere | curseur | Poussière d'étoiles | 70 | 0 | 200">
+<style>
+  html, body { height: 100%; overflow: hidden; background: var(--fond); }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+  const c = document.getElementById('c'), x = c.getContext('2d');
+  let L, H, R;
+  function taille() {
+    R = Math.min(devicePixelRatio || 1, 3); L = innerWidth; H = innerHeight;
+    c.width = L * R; c.height = H * R; x.setTransform(R, 0, 0, R, 0, 0);
+  }
+  taille(); addEventListener('resize', taille);
+  const alea = i => { const v = Math.sin(i * 127.1) * 43758.5; return v - Math.floor(v); };
+  function arc(cx, cy, r, de, a, couleur, w, alpha) {
+    x.beginPath(); x.arc(cx, cy, r, de, a); x.strokeStyle = couleur; x.lineWidth = w; x.globalAlpha = alpha; x.lineCap = 'round'; x.stroke(); x.globalAlpha = 1;
+  }
+  function dessiner(ms) {
+    const o = ecran.options, t = new Date(), T = Math.PI * 2, haut = -Math.PI / 2;
+    x.clearRect(0, 0, L, H);
+    const g = (ecran.marges && ecran.marges.gauche) || 0, cx = g + (L - g) / 2, cy = H / 2, r = Math.min(L - g, H) * .46;
+    x.fillStyle = o.accent;
+    for (let i = 0; i < o.poussiere; i++) {
+      x.globalAlpha = .12 + .4 * (.5 + .5 * Math.sin(ms / 900 + i));
+      x.fillRect(alea(i) * L, (alea(i + 900) * H + ms * .004 * (1 + alea(i + 50))) % H, 1.2, 1.2);
+    }
+    x.globalAlpha = 1;
+    const s = t.getSeconds() + t.getMilliseconds() / 1000, m = t.getMinutes() + s / 60, h = (t.getHours() % 12) + m / 60;
+    if (o.secondes) { arc(cx, cy, r, 0, T, o.accent, 1, .16); arc(cx, cy, r, haut, haut + T * s / 60, o.accent, 2.4, .95); }
+    arc(cx, cy, r * .86, 0, T, o.accent, 1, .16); arc(cx, cy, r * .86, haut, haut + T * m / 60, o.accent, 5, .85);
+    arc(cx, cy, r * .7, 0, T, o.second, 1, .16); arc(cx, cy, r * .7, haut, haut + T * h / 12, o.second, 7, .9);
+    x.save(); x.translate(cx, cy); x.rotate(ms / 9000); x.strokeStyle = o.accent; x.globalAlpha = .5; x.lineWidth = 1;
+    for (let i = 0; i < 48; i++) { x.rotate(T / 48); x.beginPath(); x.moveTo(r * .93, 0); x.lineTo(r * (i % 4 ? .95 : .98), 0); x.stroke(); }
+    x.restore(); x.globalAlpha = 1;
+    x.textAlign = 'center'; x.fillStyle = '#fff';
+    x.font = '300 ' + r * .42 + 'px sans-serif'; x.textBaseline = 'middle';
+    x.fillText(t.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }), cx, cy - r * .06);
+    x.font = '500 ' + r * .13 + 'px sans-serif'; x.fillStyle = o.second;
+    const b = ecran.batterie;
+    x.fillText((b ? b.niveau + ' %' + (b.charge ? ' ⚡' : '') + ' · ' : '') + t.toLocaleDateString(navigator.language, { weekday: 'short', day: 'numeric' }), cx, cy + r * .28);
+    requestAnimationFrame(dessiner);
+  }
+  requestAnimationFrame(dessiner);
+</script>
+</body>
+</html>

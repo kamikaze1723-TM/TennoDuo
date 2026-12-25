@@ -1,0 +1,4 @@
+<resources>
+    <string name="lock_admin_name">TennoDuo: bloqueo de pantalla</string>
+    <string name="lock_admin_description">Permite que la acción «Bloquear el dispositivo de forma segura» bloquee tu pantalla.</string>
+</resources>

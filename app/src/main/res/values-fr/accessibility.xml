@@ -1,0 +1,5 @@
+<resources>
+    <string name="button_accessibility_name">TennoDuo · actions d’interface facultatives</string>
+    <string name="button_accessibility_summary">Prise en charge facultative des actions d’interface et des profils par app.</string>
+    <string name="button_accessibility_description">Accès facultatif pour les profils d’app, les gestes tactiles, l’édition de texte et les actions qui interagissent avec l’écran. Les actions d’interface n’inspectent la fenêtre déverrouillée qu’au moment de leur utilisation. Les profils vérifient quelle app est ouverte quand vous appuyez sur le bouton. Shizuku gère la détection du bouton. L’action facultative d’épinglage d’écran ouvre une capture dans un éditeur de recadrage ; « Épingler » enregistre la zone choisie sur le téléphone. Si vous personnalisez les boutons de volume, le service reçoit aussi les touches matérielles : il ne traite que celles du volume et ignore les autres. L’app n’enregistre pas ce que vous tapez.</string>
+</resources>

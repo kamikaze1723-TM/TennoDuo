@@ -1,0 +1,1523 @@
+# français<tabulation>traduction ; {0}, {1}… sont des valeurs, \n un retour à la ligne
+Rechercher	Search
+Rechercher une app installée	Search installed apps
+Rechercher un raccourci	Search shortcuts
+Rechercher une tuile du centre de contrôle	Search Control Centre tiles
+Rechercher un paramètre système	Search system settings
+Aucun résultat	No matching entries
+Aucun créateur de raccourcis n’est installé. Android réserve aussi les raccourcis du lanceur aux apps autorisées.	No shortcut creators are installed. Android also exposes launcher shortcuts to authorized shortcut hosts.
+Cet appareil ne propose aucune page de paramètres compatible.	This device publishes no supported Settings destinations.
+Aucune entrée disponible	No entries available
+Tout	All
+Apps	Apps
+Centre de contrôle	Control Centre
+Actions du bouton	Button actions
+Avancé	Advanced
+Nécessite l’accès Ne pas déranger	Requires Do Not Disturb access
+Retirer l’action de ce geste	Remove the action from this gesture
+Rechercher des actions et des apps	Search actions and apps
+Paramètres	Settings
+Applications installées	Installed applications
+Raccourcis d’apps	App shortcuts
+Tuiles installées du centre de contrôle	Installed Control Centre tiles
+Pages de paramètres	Settings destinations
+Aucune action correspondante	No matching actions
+Accueil des paramètres	Settings home
+Affichage	Display
+Son et vibration	Sound and vibration
+Accessibilité	Accessibility
+Applications	Applications
+Localisation	Location
+Sécurité	Security
+Économie de batterie	Battery saver
+Stockage	Storage
+Connexions sans fil	Wireless connections
+Mode avion	Airplane mode
+Réseaux mobiles	Mobile networks
+Consommation des données	Data usage
+Éclairage nocturne	Night Light
+Sous-titres	Captions
+Diffusion	Cast
+À propos du téléphone	About phone
+Date et heure	Date and time
+Claviers	Keyboards
+Clavier physique	Physical keyboard
+Langues	Languages
+Carte mémoire	Memory card
+Impression	Printing
+Confidentialité	Privacy
+Comptes et synchronisation	Accounts and sync
+Utilisateurs	Users
+Écran d’accueil par défaut	Default home
+Apps par défaut	Default apps
+Superposition aux autres apps	Display over other apps
+Modifier les paramètres système	Modify system settings
+Accès aux notifications	Notification access
+Accès Ne pas déranger	Do Not Disturb access
+Optimisation de la batterie	Battery optimization
+Options pour les développeurs	Developer options
+Ajout d’une empreinte	Fingerprint enrollment
+Accès aux données d’utilisation	Usage access
+Panneau Internet	Internet panel
+Panneau du volume	Volume panel
+Panneau Wi-Fi	Wi-Fi panel
+Panneau NFC	NFC panel
+Nom de paquet d’application invalide	Invalid application package
+Saisissez un URI d’intent Android, avec sa section #Intent; et ;end	Enter an Android intent URI, including its #Intent; section and ;end
+Utilisez un URI content au lieu d’un URI file	Use a content URI instead of a file URI
+L’action est trop longue	Action is too long
+L’action contient un caractère de contrôle	Action contains a control character
+Données d’action supplémentaires inattendues	Unexpected additional action data
+Libellé d’action invalide	Invalid action label
+Saisissez une adresse web complète commençant par https:// ou http://	Enter a full website address starting with https:// or http://
+L’identifiant du raccourci est vide	Shortcut ID is empty
+Page de paramètres inconnue	Unrecognized Settings destination
+Commande absente de la liste autorisée	Command is outside the permitted list
+Cette action n’accepte pas de valeur	This action does not accept a value
+Identifiant d’action en double	Duplicate action ID
+Action inconnue : {0}	Unknown action: {0}
+Cette action ne prend aucun paramètre	This action takes no parameter
+Choisissez une option disponible	Choose an available option
+Saisissez une valeur	Enter a value
+Saisissez un nombre entier	Enter a whole number
+Saisissez un intervalle entre 1 et 3600 secondes	Enter a seek interval between 1 and 3600 seconds
+Choisissez un son dans le sélecteur d’Android	Choose a sound from Android's picker
+Association Key Mapper	Key Mapper mapping
+Dans Key Mapper, configurez cette action, autorisez le déclenchement par d’autres apps, puis collez ici l’UID de l’association.	In Key Mapper configure this action, enable triggering from other apps, then paste the mapping UID here.
+Saisissez l’UID complet de l’association Key Mapper	Enter the complete Key Mapper mapping UID
+Installez Key Mapper et activez le déclenchement externe pour cette association	Install Key Mapper and enable external triggering for this mapping
+Déclencheur envoyé à Key Mapper	Sent the trigger to Key Mapper
+Installez une version compatible de Key Mapper pour cette commande	Install a compatible Key Mapper version for this control
+Commande envoyée à Key Mapper	Sent the mapping control to Key Mapper
+L’app n’a renvoyé aucun raccourci exécutable	The provider returned no launchable shortcut intent
+L’app a renvoyé un raccourci impossible à enregistrer comme URI d’intent Android	This provider returned shortcut data that cannot be saved as an Android intent URI
+Le raccourci n’a pas pu être lu	The shortcut could not be read
+Cette entrée est indisponible	This entry is unavailable
+Choisir une application	Choose application
+Choisir une action	Choose action
+Nécessaire pour les interruptions et certains changements du mode silencieux.	Required for interruption policy and some silent-mode changes.
+Ouvrir l’accès Ne pas déranger	Open Do Not Disturb access
+Ce paramètre est indisponible	This setting is unavailable
+Adresse du site	Website address
+URI d’intent	Intent URI
+Enregistrer l’action	Save action
+Action invalide	Invalid action
+Redirection manquante	Missing redirect
+Hôte de téléchargement inattendu	Unexpected release host
+Trop de redirections	Too many redirects
+App démarrée · {0} · {1} · Android {2}	App started · {0} · {1} · Android {2}
+App	App
+Shizuku	Shizuku
+Bouton IA	AI button
+Écran arrière	Back screen
+Teinte	Hue
+Saturation	Saturation
+Luminosité	Brightness
+Code couleur	Color code
+Choisir	Choose
+Annuler	Cancel
+, choisie	, selected
+Couleur principale	Main color
+Bleu d’origine	Original blue
+Autre couleur	Another color
+Mode	Mode
+Noir complet	Pure black
+Remplace le gris par du noir en mode sombre, idéal sur un écran OLED	Replaces gray with black in dark mode, ideal on an OLED screen
+Contour des blocs	Block outlines
+Barre du bas sans texte	Bottom bar without labels
+Arrondi des blocs · {0}	Block corners · {0}
+Arrondi des blocs	Block corners
+Taille du texte · {0} %	Text size · {0}%
+Taille du texte	Text size
+Rétablir l’apparence d’origine	Restore the original look
+Nécessite : 	Requires 
+Ce paramètre est indisponible sur votre appareil	This setting is unavailable on your device
+Autorisation accordée	Permission granted
+Autorisation indisponible. Vous pouvez vérifier les autorisations de l’app dans les paramètres.	Permission unavailable. You can review this app’s permissions in Settings.
+accès aux notifications	notification access
+Ouvrir l’accès aux notifications	Open notification access
+ne pas déranger	do not disturb
+modifier les paramètres système	modify system settings
+Autoriser la modification des paramètres système	Allow modifying system settings
+Ouvrir Key Mapper	Open Key Mapper
+Android 17 exige l’accès au réseau local pour les appareils du LAN. Les adresses publiques fonctionnent sans cette autorisation.	Android 17 requires local network access for LAN devices. Public URLs work without that permission.
+Cette action lit la fenêtre active déverrouillée au moment de son exécution.	This action reads the active unlocked window when it runs.
+Activer les interactions avec l’interface	Enable UI interactions
+Ouvrir les paramètres d’accessibilité	Open accessibility settings
+L’autorisation de verrouillage d’écran est activée.	Screen-lock permission is enabled.
+Autoriser le verrouillage	Allow device lock
+Ouvrir les autorisations de l’app	Open app permissions
+Autoriser l’accès au réseau local	Allow local network access
+Demander l’autorisation	Request permission
+Valeur invalide	Invalid value
+Fichier audio	Audio file
+Impossible de conserver l’accès à ce fichier audio. Choisissez un fichier d’une autre source.	Cannot keep access to that audio file. Choose a file from another provider.
+Son du système	System sound
+Secondes	Seconds
+Coordonnées	Coordinates
+UID de l’association ou du groupe	Mapping or group UID
+Valeur	Value
+Choisir un fichier audio	Choose audio file
+Choisir un son du système	Choose system sound
+Aucun sélecteur Android compatible n’est installé	No compatible Android picker is installed
+Trop de profils d’app	Too many app profiles
+La configuration dépasse 64 Kio	Configuration exceeds 64 KiB
+Un objet de configuration JSON est attendu	Expected a JSON configuration object
+Contenu inattendu après la configuration	Unexpected content after configuration
+Format ou version de configuration non pris en charge	Unsupported configuration format or version
+Délai invalide pour 	Invalid timing for 
+Réglage de vibration invalide	Invalid haptic setting
+Aucune action	No action
+Ouvrir l’appareil photo	Open camera
+Basculer la lampe torche	Toggle flashlight
+Ouvrir une application	Open application
+Lancer un raccourci	Launch shortcut
+Tuile du centre de contrôle	Control Centre tile
+Basculer le mode silencieux	Toggle silent mode
+Basculer Ne pas déranger	Toggle Do Not Disturb
+Ouvrir un site web	Open website
+Lancer un intent Android	Launch Android intent
+Exécuter une commande shell	Run shell command
+Ouvrir un paramètre système	Open system setting
+Action du bouton	Button action
+Suite d’actions	Action sequence
+Appui simple	Single press
+Double appui	Double press
+Appui long	Long press
+Triple appui	Triple press
+Fermer	Close
+Retour	Back
+À confirmer dans les paramètres Android	Confirm in Android Settings
+Autorisations du téléphone	Phone permissions
+Associations	Mappings
+Navigation	Navigation
+Appareil	Device
+Connectivité	Connectivity
+Basculer	Toggle
+Activer	Enable
+Désactiver	Turn off
+Suspendre	Pause
+Reprendre	Resume
+le Wi-Fi	Wi-Fi
+le Bluetooth	Bluetooth
+les données mobiles	mobile data
+le mode avion	airplane mode
+le NFC	NFC
+le point d’accès Wi-Fi	Wi-Fi hotspot
+Android 16+ · autorisation de partage de connexion	Android 16+ · tethering permission
+la luminosité automatique	automatic brightness
+la rotation automatique	automatic rotation
+l’éclairage nocturne	Night Light
+Augmenter la luminosité	Increase display brightness
+Variation en pourcentage (1–100)	Change in percent (1–100)
+Diminuer la luminosité	Decrease display brightness
+Passer en portrait	Set portrait orientation
+Passer en paysage	Set landscape orientation
+Définir l’orientation de l’écran	Set screen orientation
+Alterner les orientations	Cycle screen orientations
+Aller à l’accueil	Go home
+Ouvrir les apps récentes	Open recents
+Revenir à la dernière app	Go to last app
+Basculer l’écran partagé	Toggle split screen
+Ouvrir le menu de l’app	Open app menu
+Ouvrir toutes les apps	Open all apps
+Appuyer sur le bouton du casque	Press headset button
+Haut	Up
+Bas	Down
+Gauche	Left
+Droite	Right
+Sélectionner	Select
+Envoyer une touche de navigation	Send navigation key
+Lancer le raccourci d’accessibilité	Run accessibility shortcut
+Appuyer sur le bouton d’accessibilité	Press accessibility button
+Choisir une action du bouton d’accessibilité	Choose an accessibility button action
+Interface	Interface
+Nécessite Android 12 ou plus récent.	Requires Android 12 or later.
+Ouvrir les notifications	Expand notifications
+Ouvrir les réglages rapides	Open quick settings
+Fermer le volet de notifications	Close the notification shade
+Basculer le volet de notifications	Toggle notification drawer
+Basculer les réglages rapides	Toggle quick settings
+Prendre une capture d’écran	Take screenshot
+Verrouiller l’écran	Lock screen
+Afficher le menu Marche/Arrêt	Show power menu
+Ouvrir les commandes des appareils	Open device controls
+Verrouiller l’appareil de façon sécurisée	Securely lock device
+Administrateur de l’appareil (verrouillage uniquement)	Device admin (lock only)
+Recadrer l’écran avant vers l’arrière	Crop front screen to back
+Service d’accessibilité facultatif	Optional Accessibility service
+Transfert et Shizuku	Mirror and Shizuku
+Basculer le fond de l’écran arrière	Toggle back screen wallpaper
+Ouvrir l’assistant	Open device assistant
+Ouvrir l’assistant vocal	Open voice assistant
+Ouvrir les infos d’une app	Open app info
+Envoyer un broadcast Android	Send an Android broadcast
+Automatisation	Automation
+URI d’intent Android explicite, avec un paquet ou un composant	Explicit Android intent URI with a package or component
+Démarrer un service Android	Start an Android service
+URI d’intent Android explicite, avec un composant cible	Explicit Android intent URI with a target component
+Modifier un paramètre système	Modify system setting
+Paramètre système Android modifiable, sous la forme nom=valeur	Writable Android System setting, in the form name=value
+Allumer la lampe torche	Enable flashlight
+Lampe torche	Flashlight
+Éteindre la lampe torche	Disable flashlight
+Régler l’intensité de la lampe torche	Change flashlight brightness
+Intensité en pourcentage (1–100). Nécessite un flash à intensité variable et Android 13+.	Strength in percent (1–100). Requires a variable-strength flash and Android 13+.
+Ouvrir le clavier téléphonique	Open phone dialer
+Téléphone	Phone
+Numéro de téléphone	Phone number
+Passer un appel	Make phone call
+Répondre à l’appel	Answer phone call
+Raccrocher	End phone call
+Envoyer un SMS	Send SMS
+Autorisation SMS	SMS permission
+Numéro de téléphone | message	Phone number | message
+Rédiger un SMS	Compose SMS
+Afficher un message	Show a message
+Message	Message
+Créer une notification	Create notification
+Texte de la notification	Notification text
+Vibrer	Vibrate
+Durée en millisecondes (1–5000)	Duration in milliseconds (1–5000)
+Envoyer une requête HTTP	Send HTTP request
+URL pour un GET, ou JSON avec url, method, headers et body. HTTP n’est pas chiffré. La requête part à chaque geste associé.	URL for GET, or JSON with url, method, headers and body. HTTP sends unencrypted. Requests run on each mapped gesture.
+Définir une variable	Set variable
+Variables	Variables
+nom=valeur. Utilisez {nom} dans un message ou une notification.	name=value. Use {name} in a message or notification.
+Modifier une variable numérique	Modify numeric variable
+nom=quantité à ajouter (peut être négative)	name=amount to add (can be negative)
+Déclencher une association Key Mapper	Trigger a Key Mapper mapping
+les associations Key Mapper	Key Mapper mappings
+un groupe Key Mapper	a Key Mapper group
+une association Key Mapper	a Key Mapper mapping
+Collez l’UID du groupe Key Mapper	Paste the Key Mapper group UID
+Collez l’UID de l’association Key Mapper	Paste the Key Mapper mapping UID
+Allumer ou éteindre l’écran	Turn screen on or off
+Forcer l’arrêt d’une app	Force stop an app
+Fermer une app et la retirer des récentes	Close app and clear it from recents
+Éteindre l’appareil	Shut down device
+Redémarrer l’appareil	Restart device
+Confirmé	Confirmed
+Saisissez numéro | message	Enter phone number | message
+Saisissez un pourcentage de 1 à 100	Enter a percent from 1 to 100
+Saisissez de 1 à 5000 millisecondes	Enter 1 to 5000 milliseconds
+Saisissez nom=valeur	Enter name=value
+Utilisez un nombre entier, positif ou négatif	Use a signed integer amount
+Saisissez un numéro de téléphone	Enter a phone number
+Saisissez une URL HTTP ou HTTPS	Enter an HTTP or HTTPS URL
+Méthode HTTP non prise en charge	Unsupported HTTP method
+Utilisez une méthode qui accepte un corps de requête	Use a method that accepts a request body
+En-tête HTTP invalide	Invalid HTTP header
+Saisissez un URI d’intent Android	Enter an Android intent URI
+Choisissez une cible explicite	Select an explicit target
+Utilisez un URI content	Use a content URI
+Confirmez le point d’accès dans les paramètres	Confirm hotspot change in Settings
+Confirmez « 	Confirm 
+ » dans les paramètres	 in Settings
+Activez d’abord le transfert dans les réglages de l’écran arrière	Turn on Mirror in Back screen settings first
+Quick Switch demandé	Quick Switch requested
+Bascule du fond de l’écran arrière demandée	Back screen wallpaper toggle requested
+Broadcast envoyé	Broadcast sent
+Service indisponible	Service unavailable
+Démarrage du service demandé	Service start requested
+Message affiché	Message shown
+Autorisez les notifications de l’app	Allow app notifications
+Notification envoyée	Notification posted
+Vibration demandée	Vibration requested
+Réponse HTTP 	HTTP response 
+La variable ne contient pas un nombre	Variable does not contain a number
+{0} mise à jour	Updated {0}
+Accordez l’autorisation Téléphone pour utiliser cette action	Grant Phone permission to use this action
+Android n’a mis fin à aucun appel	Android did not end a call
+Action d’appel demandée	Call action requested
+SMS transmis à la SIM sélectionnée	SMS submitted to the selected SIM
+Action d’appareil non gérée : {0}	Unhandled device action: {0}
+Accordez l’autorisation de l’action dans le sélecteur ou les paramètres de l’app	Grant the action's permission in the picker or system app settings
+Activez le service d’accessibilité facultatif pour cette action.	Enable the optional Accessibility service for this action.
+Nécessite Android 12 ou plus récent	Requires Android 12 or later
+Action de navigation inconnue	Unknown navigation action
+Android ne propose pas « {0} » dans l’état actuel	Android does not offer {0} in the current state
+Impossible de changer d’app depuis les récentes	Could not switch from recents
+« {0} » demandé	{0} requested
+Commandes des appareils demandées	Device controls requested
+Autorisez l’app à modifier les paramètres système	Allow Modify system settings for the remapper
+Android a refusé le réglage	Android rejected the setting
+Action d’affichage inconnue	Unknown display action
+Réglage mis à jour	Setting updated
+Activez l’administrateur de l’appareil (verrouillage uniquement) pour cette action	Enable Device admin (lock only) for this mapping
+Verrouillage de l’écran demandé	Android screen lock requested
+Journal	Log
+L’activité de l’app apparaîtra ici.	App activity will appear here.
+Voir le journal	View log
+Diagnostic	Diagnostics
+Copier le journal	Copy log
+Diagnostic TennoDuo	TennoDuo diagnostics
+Journal copié	Log copied
+Horloge	Clock
+Numérique	Digital
+Aiguilles	Analog
+12 heures	12 hour
+24 heures	24 hour
+Système	System
+Désactivé	Off
+Lignes CRT	CRT lines
+Lumières quand il est sur la table	Table lights
+Couleur unie	Solid color
+Fond d’écran	Background
+Couleur du fond animé	Live wallpaper color
+Parallaxe à l’inclinaison	Tilt parallax
+Photo	Photo
+Vidéo	Video
+Boucle	Loop
+À l’envers	Reverse
+Une fois	Once
+Aller-retour	Ping-pong
+Remplir	Crop
+Adapter	Fit
+Automatique	Automatic
+Pluie	Rain
+Neige	Snow
+Orage	Storm
+Soie	Silk
+Vagues d’argile	Clay waves
+Métal doux	Soft metal
+Lente	Slow
+Moyenne	Medium
+Rapide	Fast
+Chaleureux	Warm
+Sombre	Dark
+Lueur des bords	Edge glow
+Date	Date
+Batterie	Battery
+Météo	Weather
+Icônes de notification	Notification icons
+Grille	Grid
+Carrousel	Carousel
+Pleine	Full
+Sans les caméras	Camera safe
+Afficher la date	Show date
+Pourcentage de batterie	Battery percentage
+Always-on	Always-on
+Mode poche	Pocket mode
+Mat	Flat
+Verre	Glass
+Session	Session
+Semaine	Weekly
+Semaine (ciblée)	Weekly (scoped)
+Masqué	Hidden
+Utilisation	Usage
+Avant remise à zéro	Until reset
+Pousse	Sprout
+Luciole	Firefly
+Chat	Cat
+Bureau	Desk
+Casque	Headphones
+Nuit	Night
+En charge	Charging
+Heures de nuit	Night hours
+Lecture en cours	Media playing
+Verrouillé	Locked
+Compacte	Compact
+Étendue	Expanded
+Action à l’appui	Tap action
+Action au maintien	Hold action
+Pochette	Artwork
+Vinyle	Record
+Titre	Title
+Artiste	Artist
+Boutons de lecture	Playback buttons
+Progression	Progress
+Volume	Volume
+Paroles	Lyrics
+Appels et alarmes	Calls and alarms
+Navigation et trajets	Navigation and rides
+Minuteurs et téléchargements	Timers and downloads
+Garder la page active allumée	Keep live page awake
+Synchroniser les suppressions	Sync dismissals
+Bannières par-dessus les apps arrière	Banners over rear apps
+Musique	Music
+Lumière	Light
+Accueil	Home
+Petite	Small
+Grande	Large
+Prochaine alarme	Next alarm
+Sortie audio	Audio output
+Agenda	Calendar
+Batterie des accessoires	Accessory battery
+En lecture	Now playing
+Cartes connectées	Connected cards
+Galerie d’images	Wallpaper gallery
+Thème	Theme
+Terre cuite	Terracotta
+Abricot	Apricot
+Sauge	Sage
+Ivoire	Ivory
+Anthracite	Charcoal
+Personnalisée	Custom
+Point d’accès Wi-Fi activé	Wi-Fi hotspot enabled
+Point d’accès Wi-Fi désactivé	Wi-Fi hotspot disabled
+Saisie et gestes	Input and gestures
+Clavier	Keyboard
+Android 13+, Accessibilité et un champ de texte actif	Android 13+, Accessibility, and a focused text editor
+Service d’accessibilité activé	Enabled Accessibility service
+Mot précédent	Previous word
+Mot suivant	Next word
+Début de ligne	Line start
+Fin de ligne	Line end
+Début du document	Document start
+Fin du document	Document end
+Action actuelle du champ	Current editor action
+Aller	Go
+Envoyer	Send
+Suivant	Next
+Terminé	Done
+Précédent	Previous
+Envoyer un code de touche au champ	Send a key code to the editor
+Code KeyEvent d’Android, par exemple 66 pour Entrée	Android KeyEvent code, for example 66 for Enter
+Envoyer une touche avec modificateurs	Send a key event with modifiers
+Nom de touche Android avec modificateurs facultatifs, par exemple CTRL+SHIFT+KEYCODE_Z	Android key name with optional modifiers, for example CTRL+SHIFT+KEYCODE_Z
+Saisir du texte	Type text
+Texte à insérer dans le champ actif	Text to insert in the focused field
+Toucher l’écran	Tap screen
+x,y en pourcentage de l’écran, ex. 50,50. Durée facultative en ms à la fin.	x,y in screen percentages, e.g. 50,50. Optional final duration in ms.
+Balayer l’écran	Swipe screen
+x1,y1,x2,y2 en pourcentage, ex. 20,80,80,20. Durée facultative en ms à la fin.	x1,y1,x2,y2 in percentages, e.g. 20,80,80,20. Optional final duration in ms.
+Pincer l’écran	Pinch screen
+centreX,centreY,rayonDépart,rayonFin en pourcentage, ex. 50,50,5,30. Durée facultative en ms.	centerX,centerY,startRadius,endRadius in percentages, e.g. 50,50,5,30. Optional duration in ms.
+Couper le texte sélectionné	Cut selected text
+Copier le texte sélectionné	Copy selected text
+Coller dans le champ	Paste into editor
+Sélectionner tout le texte	Select all text
+Sélectionner le mot sous le curseur	Select word at cursor
+Déplacer le curseur	Move cursor
+Absorber ce geste sans action	Consume this gesture without an action
+Exécuter l’action du champ	Perform editor action
+Afficher le clavier pendant la saisie	Show keyboard when editing
+Masquer le clavier	Hide keyboard
+Basculer l’affichage du clavier	Toggle keyboard visibility policy
+Afficher le sélecteur de clavier	Show keyboard picker
+Sélecteur de clavier Android	Android keyboard picker
+Changer de clavier	Switch keyboard
+Identifiant d’un clavier activé, ex. com.example.keyboard/.InputService	Enabled keyboard service ID, e.g. com.example.keyboard/.InputService
+Alterner les claviers activés	Cycle enabled keyboards
+Changer la langue du clavier	Cycle keyboard language
+Interagir avec un élément d’une app	Interact with an app element
+Saisissez {0} pourcentages séparés par des virgules et une durée facultative	Enter {0} comma-separated percentages and an optional duration
+Les coordonnées doivent être comprises entre 0 et 100	Coordinates must be numbers from 0 to 100
+La durée doit être de 30 à 2000 ms	Duration must be 30–2000 ms
+Utilisez deux rayons différents et positifs	Use two different positive pinch radii
+Choisissez un code KeyEvent reconnu par Android	Choose a recognized Android KeyEvent code
+Les modificateurs possibles sont CTRL, ALT, SHIFT et META	Supported modifiers are CTRL, ALT, SHIFT and META
+Saisissez l’identifiant d’un clavier activé	Enter an enabled keyboard service ID
+Geste absorbé	Gesture consumed
+Déverrouillez l’écran pour cette interaction	Unlock the screen for this interaction
+Sélecteur de clavier demandé	Android keyboard picker requested
+Activez TennoDuo dans les paramètres d’accessibilité	Enable TennoDuo in Accessibility settings
+Android a refusé le changement d’affichage du clavier	Android rejected the keyboard visibility change
+Clavier masqué	Keyboard hidden
+Clavier autorisé pour les champs actifs	Keyboard display allowed for focused editors
+Aucun clavier activé n’est disponible	No enabled keyboard is available
+Activez le clavier choisi dans les paramètres Android	Enable the selected keyboard in Android Settings
+Android a refusé ce changement de clavier	Android rejected this keyboard switch
+Clavier changé pour {0}	Keyboard switched to {0}
+Les actions de champ nécessitent Android 13 ou plus récent	Editor actions require Android 13 or later
+Écran principal indisponible	Default display unavailable
+Le pincement dépasserait le bord de l’écran	Pinch would extend past the display edge
+Geste annulé ou indisponible	Gesture cancelled or unavailable
+Geste tactile effectué	Touch gesture completed
+Sélectionnez d’abord un champ de texte	Focus an editable text field first
+Déplacement de curseur inconnu	Unknown cursor movement
+Action de champ inconnue	Unknown editor action
+Le champ n’indique aucune action	The editor did not advertise an action
+Interaction inconnue	Unknown interaction
+Envoyé au champ actif	Sent to focused editor
+La sélection de mot est indisponible dans les champs protégés	Word selection is unavailable in protected fields
+Le champ n’a fourni aucune sélection de texte	Editor did not supply a text selection
+Le champ n’a pas fourni la position du texte	Editor did not supply absolute text positions
+Annulez la sélection en cours avant de sélectionner un mot	Collapse the current selection before selecting a word
+Aucun mot sous le curseur	No word at the cursor
+Limites du mot indisponibles	Word bounds unavailable
+Impossible d’ouvrir ce fichier	Cannot open this file
+Pour mettre à jour, autorisez cette app à installer depuis cette source, puis revenez ici.	To update, allow this app to install from this source, then return here.
+Réglages enregistrés	Settings saved
+Réglages non enregistrés ({0})	Settings could not be saved ({0})
+Enregistrement impossible : 	Could not save: 
+Cet écran est indisponible sur votre appareil	This screen is unavailable on your device
+Le sélecteur de documents d’Android est indisponible sur cet appareil	The Android document picker is unavailable on this device
+Ouvrez les paramètres Android, autorisez cette app à installer des apps inconnues, puis réessayez.	Open Android Settings and allow this app to install unknown apps, then try again.
+Impossible d’ouvrir la destination	Cannot open destination
+Configuration exportée	Configuration exported
+Échec de l’export : 	Export failed: 
+Échec de l’import : 	Import failed: 
+Comportement d’origine de Xiaomi rétabli	Xiaomi default behavior restored
+Importer la configuration ?	Import configuration?
+Vos gestes et délais seront remplacés. Vérifiez les actions avant de réactiver la personnalisation.	This replaces your gestures and timing. Review the actions before enabling remapping again.
+Importer	Import
+Configuration importée	Configuration imported
+Réinitialiser ?	Reset to defaults?
+Les actions de tous les boutons, les délais, le démarrage, l’apparence, les fonctions de l’écran arrière et les horaires seront réinitialisés. Vos fichiers de fond d’écran restent disponibles.	This resets the actions of all buttons, timing, startup, appearance, back screen features and schedules. Your wallpaper files stay available.
+Réinitialiser	Reset settings
+Tous les réglages ont été réinitialisés	All settings reset to defaults
+Réglages réinitialisés	Settings reset to defaults
+Échec de la réinitialisation ({0})	Settings reset failed ({0})
+Réinitialisation incomplète : 	Could not reset everything: 
+Boutons	Buttons
+Réglages	Settings
+Quand les actions s’exécutent	When actions run
+Exécuter aussi l’action de Xiaomi	Also run Xiaomi's action
+Laisse passer le bouton IA pendant les actions personnalisées	Pass through the AI button while running custom actions
+Profils par app	App profiles
+Utilise toutes les actions par défaut	Uses every default action
+1 geste personnalisé	1 gesture override
+{0} gestes personnalisés	{0} gesture overrides
+Ajouter un profil d’app	Add app profile
+Change les gestes quand une app choisie est au premier plan	Override gestures when a chosen app is in front
+Choisir une app	Choose an app
+Par défaut · 	Default · 
+Rétablir par défaut : 	Use default for 
+Supprimer le profil	Remove profile
+Sonnerie et Ne pas déranger	Ringer and Do Not Disturb
+Secondes (1–3600)	Seconds (1–3600)
+Lecture ou pause	Play or pause
+Lecture	Play
+Pause	Pause
+Piste suivante	Next track
+Piste précédente	Previous track
+Avance rapide	Fast forward
+Retour rapide	Rewind
+Arrêter la lecture	Stop playback
+Flux actuel	Current stream
+Média	Media
+Sonnerie	Ring
+Notification	Notification
+Alarme	Alarm
+Appel	Call
+Tonalités	Dial tones
+{0} · avec panneau	{0} · show panel
+{0} · sans panneau	{0} · hide panel
+Priorités uniquement	Priority only
+Alarmes uniquement	Alarms only
+Silence total	Total silence
+{0} dans une app	{0} in an app
+Avancer	Step forward
+Reculer	Step backward
+Lire un fichier audio	Play audio file
+Jouer une sonnerie	Play a ringtone
+Arrêter le son de l’app	Stop remapper sound
+Effacer les notifications	Dismiss clearable notifications
+Notifications	Notifications
+Effacer la dernière notification	Dismiss latest clearable notification
+Augmenter le volume	Volume up
+Diminuer le volume	Volume down
+Couper le son	Mute volume
+Rétablir le son	Unmute volume
+Basculer le son	Toggle volume mute
+Augmenter un flux de volume	Increase volume stream
+Diminuer un flux de volume	Decrease volume stream
+Afficher le panneau du volume	Show volume panel
+Couper le micro	Mute microphone
+Réactiver le micro	Unmute microphone
+Basculer le micro	Toggle microphone mute
+Définir le mode de sonnerie	Set ringer mode
+Normal	Normal
+Silencieux	Silent
+Alterner normal, vibreur et silencieux	Cycle normal, vibrate and silent
+Alterner vibreur et sonnerie	Switch between vibrate and ring
+Basculer le mode Ne pas déranger	Toggle Do Not Disturb mode
+Activer le mode Ne pas déranger	Enable Do Not Disturb mode
+Désactiver Ne pas déranger (de l’app)	Disable remapper Do Not Disturb
+Son de l’app arrêté	App sound stopped
+Action audio inconnue	Unknown audio action
+Activez l’accès aux notifications dans les paramètres	Enable Notification access in Settings
+En attente de la connexion du lecteur de notifications	Waiting for Android to connect the notification listener
+Aucune notification à effacer	No clearable notifications
+Suppression de {0} notification(s) demandée	Requested dismissal of {0} notification(s)
+Aucune lecture en cours	No active media session
+Ouvrez l’app choisie et lancez une lecture	Open the selected app and start a media session
+Le lecteur n’indique pas son état	The player did not report playback state
+Cette lecture ne permet pas d’avancer ou de reculer	This media session does not support seeking by time
+Déplacement demandé à {0}	Seek requested from {0}
+Commande multimédia inconnue	Unknown media control
+La lecture choisie a refusé : {0}	The selected media session declined: {0}
+{0} : demandé	{0} requested
+Action de micro inconnue	Unknown microphone action
+Android ou l’interrupteur de confidentialité du micro a conservé le réglage actuel	Android or the microphone privacy switch kept its current setting
+Micro coupé	Microphone muted
+Micro réactivé	Microphone unmuted
+Panneau du volume demandé	Volume panel requested
+L’appareil utilise un volume fixe	Device uses fixed volume
+Android a limité ce changement de volume. Vérifiez l’accès Ne pas déranger et le flux choisi.	Android restricted this volume change. Check Do Not Disturb access and the selected stream.
+Réglage demandé : {0}	{0} adjustment requested
+Mode de sonnerie inconnu	Unknown ringer mode
+Android exige l’accès Ne pas déranger pour changer ce mode de sonnerie	Android requires Do Not Disturb access to change this ringer mode
+Android a conservé le mode de sonnerie actuel	Android kept the current ringer mode
+Sonnerie : {0}	Ringer: {0}
+Accordez l’accès Ne pas déranger dans les paramètres	Grant Do Not Disturb access in Settings
+Action Ne pas déranger inconnue	Unknown Do Not Disturb action
+Ne pas déranger activé par l’app	App Do Not Disturb enabled
+Ne pas déranger désactivé par l’app	App Do Not Disturb disabled
+Lecture impossible. Choisissez à nouveau le fichier ou la sonnerie.	Cannot play this audio. Choose the file or ringtone again.
+Son en cours de lecture	Sound playing
+Shizuku prêt	Shizuku ready
+Shizuku à configurer	Shizuku needs setup
+Fond personnalisé	Custom wallpaper
+L’écran arrière de Xiaomi est affiché	Xiaomi’s back screen is showing
+Changer le fond	Change wallpaper
+Thèmes	Themes
+Éléments	Elements
+Comportement de Xiaomi	Xiaomi behavior
+Comportement normal	Normal behavior
+Choisir l’action	Choose the action
+IA	AI
+Délais, conditions et profils par app	Timing, conditions and app profiles
+Dernière action : {0}	Last action: {0}
+Personnaliser {0}	Customize {0}
+l’allumage	the power button
+Comportement normal d’Android	Normal Android behavior
+Choisissez une action pour un geste	Choose an action for a gesture
+En attente du service d’accessibilité	Waiting for the accessibility service
+En attente de Shizuku	Waiting for Shizuku
+Actif	Active
+Réactivez le service d’accessibilité	Turn the accessibility service back on
+Activez le service d’accessibilité	Turn on the accessibility service
+Il a été activé avant cette version. Désactivez-le, puis activez-le à nouveau pour qu’il reçoive les boutons de volume.	It was turned on before this version. Turn it off, then on again so it receives the volume buttons.
+Cherchez « TennoDuo ». S’il est grisé : Infos sur l’appli → ⋮ → Autoriser les paramètres restreints.	Look for “TennoDuo”. If it is grayed out: App info → ⋮ → Allow restricted settings.
+Ouvrir l’accessibilité	Open accessibility
+Gestes	Gestures
+Monte le volume	Turns the volume up
+Baisse le volume	Turns the volume down
+Règle le volume en continu	Changes the volume continuously
+Options	Options
+Volume sans attente	Instant volume
+Le volume change dès l’appui, puis revient si un geste est reconnu	The volume changes as soon as you press, then goes back if a gesture is recognized
+Seulement déverrouillé	Only when unlocked
+Garde le volume normal sur l’écran de verrouillage	Keeps normal volume control on the lock screen
+Rallumer l’écran	Wake the screen
+Rallume l’écran avant l’action si les appuis l’ont éteint	Wakes the screen before the action if the presses turned it off
+Confirme qu’un geste a été reconnu	Confirms that a gesture was recognized
+Intervalle entre appuis	Gap between presses
+Écart maximal entre deux appuis d’un même geste.	Longest gap between two presses of the same gesture.
+Durée de maintien avant l’appui long.	How long to hold before a long press.
+Fonctionne quand l’écran est allumé. Pendant un appel ou une sonnerie, les boutons gardent leur rôle normal. Des appuis rapprochés pour changer vite le volume comptent comme un double ou un triple appui si vous leur avez donné une action.	Works while the screen is on. During a call or while ringing, the buttons keep their normal role. Quick presses to change the volume count as a double or triple press if you gave those an action.
+Android garde toujours l’action normale du bouton : l’écran s’allume ou s’éteint à chaque appui, et l’appui long ouvre le menu ou l’assistant. Si HyperOS lance déjà quelque chose au double appui, désactivez-le dans ses raccourcis de gestes. Cinq appuis rapides peuvent déclencher l’appel d’urgence.	Android always keeps the button’s normal action: the screen turns on or off at each press, and a long press opens the power menu or the assistant. If HyperOS already launches something on a double press, turn it off in its gesture shortcuts. Five quick presses may trigger the emergency call.
+TennoDuo {0} · par TennoCore, d’après Xiaomi Action Remapper de nezorflame · GPLv3	TennoDuo {0} · by TennoCore, based on Xiaomi Action Remapper by nezorflame · GPLv3
+Retour aux réglages	Back to settings
+Exporter le bouton IA	Export the AI button
+Enregistre ses gestes et ses délais dans un fichier JSON	Saves its gestures and timing to a JSON file
+Importer le bouton IA	Import the AI button
+Vérifier une configuration enregistrée	Review a saved configuration
+Rétablir le comportement de Xiaomi	Restore Xiaomi behavior
+Libère le bouton IA et conserve vos actions	Releases the AI button and keeps your actions
+Tout réinitialiser	Reset everything
+Boutons, app et écran arrière	Buttons, app and back screen
+L’app suit la langue du téléphone. En choisir une autre nécessite Android 13 ou plus récent.	The app follows the phone’s language. Choosing another one requires Android 13 or later.
+Langue du téléphone	Phone language
+Une langue du téléphone absente de cette liste s’affiche en anglais. Quelques messages techniques restent en anglais.	A phone language missing from this list is shown in English. A few technical messages stay in English.
+Apparence	Appearance
+Couleur, mode sombre, arrondis, taille du texte	Color, dark mode, corners, text size
+Langue	Language
+Démarrage	Startup
+Reprendre les fonctions après un redémarrage	Resume features after a restart
+Autorisations	Permissions
+Accessibilité, notifications, Ne pas déranger	Accessibility, notifications, Do Not Disturb
+Sauvegarde	Backup
+Exporter, importer ou réinitialiser	Export, import or reset
+État des boutons, de l’écran arrière et journal	Button and back screen status, and log
+Raccourci d’app	App shortcut
+Indisponible · {0}	Unavailable · {0}
+ · attente 	 · wait 
+\nRépéter 	\nRepeat 
+ fois	 times
+ étapes	 steps
+{0} · À ajouter d’abord au centre de contrôle	{0} · Add to Control Centre first if it is not already there
+Tuile du centre de contrôle invalide	Invalid Control Centre tile
+Composant de tuile invalide	Invalid Control Centre tile component
+Classe de tuile invalide	Invalid Control Centre tile class
+Utilisez le composant exact de la tuile	Use the canonical Control Centre tile component
+Un téléphone posé face contre table, avec l’horloge et le fond de l’app sur son écran arrière	A phone lying face down, with the app’s clock and wallpaper on its back screen
+Nécessite Android 15 ou plus récent	Requires Android 15 or later
+Personnaliser le bouton IA	Customize the AI button
+Actions personnalisées et action de Xiaomi actives	Custom actions and Xiaomi’s action active
+Actions personnalisées actives	Custom actions active
+Démarrage…	Starting remapping…
+En pause	Paused
+Comportement d’origine de Xiaomi	Original Xiaomi behavior
+Fonctionner avec Xiaomi	Run alongside Xiaomi
+Non attribué	Unassigned
+Test du bouton physique	Physical button test
+Arrêter l’écoute	Stop listening
+Tester le bouton	Test button
+Téléchargement de la mise à jour · {0} %	Downloading update · {0}%
+Installation de la mise à jour	Installing update
+Mise à jour disponible	Update available
+Installée {0} · Disponible {1}	Installed {0} · Available {1}
+Mettre à jour	Update
+Plus tard	Later
+Installez et démarrez Shizuku pour attribuer des gestes.	Install and start Shizuku to assign gestures.
+Démarrez le service Shizuku, puis revenez ici.	Start the Shizuku service, then return here.
+En attente de confirmation.	Waiting for confirmation.
+Autorisez l’accès pour que l’app puisse lire le bouton IA.	Allow access so the remapper can read the AI button.
+Configuration de Shizuku	Shizuku setup
+Installer Shizuku	Get Shizuku
+Démarrer Shizuku	Start Shizuku
+Autoriser Shizuku	Grant Shizuku access
+Ouvrir Shizuku	Open Shizuku
+Personnalisation du bouton	Button remapping
+Autorisé	Authorized
+Démarré · autorisez l’accès dans Écran arrière	Running · grant access under Back screen
+Déconnecté	Disconnected
+Connexion d’entrée	Input connection
+Shizuku autorisé	Shizuku authorized
+État du bouton	Button status
+Personnalisation active	Remapping active
+Test en lecture seule actif	Read-only tester active
+Connexion à la source d’entrée…	Connecting to the input source…
+Prêt à tester	Ready to test
+Test du bouton en direct	Live button tester
+Bouton visé	Target button
+gpio-keys · code Linux 689 (0x2B1)	gpio-keys · Linux scan code 689 (0x2B1)
+Écoute jusqu’à 60 secondes sans changer le comportement normal du bouton.	Listen for up to 60 seconds while the phone keeps its normal button behavior.
+Écouter sans personnaliser	Listen without remapping
+Appuyez sur le bouton IA pour voir ses événements.	Press the physical AI button to see its events.
+Lancez l’écoute ou activez la personnalisation pour voir les événements.	Start the listener or enable remapping to see button events.
+Terminez la configuration pour tester le bouton.	Finish setup to test the button.
+Dernière action	Last action
+Désactivation d’urgence	Emergency disable
+Ouvrir les réglages de l’écran arrière	Open Back Screen controls
+Dépannage	Troubleshooting
+Aucun événement du bouton IA	No AI-button event appears
+Arrêtez l’Expert System Bridge de Key Mapper s’il est actif, puis relancez un test.	Stop Key Mapper’s Expert System Bridge if it’s running, then start a fresh test.
+Après un redémarrage du téléphone	After restarting the phone
+Démarrez Shizuku, puis revenez ici et touchez « Reprendre ».	Start Shizuku, then come back here and tap Resume.
+Écart maximal entre deux appuis. À 0 ms, chaque appui compte seul.	Maximum gap between presses. At 0 ms, each press is a single press.
+Durée de maintien avant l’appui long. À 0 ms, il se déclenche dès la pression.	Hold time before the long-press action runs. At 0 ms, it runs on button down.
+Anti-rebond	Debounce
+Ignore les rebonds après le relâchement. À 0 ms, ce filtre est désactivé.	Ignores contact bounce after a release. At 0 ms, this filter is off.
+Retour haptique	Haptic feedback
+Vibre quand un geste est reconnu	Vibrates when a gesture is recognized
+Service d’accessibilité	Accessibility service
+Activé	On
+Nécessaire pour les boutons de volume et d’allumage, et pour les profils par app	Required for the volume and power buttons, and for app profiles
+Interactions avec l’interface	UI interactions
+Facultatif. Permet aux actions sur les éléments d’app et le volet de lire la fenêtre active déverrouillée.	Optional. Let configured app element and shade actions read the active unlocked window.
+Nécessaire pour Ne pas déranger et certains changements du mode silencieux	Required for DND and some silent-mode changes
+Facultatif. Affiche le bouton Arrêter et les actions qui demandent un appui.	Optional. Shows the Stop button and actions that need a tap.
+Infos sur l’app	App info
+Activez le démarrage automatique et choisissez « Aucune restriction » pour la batterie si HyperOS le propose.	Turn on autostart and choose “No restrictions” for battery if HyperOS offers it.
+Lancer au démarrage	Start on boot
+Après un redémarrage, attend Shizuku et rétablit les fonctions laissées actives. Le démarrage automatique de HyperOS doit aussi être autorisé.	After a restart, waits for Shizuku and restores the features left on. HyperOS autostart must also be allowed.
+À l’ouverture de l’app	When the app opens
+Les fonctions actives reprennent dès que Shizuku est prêt	Active features resume as soon as Shizuku is ready
+Choisissez entre 1 et {0} étapes	Choose between 1 and {0} steps
+Choisissez entre 1 et {0} répétitions	Choose between 1 and {0} runs
+Une suite ne peut pas contenir une autre suite	Sequences cannot contain other sequences
+Le délai doit être compris entre 0 et {0} ms	Step delay must be between 0 and {0} ms
+Le temps total entre les actions ne doit pas dépasser une minute	Total time between actions must be at most one minute
+La suite est trop longue pour être enregistrée	Sequence is too large to save
+Étape {0} : {1}	Step {0}: {1}
+{0} actions effectuées · {1}	{0} actions run · {1}
+Suite invalide	Invalid sequence
+Un objet de suite est attendu	Expected a sequence object
+Format de suite invalide	Invalid sequence format
+Nombre de répétitions invalide	Invalid sequence repeat count
+Longueur de suite invalide	Invalid sequence length
+Délai d’étape invalide	Invalid step delay
+Étape {0}	Step {0}
+Délai {0} ms	Delay {0} ms
+Retirer	Remove
+Ajouter une action	Add action
+Répétitions	Runs
+Moins de répétitions	Fewer runs
+Plus de répétitions	More runs
+Enregistrer la suite	Save sequence
+Délai avant l’action suivante	Delay before next action
+Millisecondes (0–10000)	Milliseconds (0–10000)
+Appliquer	Apply
+vers le haut	up
+vers le bas	down
+à gauche	left
+à droite	right
+balayer 	swipe 
+ puis 	 then 
+appui	tap
+double appui	double tap
+triple appui	triple tap
+ maintenu	 and hold
+{0} à 1 doigt	{0} with 1 finger
+{0} à {1} doigts	{0} with {1} fingers
+Effectuer un geste TalkBack	Perform a TalkBack gesture
+Accessibilité · exploration tactile	Accessibility · touch exploration
+Activez le service d’accessibilité de l’app	Enable the button accessibility service
+Activez d’abord l’exploration tactile de TalkBack	Enable TalkBack touch exploration first
+Android a annulé le geste TalkBack	Android cancelled the TalkBack gesture
+{0} envoyé à l’exploration tactile	Sent {0} to touch exploration
+Toujours	Always
+Écran allumé	Screen on
+Écran éteint	Screen off
+Appareil déverrouillé	Device unlocked
+Appareil verrouillé	Device locked
+Aucune lecture	Media idle
+Connecté en Wi-Fi	Wi-Fi is the active connection
+Non connecté en Wi-Fi	Wi-Fi is not the active connection
+Hors charge	Not charging
+Portrait	Portrait
+Paysage	Landscape
+Casque connecté	Headphones connected
+Casque déconnecté	Headphones disconnected
+Le téléchargement ne correspond pas à l’APK publiée. Touchez « Mettre à jour » pour réessayer.	The download didn’t match the published APK. Tap Update to try again.
+Téléchargement impossible. Vérifiez la connexion et l’espace libre, puis réessayez.	Couldn’t download the update. Check your connection and free space, then try again.
+Android n’a pas pu ouvrir la confirmation. Réessayez.	Android couldn’t open the update confirmation. Try again.
+Mise à jour annulée. Vous pouvez réessayer.	Update canceled. You can try again.
+Libérez de l’espace, puis réessayez.	Free some storage, then try again.
+Android a bloqué cette mise à jour. Vérifiez les autorisations d’installation.	Android blocked this update. Check your install permissions.
+L’APK est incompatible avec l’app installée : leur signature diffère.	The APK conflicts with the installed app. Check that you’re using the signed release.
+Android n’a pas pu installer la mise à jour. Votre version actuelle est toujours installée.	Android couldn’t install the update. Your current version is still installed.
+Appel téléphonique	Phone call
+Déverrouillez pour plus de détails	Unlock for more details
+Haut-parleur	Speaker
+L’app Téléphone gère le son de cet appel	The dialer controls audio for this call
+Espace	Space
+Entrée	Enter
+Masquer	Hide
+Le flux dépasse 256 Ko	Feed is larger than 256 KB
+Un objet JSON est attendu	Expected a JSON object
+Enregistrez un jeton pour ce serveur	Save a token for this server
+Une liste d’entités est attendue	Expected a list of entities
+Saisissez une adresse HTTPS	Enter an HTTPS address
+Le serveur a répondu {0}	Server returned {0}
+À proximité	Nearby
+Choisissez une ville ou autorisez la position approximative	Choose a city or allow approximate location
+Ville introuvable	City not found
+Dégagé	Clear
+Nuageux	Cloudy
+Brouillard	Fog
+Identifiant d’entité invalide	Invalid entity ID
+Service invalide	Invalid service
+Le chemin de la valeur n’existe pas	Value path does not exist
+Choisissez un champ texte ou numérique	Select a text or numeric field
+Ouvrez à nouveau le fichier	Open the file again
+Aucun relevé pour cette période	No reading for this window
+Aucun pourcentage d’utilisation pour cette période	No usage percentage for this window
+Luminosité automatique	Automatic brightness
+Capture de l’écran arrière enregistrée	Saved rear screenshot
+Capture d’écran	Screenshot
+Enregistrement de l’écran arrière sauvegardé	Saved rear recording
+Enregistrement arrêté	Recording stopped
+Filmer 1 min	Record 1 min
+Arrêter l’enregistrement	Stop recording
+Commandes rapides	Quick controls
+Mode silencieux	Silent mode
+Mode sonore mis à jour	Sound mode updated
+Données mobiles	Mobile data
+Autorisez d’abord l’accès à Shizuku	Grant Shizuku access first
+Shizuku déconnecté	Shizuku disconnected
+Choisissez une action sur l’écran avant	Choose an action on the front
+Déverrouillez le téléphone pour cette action	Unlock the phone for this action
+EEE d MMM	EEE, d MMM
+Apps épinglées	Pinned apps
+Choisir les apps épinglées	Choose pinned apps
+Balayer vers le haut pour ouvrir les apps	Swipe up from the wallpaper to open apps
+Disposition et clavier	Layout and keyboard
+Disposition	Layout
+Colonnes	Columns
+Afficher le nom des apps	Show application names
+Ouvrir le clavier à l’arrière	Open keyboard on the back
+Clavier arrière compact	Compact rear keyboard
+Utilisez le clavier compact si ce téléphone affiche le clavier système à l’avant.	Use the compact layout if this phone sends its system keyboard to the front.
+Affichage par app	Per-app display
+Densité	Density
+Largeur de la fenêtre	Window width
+Désépingler	Unpin
+Épingler des apps	Pin apps
+Rechercher une app	Search apps
+Afficher l’horloge personnalisée	Show glance clock
+Format de l’heure	Time format
+Importer une police	Import a font
+Utiliser la police du système	Use the system font
+Police	Font
+Couleur de l’horloge	Clock color
+Seconde couleur	Second color
+Taille et position	Size and position
+Taille	Size
+Position horizontale	Horizontal position
+Position verticale	Vertical position
+Rotation	Rotation
+Style de l’horloge	Clock style
+Épaisseur	Weight
+Espacement	Spacing
+Ombre	Shadow
+Format de la date	Date format
+Plaque derrière l’horloge	Plate behind the clock
+Couleur de la plaque	Plate color
+Opacité de la plaque	Plate opacity
+Couleur	Color
+Forme	Shape
+Angle	Angle
+Trois couleurs	Three colors
+Faire tourner le dégradé	Rotate the gradient
+Première couleur	First color
+Couleur du fond	Background color
+Deuxième couleur	Second color
+Troisième couleur	Third color
+Couleur secondaire	Secondary color
+Vitesse de l’animation	Animation speed
+Choisir une vidéo	Choose video
+Choisir une photo	Choose photo
+Cadrage	Framing
+Zoom	Zoom
+Décalage horizontal	Horizontal offset
+Décalage vertical	Vertical offset
+Lecture de la vidéo	Video playback
+Début (s)	Start (s)
+Fin (s)	End (s)
+Retouches	Adjustments
+Contraste, couleurs et flou	Contrast, colors and blur
+Contraste	Contrast
+Flou	Blur
+Voile et vignette	Tint and vignette
+Voile de couleur	Color tint
+Couleur du voile	Tint color
+Vignette	Vignette
+Annuler les retouches	Undo adjustments
+Effets du fond d’écran	Wallpaper effects
+Effet météo	Weather effect
+Finition des cartes	Card finish
+Délai d’inactivité (secondes)	Idle timeout (seconds)
+Cadran assombri	Dim face
+Utiliser la position approximative	Use approximate phone location
+Ville	City or town
+Température	Temperature
+Open-Meteo utilise le lieu choisi pour fournir la météo actuelle.	Open-Meteo uses your chosen place to retrieve current conditions.
+Adresse HTTPS du serveur	HTTPS server address
+Identifiant de l’entité	Entity ID
+Jeton d’accès	Access token
+Enregistrer le jeton	Save token
+Oublier le jeton	Forget token
+Parcourir les entités	Browse entities
+Choisir une entité	Choose an entity
+Rechercher une entité	Search entities
+Chargement des entités…	Loading entities…
+Action à l’appui (domaine.service)	Tap action (domain.service)
+JSON personnalisé	Custom JSON
+URL HTTPS du flux	HTTPS feed URL
+Chemin de la valeur	Value path
+Libellé de la carte	Card label
+État	Status
+Anneaux d’utilisation Claude	Claude usage rings
+Dessiner des anneaux autour des caméras	Draw rings around the camera lenses
+Afficher les anneaux sur le fond	Show rings on wallpaper
+Animer les compagnons	Animate companions
+Centre des caméras depuis la gauche (%)	Lens center from left (%)
+Centre de la caméra du haut (%)	Top lens center (%)
+Centre de la caméra du bas (%)	Bottom lens center (%)
+Rayon (% de la hauteur)	Radius (% of panel height)
+Choisissez un fichier JSON de barre d’état ou un flux HTTPS pour chaque compte. L’écran arrière lit ses champs rate_limits.	Choose a status-line JSON file or an HTTPS feed for each account. The rear reads its rate_limits fields.
+Compte {0}	Account {0}
+Nom du compte	Account label
+Choisir un fichier JSON	Choose JSON file
+Retirer le fichier	Remove file
+Mesure	Metric
+Couleur de l’anneau	Ring color
+Afficher le compagnon	Show companion
+Compagnon	Companion
+Activer le profil	Enable profile
+Déclencheur	Activate on
+À l’activation	On activation
+Inactivité (secondes)	Idle seconds
+Aperçu de l’écran arrière	Rear display preview
+Choisir un fond d’écran	Choose wallpaper
+Déplié	Expanded
+Replié	Collapsed
+Raccourcis	Shortcuts
+Afficher le fond sur l’écran arrière	Show the wallpaper on the back screen
+Configurer l’écran arrière	Set up the back screen
+L’écran arrière de Xiaomi est affiché pour l’instant	Xiaomi’s back screen is showing for now
+Autorisez Shizuku pour utiliser l’écran arrière	Allow Shizuku to use the back screen
+Horloge de la galerie	Gallery clock
+Cartes d’aperçu	Glance cards
+Aperçu du fond	Wallpaper preview
+Aperçu des cartes	Card preview
+Comportement des cartes	Card behavior
+Taille des cartes	Card size
+Autoriser les infos des accessoires	Allow accessory information
+Autoriser l’accès à l’agenda	Allow calendar access
+Afficher les titres des événements une fois déverrouillé	Show event titles when unlocked
+Lecteur	Player
+Paroles synchronisées via LRCLIB	Synced lyrics from LRCLIB
+La recherche de paroles envoie le titre, l’artiste et l’album à LRCLIB.	Lyrics lookup shares the song title, artist and album with LRCLIB.
+Couleurs du lecteur	Player colors
+Accès	Access
+Aperçu des activités	Preview live activities
+Aperçu des notifications	Preview inbox
+Autoriser les curseurs d’appel et d’alarme une fois verrouillé	Allow call and alarm sliders while locked
+Actions épinglées	Pinned actions
+Libellé de la tuile	Tile label
+Icône	Icon
+Disponible une fois verrouillé	Available while locked
+Modifier	Change
+Photos, GIF et rotation	Photos, GIFs and rotation
+Partager vers l’arrière	Share to the back
+Partagez un texte ou une image depuis n’importe quelle app vers « Épingler à l’arrière ». Recadrez la photo, puis ouvrez « Notes et photos épinglées » à l’arrière.	Share text or an image from any app to Pin to back screen. Crop photos before pinning, then open Pinned notes and photos on the back.
+Balayer à trois doigts vers le haut pour recadrer	Three-finger swipe up to crop
+L’exploration tactile d’Android change le fonctionnement des appuis et des gestes tant que ce raccourci est actif. Vous pouvez aussi attribuer « Recadrer l’écran avant vers l’arrière » au bouton IA.	Android touch exploration changes how taps and gestures work while this shortcut is on. You can also assign Crop front screen to back to the AI button.
+Taille des notes	Note size
+Écrire une note ou choisir une photo	Write a note or choose a photo
+Raccourcis des panneaux	Panel shortcuts
+Choisissez ce qui s’ouvre depuis le bouton des panneaux. Le fond d’écran reste visible.	Choose what opens from the overlay button. The wallpaper stays in view.
+Aperçu · {0}	Preview · {0}
+Retour à « {0} »	Back to “{0}”
+Sur le fond d’écran	On the wallpaper
+Bannières de notification	Notification banners
+Animation de charge	Charging animation
+Anneaux des caméras	Camera rings
+Couleur, transparence et bouton d’ouverture	Color, transparency and open button
+Contenu des panneaux	Panel content
+Balayage vers l’appareil photo	Swipe to camera
+Tuile Quick Switch	Quick Switch tile
+Choisir l’ordre ou ajouter le jardin	Choose the order or add the garden
+Comportement de l’écran	Screen behavior
+Durées et configuration	Timing and setup
+Réveil, horaires et reprise	Wake, schedules and resume
+Rétablir l’écran arrière de Xiaomi	Restore Xiaomi’s back screen
+Configurer : {0}	Configure: {0}
+Afficher les apps épinglées dans les panneaux	Show pinned apps in the panels
+Afficher dans les panneaux : {0}	Show in the panels: {0}
+Autoriser les médias et les cartes	Allow media and cards
+Choisissez « TennoDuo : médias et notifications ».	Choose “TennoDuo: media and notifications”.
+Panneaux	Panels
+Couleur du panneau	Panel color
+Opacité du panneau	Panel opacity
+Arrondi	Corners
+Largeur maximale	Maximum width
+Hauteur maximale	Maximum height
+Bouton des panneaux	Panel button
+Emplacement	Position
+Opacité	Opacity
+Couleur du bouton	Button color
+Avancer {0}	Move {0} earlier
+Couleur choisie	Chosen color
+Horloge et cartes	Clock and glance
+Activités en direct et notifications	Live activities and notifications
+Ouvrir une app	Open an app
+Notes et photos épinglées	Pinned notes and photos
+Cartes connectées et anneaux	Connected cards and rings
+Always-on et mode poche	Always-on and pocket mode
+Profils automatiques	Automatic profiles
+Éléments libres	Free elements
+Style des panneaux	Panel style
+Fond	Wallpaper
+Plus	More
+Activités en direct	Live activities
+Jardin à toucher	Tap garden
+Aucune alarme	No alarm set
+Accès à l’agenda désactivé	Calendar access is off
+Aucun événement cette semaine	No events this week
+Événement	Event
+Événement de l’agenda	Calendar event
+ · maintenant	 · now
+ · dans {0} min	 · in {0} min
+Agenda indisponible	Calendar unavailable
+Heure	Time
+Heures seules	Hours only
+Minutes	Minutes
+Heure en lettres	Time in words
+Date longue	Long date
+Jour	Day
+Numéro du jour	Day number
+Mois	Month
+Année	Year
+État de charge	Charging status
+Titre en lecture	Title playing
+Salutation	Greeting
+Format libre	Custom format
+EEEE d MMMM	EEEE, d MMMM
+Bonjour	Hello
+Bonsoir	Good evening
+Modifier : {0}	Change: {0}
+Éléments sur le fond	Elements on the wallpaper
+Posez l’heure, une phrase, la batterie ou une image où vous voulez.	Place the time, a phrase, the battery or an image wherever you like.
+Texte vide	Empty text
+Ajouter	Add
+Faites glisser l’élément dans l’aperçu pour le placer.	Drag the element in the preview to place it.
+Texte	Text
+Insérer une information	Insert information
+Format libre : HH heures, mm minutes, EEEE jour, d numéro, MMMM mois. Le texte fixe va entre apostrophes.	Custom format: HH hours, mm minutes, EEEE day, d number, MMMM month. Fixed text goes between apostrophes.
+Choisir une image	Choose an image
+Changer d’image	Change image
+Style du texte	Text style
+Espacement des lettres	Letter spacing
+Plaque derrière le texte	Plate behind the text
+Horizontale	Horizontal
+Verticale	Vertical
+Dupliquer	Duplicate
+Premier plan	Bring forward
+Supprimer	Delete
+Tous les éléments	All elements
+Aucun fichier choisi	No file chosen
+Impossible d’ouvrir {0}	Could not open {0}
+Impossible d’ouvrir ce dossier	Could not open this folder
+Trop de sous-dossiers	Too many subfolders
+Aucune page .html trouvée	No .html page found
+Impossible d’enregistrer ce fond	Could not save this wallpaper
+Impossible de relire ce fond	Could not read this wallpaper back
+Trop de fichiers (maximum {0})	Too many files (maximum {0})
+Ce fond dépasse 200 Mo	This wallpaper exceeds 200 MB
+Chemin de fichier refusé	File path refused
+Nom de fichier réservé	Reserved file name
+Impossible d’enregistrer la page	Could not save the page
+Aurore	Aurora
+Voiles lumineux et grande horloge	Glowing veils and a large clock
+Orbite	Orbit
+Anneaux qui suivent l’heure et la batterie	Rings that follow the time and battery
+Terminal	Terminal
+Pluie de code et informations du téléphone	Code rain and phone information
+Particules	Particles
+Un réseau qui réagit au doigt	A network that reacts to your finger
+Synthwave	Synthwave
+Soleil rétro et grille en mouvement	Retro sun and moving grid
+Page de départ	Starter page
+Un modèle commenté pour créer le vôtre	A commented template for making your own
+Activez le service d’accessibilité facultatif de l’app	Enable the remapper’s optional Accessibility service
+Déverrouillez le téléphone avant la capture	Unlock the phone before capturing
+Capture d’écran indisponible ({0})	Screen capture unavailable ({0})
+Recadrage d’écran	Screen crop
+Impossible d’ouvrir l’éditeur de recadrage	Could not open the crop editor
+Choisissez la zone à épingler	Choose the area to pin
+Image de l’activité	Activity artwork
+Autorisez l’accès aux médias et notifications sur l’écran avant.	Allow the media and notification listener in the front editor.
+Impossible d’effacer	Could not dismiss
+Vos trajets, appels, minuteurs et livraisons apparaîtront ici.	Your next route, call, timer or delivery will appear here.
+Vous êtes à jour.	You’re caught up.
+Tout effacer	Clear all
+Cette action a expiré	This action expired
+Effacer	Dismiss
+Lancez une musique ou un podcast, et autorisez l’accès aux médias dans les paramètres.	Play music or a podcast, and allow the remapper’s media listener in Settings.
+Pochette de l’album	Album cover
+Volume · {0}	Volume · {0}
+Aucune parole synchronisée	No synced lyrics
+En attente des paroles	Waiting for lyrics
+Choisissez une image dans le sélecteur du système	Choose an image from the system picker
+Cette image n’a pas pu être ouverte.	This image could not be opened.
+Épingler à l’arrière	Pin to back screen
+Note	Note
+Recadrage horizontal	Horizontal crop
+Recadrage vertical	Vertical crop
+Choisir une image ou une capture	Choose image or screenshot
+Utiliser du texte	Use text instead
+Impossible d’enregistrer cet élément	Could not save this pin
+Partagez une note, un billet ou une photo vers « Épingler à l’arrière ».	Share a note, ticket or photo to Pin to back screen.
+Photo épinglée	Pinned photo
+Déverrouillez et ouvrez l’écran arrière	Unlock and open the rear dashboard
+Capture de l’écran arrière indisponible	Rear capture unavailable
+Fermer le panneau	Close the panel
+Ouvrir les panneaux	Open the panels
+Aucun panneau disponible.	No panel available.
+Déverrouillez pour voir : {0}	Unlock to view {0}
+Déverrouiller	Unlock phone
+Action indisponible	Action unavailable
+Aucune carte à afficher.	No glance cards to show.
+Haut-parleur du téléphone	Phone speaker
+Actualisation…	Updating…
+Niveau inconnu	No battery reading
+Épinglez des apps dans Écran arrière → Ouvrir une app.	Pin apps under Back screen → App handoff.
+Indisponible	Unavailable
+Connexion…	Connecting…
+Exécuter l’action	Run action
+Mis à jour à 	Updated 
+Lecture…	Reading…
+{0} min avant remise à zéro	{0} min to reset
+Ajoutez une entité Home Assistant, un flux JSON ou une source d’utilisation dans Cartes connectées.	Add a Home Assistant entity, JSON feed or usage source in Connections.
+Actualiser	Refresh
+Touchez la fleur · {0}   Record {1}	Tap the flower · {0}   Best {1}
+Déverrouillez le téléphone pour ouvrir une app	Unlock the phone to open an app
+Le service de l’écran arrière est indisponible	Back screen service is unavailable
+Écran arrière indisponible	Rear display unavailable
+L’app n’est plus installée	App no longer installed
+Une autre app occupe l’écran arrière	Another app owns the back screen
+Cet écran a refusé son clavier	This display refused its keyboard
+Le clavier système ne peut pas s’ouvrir ici. Le clavier arrière compact est disponible dans les réglages « Ouvrir une app ».	System keyboard routing unavailable. Compact rear keyboard is available in Launcher settings.
+« {0} » ajouté	“{0}” added
+Code	Code
+Importer .html ou .zip	Import .html or .zip
+Importer un dossier	Import a folder
+Pour une page avec des images, des styles ou des scripts à part, sélectionnez tous les fichiers ensemble, ou importez le .zip ou le dossier.	For a page with separate images, styles or scripts, select all the files together, or import the .zip or the folder.
+Ajouter un exemple	Add an example
+Erreur dans la page	Error in the page
+Recharger la page	Reload the page
+Réglages de « {0} »	“{0}” settings
+Valeurs par défaut	Default values
+Affichage de la page	Page display
+Échelle	Scale
+Images par seconde	Frames per second
+Réagir au toucher	React to touch
+Fond transparent, sur la galerie	Transparent background, over the gallery
+Son	Sound
+Partager batterie, musique et météo avec la page	Share battery, music and weather with the page
+Autoriser Internet	Allow Internet
+Par défaut, les connexions de la page sont bloquées. Si vous autorisez Internet, elle peut contacter n’importe quel site et lui transmettre les données partagées ci-dessus : ne le faites que pour une page de confiance. Ce choix ne vaut que pour cette page.	By default, the page’s connections are blocked. If you allow Internet, it can contact any site and send it the data shared above: only do this for a page you trust. This choice applies to this page only.
+Supprimer « {0} » ?	Delete “{0}”?
+La copie enregistrée dans l’app est supprimée. Votre fichier d’origine n’est pas touché.	The copy saved in the app is deleted. Your original file is not touched.
+Cette page est trop longue pour l’éditeur. Modifiez-la ailleurs, puis importez-la à nouveau.	This page is too long for the editor. Edit it elsewhere, then import it again.
+CODE HTML	HTML CODE
+Enregistré	Saved
+Enregistrer et afficher	Save and show
+Page enregistrée et rechargée	Page saved and reloaded
+Ce fichier est trop gros pour un thème	This file is too large for a theme
+Ce fichier n’est pas un thème	This file is not a theme
+Thème importé	Imported theme
+Mon thème	My theme
+Impossible d’écrire ce fichier	Could not write this file
+Thème exporté	Theme exported
+« {0} » ajouté à vos thèmes	“{0}” added to your themes
+Revenir à l’apparence précédente	Go back to the previous look
+Thèmes prêts à l’emploi	Ready-made themes
+Mes thèmes	My themes
+Nom du thème	Theme name
+Thème enregistré	Theme saved
+Enregistrer l’apparence actuelle	Save the current look
+Exporter	Export
+Le fichier exporté ne contient ni vos images, ni vos polices, ni vos pages HTML.	The exported file contains none of your images, fonts or HTML pages.
+Choisissez une page HTML	Choose an HTML page
+Le moteur web d’Android (WebView) est indisponible.	Android’s web engine (WebView) is unavailable.
+ (ligne {0})	 (line {0})
+La page s’est arrêtée. Elle utilise peut-être trop de mémoire.	The page stopped. It may be using too much memory.
+Internet désactivé	Internet off
+Introuvable	Not found
+Action du bouton désactivée	Button action disabled
+Les suites doivent être exécutées par la session active	Sequences must be expanded by the running session
+Cette ancienne action demande des droits indisponibles via l’accessibilité. Choisissez une nouvelle action.	This older mapping requires privileges unavailable through Accessibility. Choose a new action.
+Déverrouillez l’écran pour faire une capture.	Unlock the screen to take a screenshot.
+Capture d’écran demandée	Screenshot requested
+ : demandé	 requested
+Appareil photo sécurisé demandé	Secure camera requested
+Appareil photo demandé	Camera requested
+Cette app ou ce profil ne peut pas être lancé	No launchable activity for this app or profile
+Application	Application
+Lancement de l’application demandé	Application launch requested
+Sonnerie coupée	Ringer silent
+Sonnerie normale	Ringer normal
+Accordez l’accès Ne pas déranger dans les paramètres Android	Grant Do Not Disturb access in Android Settings
+Choisissez une URL HTTP ou HTTPS	Choose an HTTP or HTTPS URL
+Lien web	Web link
+Ouverture du lien demandée	Web link requested
+Action de paramètres invalide	Invalid Settings action
+Page de paramètres indisponible sur cet appareil	Settings destination unavailable on this device
+Paramètres Android	Android Settings
+Page de paramètres demandée	Settings page requested
+Intent personnalisé	Custom intent
+Android n’a pas accordé l’accès aux raccourcis	Android has not granted shortcut-host access
+Lancement du raccourci demandé	Shortcut launch requested
+Ce raccourci n’est plus disponible	Shortcut is no longer available
+Ouvrez l’app pour lancer ce raccourci sur cette version d’Android	Open the remapper to launch this shortcut on this Android version
+Cette ancienne action exécute une commande shell. Choisissez une action prise en charge.	This older mapping runs a shell command. Choose a supported action instead.
+Service de l’appareil photo indisponible	Camera service unavailable
+Lampe torche indisponible ou appareil photo utilisé	Flashlight unavailable or camera in use
+Le réglage d’intensité nécessite Android 13+	Strength control requires Android 13+
+Ce flash a une intensité fixe	This flash has a fixed brightness
+Lampe torche au niveau {0} sur {1}	Flashlight at level {0} of {1}
+Lampe torche allumée	Flashlight on
+Lampe torche éteinte	Flashlight off
+Les URI file ne sont pas pris en charge	File URIs are unsupported
+Lancement demandé : {0}	Launch requested: {0}
+Action Shizuku inconnue	Unknown Shizuku action
+Un test en lecture seule ne peut pas capturer le bouton	A read-only test cannot grab the button
+Session déjà utilisée	Session already used
+Arrêté	Stopped
+Bibliothèque native indisponible : {0}	Native library unavailable: {0}
+Échec de la session d’entrée : {0}	Input session failed: {0}
+Une URL HTTP ou HTTPS est attendue	Expected an HTTP or HTTPS URL
+Error: La tuile n’est plus installée	Error: Control Centre tile is no longer installed
+Ce composant n’est pas une tuile activée du centre de contrôle	Component is not an enabled Control Centre tile
+cette tuile	This tile
+Error: Ajoutez d’abord {0} au centre de contrôle	Error: Add {0} to Control Centre first
+Session de personnalisation inactive	Remapping session inactive
+Error: l’action précédente est encore en cours	Error: previous action still running
+Error: l’action a pris trop de temps	Error: action timed out
+Couper le son des médias	Mute media volume
+Augmenter le volume des médias	Raise media volume
+Diminuer le volume des médias	Lower media volume
+Écran d’accueil	Home screen
+Lire le modèle de l’appareil	Read device model
+Lire la version d’Android	Read Android version
+Arrêt de la session d’entrée…	Stopping input session…
+Connexion au bouton IA…	Connecting to the AI button…
+Android a refusé de démarrer le service d’entrée : {0}	Android refused to start the input service: {0}
+Service de personnalisation démarré	Remap service started
+Service de test en lecture seule démarré	Read-only test service started
+Personnalisation désactivée. L’action d’origine de Xiaomi est disponible.	Remapping off. The original Xiaomi button action is available.
+Le mode du bouton a changé. Touchez « Reprendre » pour l’appliquer.	Button routing changed. Tap Resume to apply it.
+Impossible de démarrer la session d’entrée : {0}	Could not start the input session: {0}
+Connexion de l’assistant pour une interception sûre	Binding input helper for safe interception
+Connexion de l’assistant pour fonctionner avec Xiaomi	Binding input helper to run alongside Xiaomi
+Connexion de l’assistant pour le test du bouton	Binding input helper for the physical button test
+Personnalisation active · Arrêter rétablit le bouton d’origine	Remapping active · Stop restores the original input
+Personnalisation active · l’action d’origine s’exécute aussi	Remapping active · Original action also runs
+Test du bouton en lecture seule · se termine après une minute	Read-only button test · ends after one minute
+Test du bouton terminé. Les événements récents restent visibles.	Button test finished. Recent events remain available.
+Assistant d’entrée connecté	Input helper connected
+L’assistant d’entrée n’a pas pu démarrer : {0}	Input helper could not start: {0}
+Shizuku n’a pas pu se connecter à l’assistant d’entrée : {0}	Shizuku could not connect to the input helper: {0}
+L’assistant d’entrée n’a pas démarré. Vérifiez Shizuku et réessayez.	The input helper did not start. Check Shizuku and try again.
+L’assistant d’entrée ne répond plus. Le bouton d’origine a été rétabli.	Input helper stopped responding. Stock button input was restored.
+Assistant d’entrée déconnecté. Vérifiez Shizuku et réessayez.	Input helper disconnected. Check Shizuku and try again.
+Shizuku déconnecté. Redémarrez-le et reprenez depuis la page Bouton.	Shizuku disconnected. Restart it and resume from the Buttons page.
+Test du bouton arrêté.	Button test stopped.
+Arrêt d’urgence. Bouton IA maintenu huit secondes.	Emergency stop. AI button held eight seconds.
+La suite a pris trop de temps	Sequence timed out
+Suite arrêtée après un changement de configuration	Sequence stopped after configuration changed
+Action indisponible : {0}	Action unavailable: {0}
+Ignoré : {0} ({1})	Skipped {0}: {1}
+File d’actions occupée. Appuyez à nouveau.	Action queue busy. Press again.
+Lancez le test pour vérifier le bouton IA.	Start the button test to check the physical AI button.
+Shizuku s’est déconnecté pendant le démarrage.	Shizuku disconnected while remapping was starting.
+Accès à Shizuku accordé. Démarrage du test du bouton…	Shizuku access granted. Starting the button test…
+Accès à Shizuku refusé. Autorisez-le pour lire le bouton IA.	Shizuku access was declined. Allow access to read the AI button.
+Connecté et autorisé	Connected and authorized
+Connecté · autorisation requise	Connected · authorization required
+Installé et déconnecté	Installed and disconnected
+Reprise de la personnalisation enregistrée	Restoring saved remapping
+Mettez à jour Shizuku vers la version 13 ou plus récente.	Update Shizuku to version 13 or later.
+Ouvrez « Applications autorisées » dans Shizuku et autorisez TennoDuo.	Open Authorized applications in Shizuku and allow TennoDuo.
+Demande d’autorisation	Requesting authorization
+Shizuku n’a pas pu demander l’accès : {0}	Shizuku could not ask for access: {0}
+Ouvrez Paramètres Android → Accessibilité → TennoDuo.	Open Android Settings → Accessibility → TennoDuo.
+Démarrez Shizuku et autorisez l’accès avant d’activer la personnalisation.	Start Shizuku and grant it access before enabling remapping.
+Impossible d’enregistrer les réglages ({0}).	Could not save remapping settings ({0}).
+Démarrez d’abord Shizuku et autorisez l’accès.	Start Shizuku and grant it access first.
+Connexion au bouton physique…	Connecting to the physical button…
+Personnalisation arrêtée. Impossible d’enregistrer la désactivation : {0}	Remapping stopped. Could not save the off setting: {0}
+Actions du bouton et rappels	Button actions and reminders
+Arrêter le test	Stop test
+Arrêter	Stop now
+Activez les notifications d’actions du bouton pour ouvrir cette action en arrière-plan.	Enable button action notifications to open this action from the background.
+Appuyez pour ouvrir	Tap to open
+Touchez la notification pour ouvrir {0}	Tap the notification to open {0}
+Téléphone redémarré · reprise des fonctions actives	Phone restarted · restoring enabled features
+Android a bloqué la reprise au démarrage ({0})	Android blocked startup recovery ({0})
+En attente de Shizuku pour rétablir les fonctions actives	Waiting for Shizuku to restore enabled features
+Écran arrière rétabli au démarrage	Back screen startup restored
+En attente de Shizuku · ouvrez-le pour terminer le démarrage	Waiting for Shizuku · open Shizuku to finish startup
+Shizuku prêt · reprise de la personnalisation du bouton	Shizuku ready · restoring button remapping
+Démarrage automatique	Automatic startup
+Personnalisation arrêtée depuis la notification.	Remapping stopped from the notification.
+Action demandée	Action requested
+Ouverture demandée	Opening requested
+Bouton d’allumage : lecture impossible ({0})	Power button: cannot read it ({0})
+Bouton d’allumage : écoute active	Power button: listening
+Volume +	Volume +
+Volume −	Volume −
+Allumage	Power
+Saisissez un objet JSON de sélection d’élément	Enter an element selector JSON object
+Saisissez le paquet cible	Enter the target package
+Champ de sélection invalide	Invalid selector field
+Choisissez un identifiant de ressource ou un texte exact	Choose one resource ID or one exact element text
+Saisissez un identifiant complet comme package.name:id/next	Enter a full resource ID such as package.name:id/next
+Choisissez click, long_click, focus, select, scroll_forward ou scroll_backward	Choose click, long_click, focus, select, scroll_forward or scroll_backward
+Activez les interactions avec l’interface dans les réglages de l’app	Enable UI interactions in the remapper settings
+Activez TennoDuo dans les paramètres d’accessibilité d’Android	Enable TennoDuo in Android Accessibility settings
+Désactivez puis réactivez le service d’accessibilité de l’app pour mettre à jour ses autorisations	Turn the remapper accessibility service off and back on to update its permissions
+Déverrouillez l’écran pour cette action	Unlock the screen for this UI action
+Aucune fenêtre d’application active	No active application window
+Ouvrez l’app configurée avant d’utiliser cette action	Open the configured app before using this action
+Aucun élément visible ne correspond	No eligible visible element matched
+Plusieurs éléments visibles correspondent. Utilisez un identifiant unique.	Several visible elements matched. Use a unique resource ID.
+L’élément choisi ne permet pas cette opération	The selected element does not support this operation
+Action sur l’élément demandée	UI element action requested
+Impossible d’identifier la fenêtre active	Cannot identify the active window
+Android a refusé l’action sur le volet	Android declined the shade action
+Fermeture du volet demandée	Requested shade dismissal
+Réglages rapides demandés	Requested quick settings
+Notifications demandées	Requested notifications
+Clair	Light
+Digital	Digital
+Analog	Analog
+Empilée	Stacked
+En lettres	In words
+Rétro	Retro
+Arcs	Arcs
+Binaire	Binary
+Fine	Thin
+Légère	Light
+Normale	Regular
+Grasse	Bold
+Noire	Black
+Serif	Serif
+Monospace	Monospace
+Condensée	Condensed
+Cursive	Cursive
+Courte	Short
+Longue	Long
+Chiffres	Numbers
+Jour seul	Day only
+Jour et mois	Day and month
+d MMMM	d MMMM
+dd/MM/yyyy	dd/MM/yyyy
+Bas droite	Bottom right
+Bas gauche	Bottom left
+Bas centre	Bottom center
+Haut droite	Top right
+Haut gauche	Top left
+Milieu droite	Middle right
+En bas	Bottom
+Au centre	Center
+En haut	Top
+Linéaire	Linear
+Radial	Radial
+Dégradé	Gradient
+Aurore boréale	Northern lights
+Plasma	Plasma
+Étoiles	Stars
+Grille néon	Neon grid
+Lave	Lava
+Vagues	Waves
+Page HTML	HTML page
+Anneau de batterie	Battery ring
+Barre de batterie	Battery bar
+Barre des secondes	Seconds bar
+Image	Image
+Pixels réels	Actual pixels
+Nuit OLED	OLED night
+Néon	Neon
+Coucher de soleil	Sunset
+Affiche	Poster
+Taille de l'heure	Clock size
+Anneau des secondes	Seconds ring
+Poussière d'étoiles	Stardust
+Vitesse	Speed
+Afficher l'horloge	Show the clock
+Texte sous l'heure	Text under the time
+Densité de la pluie	Rain density
+Nom d'utilisateur	User name
+Lignes d'écran cathodique	CRT lines
+Points	Dots
+Liaisons	Links
+Fond, en haut	Background, top
+Fond, en bas	Background, bottom
+Nombre de points	Number of dots
+Au toucher	On touch
+Attirer	Attract
+Repousser	Repel
+Haut du ciel	Top of the sky
+Horizon	Horizon
+Soleil	Sun
+Afficher l'heure	Show the time
+Position	Position
+Choisir une langue ou en ajouter une	Choose a language or add one
+Ce fichier est trop gros pour une langue	This file is too large for a language
+Ce fichier n’est pas un JSON valide	This file is not valid JSON
+Ce fichier n’est pas une langue de l’app. Partez du modèle exporté.	This file is not a language for this app. Start from the exported template.
+Remplacez « xx » par le code de votre langue, par exemple « it »	Replace “xx” with your language’s code, for example “it”
+Code de langue invalide. Exemples : « it », « pl », « pt-BR ».	Invalid language code. Examples: “it”, “pl”, “pt-BR”.
+Donnez un nom à la langue dans « nom »	Give the language a name in “nom”
+Aucun texte reconnu dans ce fichier	No known text in this file
+« {0} » ajouté : {1} textes sur {2}.	“{0}” added: {1} of {2} texts.
+{0} textes ignorés : inconnus, ou leurs repères comme {1} ont changé.	{0} texts skipped: unknown, or their markers such as {1} changed.
+Modèle exporté	Template exported
+Ajouter une langue	Add a language
+Exporter le modèle	Export the template
+Un fichier .json avec tous les textes, à traduire	A .json file with all the texts, to translate
+Importer une langue	Import a language
+Choisir un fichier .json traduit	Choose a translated .json file
+Dans le fichier, remplacez le code et le nom de la langue, puis traduisez seulement le texte à droite de chaque « : ». Un texte manquant s’affiche en anglais. Avec le code d’une langue déjà présente, comme « es », le fichier corrige ses textes.	In the file, replace the language code and name, then translate only the text to the right of each “:”. Missing texts are shown in English. With the code of a language already present, such as “es”, the file corrects its texts.
+Le fichier d’origine n’est pas touché. Vous pourrez l’importer à nouveau.	The original file is not touched. You can import it again.
+{0} {1}	{0} {1}

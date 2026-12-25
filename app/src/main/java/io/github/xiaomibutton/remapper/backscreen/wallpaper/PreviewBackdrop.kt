@@ -1,0 +1,155 @@
+package io.github.xiaomibutton.remapper.backscreen.wallpaper
+
+import android.graphics.Color
+import android.graphics.drawable.Drawable
+import android.net.Uri
+import android.view.View
+import io.github.xiaomibutton.remapper.backscreen.battery.BatterySettings
+import io.github.xiaomibutton.remapper.backscreen.battery.ChargingLayer
+import io.github.xiaomibutton.remapper.backscreen.battery.ChargingStatus
+import io.github.xiaomibutton.remapper.backscreen.battery.ChargingStyle
+import io.github.xiaomibutton.remapper.backscreen.core.BackScreen
+import java.util.concurrent.Executors
+
+/**
+ * What a tab's preview of something on the back screen (the charging animation, a notification) is
+ * drawn over: the wallpaper's image now, decoded as the back screen does and held where a pan
+ * starts, with its clock; or black while the wallpaper is off (as a pop-over is) or has no images.
+ * Decoding takes a moment, so it's done off the main thread, which the back screen shares. With a
+ * [glow], it also shows the Edge glow's faint glow while the phone charges, as the back screen
+ * does.
+ */
+class PreviewBackdrop(
+    private val frame: RearPreviewLayout,
+    private val image: WallpaperView,
+    private val clock: ClockLayer,
+    /**
+     * The clock's colours, or the image's [colour], may have changed; what's drawn over it takes
+     * them.
+     */
+    private val onColorsChanged: () -> Unit,
+    private val glow: ChargingLayer? = null,
+    private val previewWhileOff: Boolean = false,
+    private val showLegacyClock: () -> Boolean = { true },
+) {
+    private val context get() = frame.context
+    private val loader = Executors.newSingleThreadExecutor()
+    private var loads = 0
+    private var released = false
+
+    // What it was loaded for: whether the wallpaper was on, and the image the gallery said was
+    // showing then. Not the image it got, which is none while the folder can't be read: that
+    // would differ every time, and load again every second.
+    private var loadedFor: Boolean? = null
+    private var asked: Uri? = null
+
+    /** The image's colour for the charging animation's Auto ([WallpaperColour]), or null for none. */
+    var colour: Int? = null
+        private set
+
+    init {
+        clock.backdrop = image
+        clock.onColorsChanged = {
+            matchGlow()
+            onColorsChanged()
+        }
+    }
+
+    /** Whether the clock shows, as it does on the back screen. */
+    val clockShown get() = clock.visibility == View.VISIBLE
+
+    /** Shown again: the Wallpaper tab may have changed what's under it. */
+    fun reload() {
+        BackScreen.findRearDisplay(context)?.let { frame.setRearDisplay(it, WallpaperSettings.avoidCamera(context)) }
+        loadedFor = null
+        refresh()
+    }
+
+    /** Catches up with the wallpaper's switch, image and clock, and charging. The tab calls this every second. */
+    fun refresh() {
+        val wallpaperOn = previewWhileOff || WallpaperSettings.isEnabled(context)
+        if (wallpaperOn != loadedFor || (wallpaperOn && Gallery.shown(context) != asked)) load(wallpaperOn)
+        showClock(wallpaperOn)
+        showGlow(wallpaperOn)
+    }
+
+    fun release() {
+        setMoving(false)
+        released = true
+        loader.shutdownNow()
+    }
+
+    fun setMoving(moving: Boolean) {
+        image.onPanned = if (moving) clock::backdropMoved else null
+        image.moving = moving
+    }
+
+    private fun load(wallpaperOn: Boolean) {
+        loadedFor = wallpaperOn
+        val load = ++loads
+        if (!wallpaperOn) {
+            asked = null
+            show(null, null, Scaling.FILL)
+            return
+        }
+        val display = BackScreen.findRearDisplay(context) ?: frame.display ?: return
+        val app = context.applicationContext
+        asked = Gallery.shown(context)
+        loader.execute {
+            val loaded = RearImage.load(app, display, "Preview failed")
+            BackScreen.mainHandler.post {
+                if (released || load != loads) return@post
+                show(loaded?.drawable, loaded?.colour, loaded?.scaling ?: WallpaperSettings.scalingInUse(app))
+            }
+        }
+    }
+
+    private fun show(drawable: Drawable?, colour: Int?, scaling: Scaling) {
+        this.colour = colour
+        image.setBackgroundColor(Color.BLACK)
+        // It doesn't move here; with panning on, it holds where a pan starts.
+        image.applySettings(scaling)
+        image.setImageDrawable(drawable)
+        clock.backdropChanged()
+        matchGlow()
+        onColorsChanged()
+    }
+
+    /** The clock, as the back screen shows it: only with the wallpaper, which a pop-over doesn't have. */
+    private fun showClock(wallpaperOn: Boolean) {
+        val visibility =
+            if (wallpaperOn && showLegacyClock() && WallpaperSettings.showClock(context))
+                View.VISIBLE
+            else View.GONE
+        if (clock.visibility != visibility) {
+            clock.visibility = visibility
+            matchGlow()
+            onColorsChanged()
+        }
+        val settings = WallpaperSettings.clockSettings(context)
+        if (clock.settings != settings) clock.settings = settings
+    }
+
+    /** The faint Edge glow, while charging with that style in the wallpaper, as on the back screen. */
+    private fun showGlow(wallpaperOn: Boolean) {
+        val glow = glow ?: return
+        val wanted = wallpaperOn && BatterySettings.isEnabled(context) &&
+            BatterySettings.style(context) == ChargingStyle.EDGE_GLOW && ChargingStatus.isPlugged(context)
+        if (wanted == glow.isFaint) return
+        if (wanted) {
+            matchGlow()
+            glow.showFaint()
+        } else {
+            glow.clear()
+        }
+    }
+
+    /** The glow's colour: the chosen one, or the image's, or the clock's. */
+    private fun matchGlow() {
+        val glow = glow ?: return
+        glow.accent = BatterySettings.color(context)
+        glow.setAutoAccent(colour)
+        val colors = OverlayColors.of(clock.takeIf { clockShown })
+        glow.setColors(colors.text, colors.background)
+    }
+}

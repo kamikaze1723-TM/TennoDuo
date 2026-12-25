@@ -1,0 +1,4 @@
+<resources>
+    <string name="lock_admin_name">TennoDuo: Bildschirmsperre</string>
+    <string name="lock_admin_description">Erlaubt der Aktion „Gerät sicher sperren“, deinen Bildschirm zu sperren.</string>
+</resources>

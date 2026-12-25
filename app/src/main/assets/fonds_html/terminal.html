@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Terminal</title>
+<meta name="ecran-option" content="encre | couleur | Couleur | #39ff88">
+<meta name="ecran-option" content="pluie | curseur | Densité de la pluie | 60 | 0 | 100">
+<meta name="ecran-option" content="nom | texte | Nom d'utilisateur | tenno">
+<meta name="ecran-option" content="balayage | interrupteur | Lignes d'écran cathodique | oui">
+<style>
+  html, body { height: 100%; overflow: hidden; background: #020604; }
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .34; }
+  pre { position: absolute; left: calc(var(--marge-gauche, 0px) + 5vw); right: 3vw; top: 50%; transform: translateY(-50%); margin: 0; font: 600 4.3vw/1.55 "Roboto Mono", monospace; color: var(--encre); text-shadow: 0 0 .5em var(--encre); white-space: pre-wrap; }
+  pre b { color: #fff; font-size: 2.1em; line-height: 1.2; }
+  .curseur { animation: bat 1s steps(2) infinite; } @keyframes bat { 50% { opacity: 0; } }
+  .lignes { position: absolute; inset: 0; opacity: var(--balayage); background: repeating-linear-gradient(0deg, #0006 0 1px, transparent 1px 3px); pointer-events: none; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas><pre id="p"></pre><div class="lignes"></div>
+<script>
+  const c = document.getElementById('c'), x = c.getContext('2d'), p = document.getElementById('p');
+  const signes = 'アイウエオカキクケコ0123456789ABCDEF<>/=+*', pas = 11;
+  let cols = [];
+  function taille() { c.width = innerWidth; c.height = innerHeight; cols = Array.from({ length: Math.ceil(innerWidth / pas) }, () => -Math.random() * 40 | 0); }
+  taille(); addEventListener('resize', taille);
+  let dernier = 0;
+  function pluie(ms) {
+    if (ms - dernier > 60) {
+      dernier = ms;
+      x.fillStyle = 'rgba(2,6,4,.16)'; x.fillRect(0, 0, c.width, c.height);
+      x.fillStyle = ecran.options.encre; x.font = pas + 'px monospace';
+      cols.forEach((y, i) => {
+        if (y >= 0) x.fillText(signes[Math.random() * signes.length | 0], i * pas, y * pas);
+        cols[i] = y * pas > c.height ? (Math.random() * 100 < ecran.options.pluie ? -(Math.random() * 14 | 0) : -30) : y + 1;
+      });
+      if (!ecran.options.pluie) x.clearRect(0, 0, c.width, c.height);
+    }
+    requestAnimationFrame(pluie);
+  }
+  requestAnimationFrame(pluie);
+  const net = s => String(s).replace(/[&<>]/g, k => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[k]));
+  function maj() {
+    const t = new Date(), b = ecran.batterie, m = ecran.musique;
+    let l = '$ ' + net(ecran.options.nom) + '@arriere\n<b>' + t.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' }) + '</b>\n' + t.toLocaleDateString(navigator.language, { weekday: 'short', day: '2-digit', month: 'short' });
+    if (b) l += '\nbat [' + '#'.repeat(Math.round(b.niveau / 10)).padEnd(10, '.') + '] ' + b.niveau + '%' + (b.charge ? ' +' : '');
+    if (m && m.titre) l += '\n♪ ' + net(m.titre).slice(0, 24);
+    p.innerHTML = l + '<span class="curseur">_</span>';
+  }
+  maj(); setInterval(maj, 1000); addEventListener('ecran', maj);
+</script>
+</body>
+</html>

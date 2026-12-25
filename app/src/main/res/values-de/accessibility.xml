@@ -1,0 +1,5 @@
+<resources>
+    <string name="button_accessibility_name">TennoDuo · optionale Aktionen in der Oberfläche</string>
+    <string name="button_accessibility_summary">Lautstärketasten und Ein/Aus-Taste, Aktionen in der Oberfläche und Profile pro App.</string>
+    <string name="button_accessibility_description">Optionaler Zugriff für die Lautstärketasten, Profile pro App, Touch-Gesten, Textbearbeitung und Aktionen auf dem Bildschirm. Wenn du eine Lautstärketaste anpasst, empfängt der Dienst die physischen Tasten des Telefons, um deine Gesten zu erkennen. Aktionen in der Oberfläche lesen das entsperrte Fenster nur, wenn sie verwendet werden. Profile pro App prüfen beim Drücken der Taste, welche App geöffnet ist. Shizuku erkennt die KI-Taste. Die optionale Aktion zum Anheften des Bildschirms öffnet einen Screenshot im Zuschnitt-Editor und speichert den gewählten Bereich auf dem Telefon. Die App zeichnet keine Eingaben auf.</string>
+</resources>

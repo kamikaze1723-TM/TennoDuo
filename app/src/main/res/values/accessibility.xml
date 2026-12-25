@@ -1,0 +1,5 @@
+<resources>
+    <string name="button_accessibility_name">TennoDuo · optional UI actions</string>
+    <string name="button_accessibility_summary">Volume and power buttons, UI actions and app profiles.</string>
+    <string name="button_accessibility_description">Optional access for the volume buttons, app profiles, touch gestures, text editing and actions that interact with the screen. When you customize a volume button, the service receives the phone’s hardware keys to recognize your gestures: it only handles the volume keys and ignores the others. UI actions inspect the unlocked window only when used. App profiles check which app is open when you press the button. Shizuku handles AI button detection. The optional Pin screen action opens a screenshot in a crop editor. Pin saves the selected area on the phone. The app does not record typing.</string>
+</resources>

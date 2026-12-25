@@ -1,0 +1,5 @@
+<resources>
+    <string name="button_accessibility_name">TennoDuo · acciones opcionales en la interfaz</string>
+    <string name="button_accessibility_summary">Botones de volumen y encendido, acciones en la interfaz y perfiles por app.</string>
+    <string name="button_accessibility_description">Acceso opcional para los botones de volumen, los perfiles por app, los gestos táctiles, la edición de texto y las acciones que interactúan con la pantalla. Cuando personalizas un botón de volumen, el servicio recibe las teclas físicas del teléfono para reconocer tus gestos. Las acciones de la interfaz solo leen la ventana desbloqueada cuando se usan. Los perfiles por app comprueban qué app está abierta cuando pulsas el botón. Shizuku se encarga de detectar el botón IA. La acción opcional para fijar la pantalla abre una captura en un editor de recorte y guarda la zona elegida en el teléfono. La app no registra lo que escribes.</string>
+</resources>

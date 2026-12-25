@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Mon fond</title>
+
+<!--
+  RÉGLAGES : chaque balise ci-dessous crée un réglage dans l'app.
+  content="clé | type | Libellé | valeur par défaut | …"
+    couleur      → #rrvvbb
+    curseur      → nombre | minimum | maximum
+    interrupteur → oui ou non
+    texte        → n'importe quel texte
+    choix        → valeur | Option A, Option B, Option C
+
+  Dans la page, on les lit avec  ecran.options.clé  ou, en CSS,  var(--clé)
+-->
+<meta name="ecran-option" content="fond | couleur | Fond | #101418">
+<meta name="ecran-option" content="encre | couleur | Texte | #ffffff">
+<meta name="ecran-option" content="taille | curseur | Taille de l'heure | 20 | 8 | 34">
+<meta name="ecran-option" content="message | texte | Message | Bonjour !">
+
+<!--
+  DONNÉES DU TÉLÉPHONE, dans l'objet  ecran :
+    ecran.batterie     { niveau: 82, charge: true }
+    ecran.musique      { titre, artiste, lecture }  ou null
+    ecran.meteo        "12°C · Nuageux · Lyon"      ou null
+    ecran.allume       true si l'écran arrière est lumineux
+    ecran.verrouille   true si le téléphone est verrouillé
+    ecran.inclinaison  de -1 à 1
+    ecran.marges       { gauche, haut, droite, bas } : la zone des caméras, en px
+  L'événement  "ecran"  se déclenche à chaque changement.
+  En CSS : var(--batterie), var(--marge-gauche), var(--marge-haut)…
+-->
+<style>
+  html, body { height: 100%; overflow: hidden; background: var(--fond); color: var(--encre); font-family: sans-serif; }
+  main { position: absolute; inset: 0; left: var(--marge-gauche, 0px); display: grid; place-content: center; text-align: center; }
+  #heure { font-size: calc(var(--taille) * 1vw); font-weight: 700; line-height: 1; }
+  #infos { font-size: 5vw; opacity: .75; }
+</style>
+</head>
+<body>
+<main>
+  <div id="heure"></div>
+  <div id="infos"></div>
+</main>
+<script>
+  function afficher() {
+    const t = new Date();
+    document.getElementById('heure').textContent =
+      t.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+    const b = ecran.batterie;
+    document.getElementById('infos').textContent =
+      ecran.options.message + (b ? '  ' + b.niveau + ' %' : '');
+  }
+  afficher();
+  setInterval(afficher, 1000);
+  addEventListener('ecran', afficher);
+</script>
+</body>
+</html>
