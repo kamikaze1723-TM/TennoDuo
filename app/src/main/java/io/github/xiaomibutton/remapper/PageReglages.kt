@@ -27,6 +27,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 internal enum class Rubrique(private val titreFr: String, private val resumeFr: String, val icone: Int) {
+    TELEPHONE("Mon téléphone", "Ce qu’il permet, test des touches et rapport à copier", R.drawable.action_smartphone),
     APPARENCE("Apparence", "Couleur, mode sombre, arrondis, taille du texte", R.drawable.action_brightness_auto),
     LANGUE("Langue", "Choisir une langue ou en ajouter une", R.drawable.action_message),
     GESTES("Bouton IA", "Délais, conditions et profils par app", R.drawable.action_touch_app),
@@ -79,6 +80,7 @@ internal fun PageReglages(
         Headline(ouverte.titre)
     }
     when (ouverte) {
+        Rubrique.TELEPHONE -> PageTelephone(status, version)
         Rubrique.APPARENCE -> ReglagesApparence()
         Rubrique.LANGUE -> ReglagesLangue()
         Rubrique.GESTES -> {

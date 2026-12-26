@@ -46,7 +46,7 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-private const val MISES_A_JOUR = false
+private const val MISES_A_JOUR = true
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -175,11 +175,20 @@ private fun RemapperApp() {
             updateChecked = true
         }
     }
-    val rearOnly = remember { xiaomi17ModelLabel(Build.MODEL, Build.DEVICE) != null }
+    val detecte by Detection.telephone.collectAsState()
+    val tel = detecte ?: remember { Detection.actualiser(context) }
+    LaunchedEffect(status.shizukuAuthorized) { if (status.shizukuAuthorized) Detection.chercherIa(context) }
+    val avecIa = tel.boutonIa
     val home = Page.ACCUEIL
     var page by rememberSaveable { mutableStateOf(home) }
     var rubrique by rememberSaveable { mutableStateOf<Rubrique?>(null) }
-    var bouton by rememberSaveable { mutableStateOf(if (rearOnly) ToucheLaterale.VOLUME_HAUT.name else BOUTON_IA) }
+    var bouton by rememberSaveable { mutableStateOf(if (avecIa) BOUTON_IA else ToucheLaterale.VOLUME_HAUT.name) }
+    // Une option peut disparaître pendant que son écran est ouvert, par exemple en cessant de tout afficher.
+    LaunchedEffect(tel) {
+        if (!tel.ecranArriere && page == Page.REAR_SCREEN) page = home
+        if (!avecIa && bouton == BOUTON_IA) bouton = ToucheLaterale.VOLUME_HAUT.name
+        if (!avecIa && rubrique == Rubrique.GESTES) rubrique = null
+    }
     var demande by rememberSaveable { mutableStateOf<OngletArriere?>(null) }
     fun ouvrirRubrique(suivante: Rubrique?) {
         if (rubrique == Rubrique.DIAGNOSTIC && suivante != Rubrique.DIAGNOSTIC) RemapperRuntime.endTest()
@@ -254,7 +263,7 @@ private fun RemapperApp() {
     BackHandler(enabled = page != home && rubrique == null && slot == null && pendingImport == null) { navigate(home) }
     Scaffold(containerColor = MaterialTheme.colorScheme.background, snackbarHost = {
         SnackbarHost(messages) { data -> Snackbar(data, shape = TileShape) }
-    }, bottomBar = { PageNavigation(page, Page.entries, ::navigate) }) { insets ->
+    }, bottomBar = { PageNavigation(page, Page.entries.filter { it != Page.REAR_SCREEN || tel.ecranArriere }, ::navigate) }) { insets ->
         val current = config
         if (current == null) Box(Modifier.fillMaxSize().padding(insets), contentAlignment = Alignment.Center) {
             CircularProgressIndicator()
@@ -275,16 +284,19 @@ private fun RemapperApp() {
                 ) {
                     when (page) {
                         Page.ACCUEIL -> {
-                            PageAccueil(current, status, !rearOnly, {
+                            PageAccueil(current, status, tel, {
                                 demande = it
                                 navigate(Page.REAR_SCREEN)
                             }, {
                                 bouton = it
                                 navigate(Page.BOUTONS)
+                            }, {
+                                navigate(Page.SETTINGS)
+                                ouvrirRubrique(Rubrique.TELEPHONE)
                             }, ::launchSystem)
                             showUpdate()
                         }
-                        Page.BOUTONS -> PageBoutons(current, status, !rearOnly, bouton, { bouton = it }, {
+                        Page.BOUTONS -> PageBoutons(current, status, avecIa, bouton, { bouton = it }, {
                             navigate(Page.SETTINGS)
                             ouvrirRubrique(Rubrique.GESTES)
                         }, {
@@ -295,7 +307,7 @@ private fun RemapperApp() {
                         }, ::launchSystem)
                         Page.REAR_SCREEN -> Unit
                         Page.SETTINGS -> PageReglages(
-                            current, status, !rearOnly, rubrique, ::ouvrirRubrique, installedVersion, ::change, ::launchSystem,
+                            current, status, avecIa, rubrique, ::ouvrirRubrique, installedVersion, ::change, ::launchSystem,
                             exporter = { openDocumentPicker { export.launch("xiaomi-button-config.json") } },
                             importer = {
                                 openDocumentPicker {
@@ -360,6 +372,7 @@ private fun RemapperApp() {
                     StartupSettings.reset(context)
                     Apparence.reinitialiser(context)
                     ReglagesTouches(context).reinitialiser()
+                    Detection.reinitialiser(context)
                     store.reset()
                 }.onSuccess {
                     startOnBoot = false

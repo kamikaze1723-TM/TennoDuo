@@ -443,8 +443,12 @@ internal class VeilleAlimentation(private val appui: (valeur: Int, temps: Long) 
             return trouves
         }
 
-        /** Décode des `struct input_event` 64 bits et transmet les appuis sur la touche d’allumage. */
-        fun evenements(flux: InputStream, recevoir: (Int) -> Unit) {
+        /** Transmet les appuis sur la touche d’allumage. */
+        fun evenements(flux: InputStream, recevoir: (Int) -> Unit) =
+            toutesTouches(flux) { code, valeur -> if (code == KEY_POWER) recevoir(valeur) }
+
+        /** Décode des `struct input_event` 64 bits et transmet chaque touche : son code, puis 1 à l’appui et 0 au relâchement. */
+        fun toutesTouches(flux: InputStream, recevoir: (Int, Int) -> Unit) {
             val bloc = ByteArray(TAILLE)
             while (true) {
                 var n = 0
@@ -454,7 +458,7 @@ internal class VeilleAlimentation(private val appui: (valeur: Int, temps: Long) 
                     n += lu
                 }
                 val b = ByteBuffer.wrap(bloc).order(ByteOrder.LITTLE_ENDIAN)
-                if (b.getShort(16).toInt() == EV_KEY && b.getShort(18).toInt() == KEY_POWER) recevoir(b.getInt(20))
+                if (b.getShort(16).toInt() == EV_KEY) recevoir(b.getShort(18).toInt() and 0xffff, b.getInt(20))
             }
         }
     }

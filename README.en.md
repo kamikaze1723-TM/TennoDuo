@@ -20,6 +20,9 @@
 | --- | --- | --- | --- |
 | Xiaomi 17 Pro, 17 Pro Max | yes | — | yes |
 | Xiaomi 18 Pro, 18 Pro Max | yes | yes | yes |
+| Other phones, Android 11 and up | — | — | volume; power untested |
+
+The app detects what the phone has and only shows useful options: **Settings → My phone**. Does your model have a second screen or an extra button? Test it on that page, tap **Copy the report** and paste it into an [issue](../../issues).
 
 ## Features
 
@@ -50,7 +53,7 @@ Start Shizuku again after restarting the phone. Do not run TennoDuo and Xiaomi A
 
 ## Privacy
 
-No analytics, no ads. The app only goes online for what you turn on: weather (Open-Meteo), lyrics (LRCLIB), connected cards, HTTP actions and HTML pages you allow. The accessibility service recognizes the buttons and runs your actions; what you type is not recorded.
+No analytics, no ads. When opened, the app asks GitHub if a new version exists. Otherwise it only goes online for what you turn on: weather (Open-Meteo), lyrics (LRCLIB), connected cards, HTTP actions and HTML pages you allow. The accessibility service recognizes the buttons and runs your actions; what you type is not recorded.
 
 ## Build
 

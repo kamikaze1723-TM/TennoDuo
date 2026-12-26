@@ -1521,3 +1521,47 @@ Choisir un fichier .json traduit	Choose a translated .json file
 Dans le fichier, remplacez le code et le nom de la langue, puis traduisez seulement le texte à droite de chaque « : ». Un texte manquant s’affiche en anglais. Avec le code d’une langue déjà présente, comme « es », le fichier corrige ses textes.	In the file, replace the language code and name, then translate only the text to the right of each “:”. Missing texts are shown in English. With the code of a language already present, such as “es”, the file corrects its texts.
 Le fichier d’origine n’est pas touché. Vous pourrez l’importer à nouveau.	The original file is not touched. You can import it again.
 {0} {1}	{0} {1}
+Autorisez l’accès pour l’écran arrière et le bouton d’allumage.	Allow access for the back screen and the power button.
+Écran arrière, bouton IA, volume et allumage	Back screen, AI button, volume and power
+Écran arrière, volume et allumage	Back screen, volume and power
+Bouton IA, volume et allumage	AI button, volume and power
+Boutons de volume et d’allumage	Volume and power buttons
+Oui	Yes
+À tester	To be tested
+Non	No
+Fonds, horloges, éléments, panneaux et thèmes	Backgrounds, clocks, elements, panels and themes
+Un deuxième écran de {0} × {1} est détecté, mais l’app ne le gère pas encore. Envoyez le rapport pour aider.	A second {0} × {1} screen was found, but the app doesn’t support it yet. Send the report to help.
+Téléphone pliable : son écran externe n’est pas encore géré.	Foldable phone: its cover screen isn’t supported yet.
+Aucun écran arrière détecté	No back screen found
+Bouton en plus	Extra button
+Appui simple, double, triple ou long	Single, double, triple or long press
+Certains modèles de cette marque ont un bouton en plus. Testez-le plus bas, puis envoyez le rapport.	Some models from this brand have an extra button. Test it below, then send the report.
+Aucun bouton en plus connu pour ce modèle	No known extra button on this model
+Boutons de volume	Volume buttons
+Prêts : le service d’accessibilité est actif	Ready: the accessibility service is on
+Il faut activer le service d’accessibilité	Turn on the accessibility service first
+Bouton d’allumage	Power button
+Appui double ou triple	Double or triple press
+Appui double ou triple, avec Shizuku	Double or triple press, with Shizuku
+Tester une touche	Test a key
+Aider à prendre en charge ce modèle	Help support this model
+Copier le rapport	Copy the report
+Copié. Collez-le dans un ticket sur GitHub ou envoyez-le au développeur.	Copied. Paste it into a GitHub issue or send it to the developer.
+Modèle, version d’Android, écrans et touches testées. Aucun numéro de série ni compte.	Model, Android version, screens and tested keys. No serial number or account.
+Afficher toutes les options	Show all options
+À utiliser si la détection se trompe. Une option absente de ce téléphone s’affichera sans fonctionner.	Use this if detection gets it wrong. Options this phone lacks will show but won’t work.
+Appuyez sur la touche à tester	Press the key to test
+Voir quelle touche l’app reçoit	See which key the app receives
+Les touches gardent leur rôle normal. Le test s’arrête seul après 30 secondes.	Keys keep working normally. The test stops by itself after 30 seconds.
+Activez d’abord le service d’accessibilité ou Shizuku.	Turn on the accessibility service or Shizuku first.
+Utile pour un bouton IA, photo ou raccourci que l’app ne connaît pas encore.	Useful for an AI, camera or shortcut button the app doesn’t know yet.
+Rien ne s’affiche ? Le téléphone garde cette touche pour lui. Réessayez avec Shizuku.	Nothing showing? The phone keeps this key to itself. Try again with Shizuku.
+Lancer le test	Start the test
+Prêt	Ready
+Accessibilité à activer	Accessibility is off
+Mon téléphone	My phone
+Ce qu’il permet, test des touches et rapport à copier	What it supports, key test and a report to copy
+Sur un Samsung, le double appui ouvre déjà l’appareil photo : changez-le dans Paramètres → Fonctions avancées → Bouton latéral.	On a Samsung, a double press already opens the camera: change it in Settings → Advanced features → Side button.
+Sur un Pixel, le double appui ouvre déjà l’appareil photo : désactivez-le dans Paramètres → Système → Gestes.	On a Pixel, a double press already opens the camera: turn it off in Settings → System → Gestures.
+Si votre téléphone lance déjà quelque chose au double appui, désactivez-le dans ses paramètres.	If your phone already launches something on a double press, turn that off in its settings.
+Android garde toujours l’action normale du bouton : l’écran s’allume ou s’éteint à chaque appui, et l’appui long ouvre le menu ou l’assistant. {0} Cinq appuis rapides peuvent déclencher l’appel d’urgence.	Android always keeps the button’s normal action: the screen turns on or off with each press, and a long press opens the menu or the assistant. {0} Five quick presses can start an emergency call.

@@ -9,9 +9,9 @@ import kotlinx.coroutines.withContext
 import org.json.JSONException
 import org.json.JSONObject
 
-private const val REPOSITORY = "nezorflame/Xiaomi-Action-Remapper"
+private const val REPOSITORY = "kamikaze1723-TM/TennoDuo"
 private const val LATEST_RELEASE = "https://api.github.com/repos/$REPOSITORY/releases/latest"
-private const val APK_NAME = "Xiaomi-Action-Remapper.apk"
+private const val APK_NAME = "TennoDuo.apk"
 
 private val stableVersion = Regex("""(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)""")
 private val assetDigest = Regex("sha256:([a-f0-9]{64})")

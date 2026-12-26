@@ -1,7 +1,6 @@
 package io.github.xiaomibutton.remapper
 
 import android.content.Intent
-import android.os.Build
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
@@ -28,9 +27,10 @@ import kotlinx.coroutines.delay
 internal fun PageAccueil(
     config: AppConfig,
     status: RuntimeStatus,
-    avecIa: Boolean,
+    tel: Telephone,
     ouvrirArriere: (OngletArriere) -> Unit,
     ouvrirBouton: (String) -> Unit,
+    ouvrirTelephone: () -> Unit,
     launchSystem: (Intent) -> Unit,
 ) {
     val context = LocalContext.current
@@ -39,21 +39,26 @@ internal fun PageAccueil(
     Row(verticalAlignment = Alignment.CenterVertically) {
         Column(Modifier.weight(1f)) {
             Headline(tr("Accueil"))
-            QuietText(
-                xiaomi18ModelLabel(Build.MODEL, Build.DEVICE)
-                    ?: xiaomi17ModelLabel(Build.MODEL, Build.DEVICE)
-                    ?: Build.MODEL.orEmpty())
+            QuietText(tel.nom)
         }
+        // Sans écran arrière ni bouton IA, l’app marche avec l’accessibilité : Shizuku ne sert qu’à l’allumage.
+        val vert = if (tel.boutonsSeuls) status.accessibilityConnected else pret
         Text(
-            if (pret) tr("Shizuku prêt") else tr("Shizuku à configurer"),
+            when {
+                tel.boutonsSeuls -> if (vert) tr("Prêt") else tr("Accessibilité à activer")
+                vert -> tr("Shizuku prêt")
+                else -> tr("Shizuku à configurer")
+            },
             Modifier.clip(CircleShape)
-                .background(if (pret) c.primaryContainer else c.errorContainer)
+                .background(if (vert) c.primaryContainer else c.errorContainer)
                 .padding(horizontal = 12.dp, vertical = 7.dp),
             style = MaterialTheme.typography.labelMedium,
-            color = if (pret) c.onPrimaryContainer else c.onErrorContainer)
+            color = if (vert) c.onPrimaryContainer else c.onErrorContainer)
     }
-    if (!pret) ShizukuSetup(status, launchSystem)
-    if (isRearScreenPlatform()) {
+    if (tel.boutonsSeuls) {
+        if (!status.accessibilityConnected) ActiverAccessibilite(ancien = false)
+    } else if (!pret) ShizukuSetup(status, launchSystem)
+    if (tel.ecranArriere && isRearScreenPlatform()) {
         val s = remember(context) { DashboardStore(context) }
         val affiche by
             produceState(WallpaperSettings.isEnabled(context)) {
@@ -110,7 +115,7 @@ internal fun PageAccueil(
         @Composable
         fun ligne(nom: String, detail: String, icone: Int?, clic: () -> Unit) =
             SettingRow(nom, detail, clic, mark = if (icone == null) Mark.BUTTON else null, icon = icone)
-        if (avecIa) {
+        if (tel.boutonIa) {
             ligne(tr("Bouton IA"), if (status.running) actionLabel(config.single, context) else tr("Comportement de Xiaomi"), null) {
                 ouvrirBouton(BOUTON_IA)
             }
@@ -136,5 +141,8 @@ internal fun PageAccueil(
                     }
             }
         }
+    }
+    Panel {
+        SettingRow(tr("Mon téléphone"), resumeTelephone(tel), ouvrirTelephone, icon = R.drawable.action_smartphone)
     }
 }

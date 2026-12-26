@@ -134,6 +134,30 @@ internal fun PageBoutons(
 }
 
 @Composable
+internal fun ActiverAccessibilite(ancien: Boolean) {
+    val context = LocalContext.current
+    Panel(color = MaterialTheme.colorScheme.surfaceContainerLow) {
+        SettingRow(
+            if (ancien) tr("Réactivez le service d’accessibilité") else tr("Activez le service d’accessibilité"),
+            if (ancien) tr("Il a été activé avant cette version. Désactivez-le, puis activez-le à nouveau pour qu’il reçoive les boutons de volume.")
+            else tr("Cherchez « TennoDuo ». S’il est grisé : Infos sur l’appli → ⋮ → Autoriser les paramètres restreints."),
+            icon = R.drawable.action_accessibility_new)
+        PrimaryButton(
+            tr("Ouvrir l’accessibilité"),
+            { RemapperRuntime.openAccessibility(context) },
+            Modifier.padding(start = 16.dp, bottom = 14.dp))
+    }
+}
+
+/** Le raccourci d’origine qui se lancerait en même temps que l’action choisie. */
+internal fun conflitAllumage(famille: Famille): String =
+    when (famille) {
+        Famille.SAMSUNG -> tr("Sur un Samsung, le double appui ouvre déjà l’appareil photo : changez-le dans Paramètres → Fonctions avancées → Bouton latéral.")
+        Famille.PIXEL -> tr("Sur un Pixel, le double appui ouvre déjà l’appareil photo : désactivez-le dans Paramètres → Système → Gestes.")
+        else -> tr("Si votre téléphone lance déjà quelque chose au double appui, désactivez-le dans ses paramètres.")
+    }
+
+@Composable
 private fun BoutonLateral(
     t: ToucheLaterale,
     r: ReglagesTouches,
@@ -162,17 +186,7 @@ private fun BoutonLateral(
     }
     val ancien = status.accessibilityConnected && volume && ButtonAccessibilityService.connected?.filtreTouches == false
     if (actif && (!status.accessibilityConnected || ancien))
-        Panel(color = MaterialTheme.colorScheme.surfaceContainerLow) {
-            SettingRow(
-                if (ancien) tr("Réactivez le service d’accessibilité") else tr("Activez le service d’accessibilité"),
-                if (ancien) tr("Il a été activé avant cette version. Désactivez-le, puis activez-le à nouveau pour qu’il reçoive les boutons de volume.")
-                else tr("Cherchez « TennoDuo ». S’il est grisé : Infos sur l’appli → ⋮ → Autoriser les paramètres restreints."),
-                icon = R.drawable.action_accessibility_new)
-            PrimaryButton(
-                tr("Ouvrir l’accessibilité"),
-                { RemapperRuntime.openAccessibility(context) },
-                Modifier.padding(start = 16.dp, bottom = 14.dp))
-        }
+        ActiverAccessibilite(ancien)
     if (actif && !volume && !status.shizukuAuthorized) ShizukuSetup(status, launchSystem)
     var edition by rememberSaveable { mutableStateOf<GestureSlot?>(null) }
     GroupTitle(tr("Gestes"))
@@ -232,6 +246,8 @@ private fun BoutonLateral(
     QuietText(
         if (volume)
             tr("Fonctionne quand l’écran est allumé. Pendant un appel ou une sonnerie, les boutons gardent leur rôle normal. Des appuis rapprochés pour changer vite le volume comptent comme un double ou un triple appui si vous leur avez donné une action.")
+        else if (Detection.lire(context).famille != Famille.XIAOMI)
+            tr("Android garde toujours l’action normale du bouton : l’écran s’allume ou s’éteint à chaque appui, et l’appui long ouvre le menu ou l’assistant. {0} Cinq appuis rapides peuvent déclencher l’appel d’urgence.", conflitAllumage(Detection.lire(context).famille))
         else
             tr("Android garde toujours l’action normale du bouton : l’écran s’allume ou s’éteint à chaque appui, et l’appui long ouvre le menu ou l’assistant. Si HyperOS lance déjà quelque chose au double appui, désactivez-le dans ses raccourcis de gestes. Cinq appuis rapides peuvent déclencher l’appel d’urgence."),
         Modifier.padding(horizontal = 4.dp))

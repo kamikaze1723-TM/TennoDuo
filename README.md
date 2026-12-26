@@ -20,6 +20,9 @@
 | --- | --- | --- | --- |
 | Xiaomi 17 Pro, 17 Pro Max | oui | — | oui |
 | Xiaomi 18 Pro, 18 Pro Max | oui | oui | oui |
+| Autres téléphones, Android 11 et plus | — | — | volume ; allumage à tester |
+
+L’app détecte ce que le téléphone possède et n’affiche que les options utiles : **Réglages → Mon téléphone**. Votre modèle a un deuxième écran ou un bouton en plus ? Testez-le sur cette page, touchez **Copier le rapport** et collez-le dans un [ticket](../../issues).
 
 ## Fonctions
 
@@ -53,7 +56,7 @@ Avant de désinstaller, ramenez toute app affichée à l’arrière et remettez 
 
 ## Vie privée
 
-L’app ne collecte rien et n’a ni statistiques ni publicité. Elle se connecte à Internet seulement pour ce que vous activez : météo (Open-Meteo), paroles (LRCLIB), cartes connectées, actions HTTP et pages HTML autorisées. Le service d’accessibilité sert à reconnaître les boutons et à exécuter vos actions ; ce que vous tapez n’est pas enregistré.
+L’app ne collecte rien et n’a ni statistiques ni publicité. À l’ouverture, elle demande à GitHub s’il existe une nouvelle version. Sinon, elle se connecte à Internet seulement pour ce que vous activez : météo (Open-Meteo), paroles (LRCLIB), cartes connectées, actions HTTP et pages HTML autorisées. Le service d’accessibilité sert à reconnaître les boutons et à exécuter vos actions ; ce que vous tapez n’est pas enregistré.
 
 ## Ajouter une langue
 

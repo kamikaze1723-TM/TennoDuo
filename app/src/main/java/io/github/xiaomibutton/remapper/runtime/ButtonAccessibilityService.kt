@@ -48,7 +48,7 @@ class ButtonAccessibilityService : AccessibilityService() {
         val viewIds = AccessibilityServiceInfo.FLAG_REPORT_VIEW_IDS
         var flags = info.flags and AccessibilityServiceInfo.FLAG_REQUEST_FILTER_KEY_EVENTS.inv()
         // Les touches ne passent par ici que si un bouton de volume a une action.
-        if (touches?.filtreVolume == true) flags = flags or AccessibilityServiceInfo.FLAG_REQUEST_FILTER_KEY_EVENTS
+        if (touches?.filtreVolume == true || essai != null) flags = flags or AccessibilityServiceInfo.FLAG_REQUEST_FILTER_KEY_EVENTS
         flags = if (RemapperRuntime.status.value.uiActionsEnabled) flags or viewIds else flags and viewIds.inv()
         if (Build.VERSION.SDK_INT >= 33) {
             val ime = AccessibilityServiceInfo.FLAG_INPUT_METHOD_EDITOR
@@ -99,7 +99,14 @@ class ButtonAccessibilityService : AccessibilityService() {
     override fun onAccessibilityEvent(event: AccessibilityEvent?) {}
     override fun onInterrupt() {}
 
-    override fun onKeyEvent(event: android.view.KeyEvent): Boolean = touches?.touche(event) ?: false
+    override fun onKeyEvent(event: android.view.KeyEvent): Boolean {
+        // Pendant un test, chaque touche est montrée et garde son rôle normal.
+        essai?.let {
+            it(event)
+            return false
+        }
+        return touches?.touche(event) ?: false
+    }
 
     internal val filtreTouches: Boolean get() = serviceInfo?.let {
         (it.capabilities and AccessibilityServiceInfo.CAPABILITY_CAN_REQUEST_FILTER_KEY_EVENTS) != 0
@@ -129,5 +136,12 @@ class ButtonAccessibilityService : AccessibilityService() {
     internal companion object {
         var connected: ButtonAccessibilityService? = null
             private set
+
+        /** Reçoit les touches pendant « Tester une touche ». Null le reste du temps. */
+        var essai: ((android.view.KeyEvent) -> Unit)? = null
+            set(value) {
+                field = value
+                connected?.refreshFlags()
+            }
     }
 }

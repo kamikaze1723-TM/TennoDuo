@@ -136,7 +136,8 @@ internal fun ShizukuSetup(status: RuntimeStatus, launchSystem: (Intent) -> Unit)
         !status.shizukuInstalled -> tr("Installez et démarrez Shizuku pour attribuer des gestes.")
         !status.shizukuRunning -> tr("Démarrez le service Shizuku, puis revenez ici.")
         status.shizukuPermissionPending -> tr("En attente de confirmation.")
-        else -> tr("Autorisez l’accès pour que l’app puisse lire le bouton IA.")
+        Detection.lire(context).boutonIa -> tr("Autorisez l’accès pour que l’app puisse lire le bouton IA.")
+        else -> tr("Autorisez l’accès pour l’écran arrière et le bouton d’allumage.")
     }
     Panel(color = colors.surfaceContainerLow) {
         SettingRow(tr("Configuration de Shizuku"), instruction, mark = Mark.LINK)
@@ -233,7 +234,7 @@ internal fun Diagnostics(status: RuntimeStatus, launchSystem: (Intent) -> Unit, 
     if (showsButton && (status.running || status.observing || status.starting)) {
         PrimaryButton(tr("Désactivation d’urgence"), { RemapperRuntime.stop(context) }, Modifier.fillMaxWidth(), destructive = true)
     }
-    if (isRearScreenPlatform()) {
+    if (Detection.lire(context).ecranArriere && isRearScreenPlatform()) {
         var rearText by remember { mutableStateOf(AppDialogs.diagnosticsText(context)) }
         LaunchedEffect(Unit) {
             while (true) {

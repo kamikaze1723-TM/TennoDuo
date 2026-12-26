@@ -1521,3 +1521,47 @@ Choisir un fichier .json traduit	Elegir un archivo .json traducido
 Dans le fichier, remplacez le code et le nom de la langue, puis traduisez seulement le texte à droite de chaque « : ». Un texte manquant s’affiche en anglais. Avec le code d’une langue déjà présente, comme « es », le fichier corrige ses textes.	En el archivo, cambia el código y el nombre del idioma y traduce solo el texto a la derecha de cada «:». Los textos que falten se muestran en inglés. Con el código de un idioma ya presente, como «es», el archivo corrige sus textos.
 Le fichier d’origine n’est pas touché. Vous pourrez l’importer à nouveau.	El archivo original no se toca. Podrás importarlo de nuevo.
 {0} {1}	{0} {1}
+Autorisez l’accès pour l’écran arrière et le bouton d’allumage.	Permite el acceso para la pantalla trasera y el botón de encendido.
+Écran arrière, bouton IA, volume et allumage	Pantalla trasera, botón de IA, volumen y encendido
+Écran arrière, volume et allumage	Pantalla trasera, volumen y encendido
+Bouton IA, volume et allumage	Botón de IA, volumen y encendido
+Boutons de volume et d’allumage	Botones de volumen y encendido
+Oui	Sí
+À tester	Por probar
+Non	No
+Fonds, horloges, éléments, panneaux et thèmes	Fondos, relojes, elementos, paneles y temas
+Un deuxième écran de {0} × {1} est détecté, mais l’app ne le gère pas encore. Envoyez le rapport pour aider.	Se ha detectado una segunda pantalla de {0} × {1}, pero la app aún no la admite. Envía el informe para ayudar.
+Téléphone pliable : son écran externe n’est pas encore géré.	Teléfono plegable: su pantalla externa aún no es compatible.
+Aucun écran arrière détecté	No se ha detectado ninguna pantalla trasera
+Bouton en plus	Botón adicional
+Appui simple, double, triple ou long	Pulsación simple, doble, triple o larga
+Certains modèles de cette marque ont un bouton en plus. Testez-le plus bas, puis envoyez le rapport.	Algunos modelos de esta marca tienen un botón adicional. Pruébalo más abajo y envía el informe.
+Aucun bouton en plus connu pour ce modèle	No se conoce ningún botón adicional en este modelo
+Boutons de volume	Botones de volumen
+Prêts : le service d’accessibilité est actif	Listos: el servicio de accesibilidad está activo
+Il faut activer le service d’accessibilité	Hay que activar el servicio de accesibilidad
+Bouton d’allumage	Botón de encendido
+Appui double ou triple	Pulsación doble o triple
+Appui double ou triple, avec Shizuku	Pulsación doble o triple, con Shizuku
+Tester une touche	Probar una tecla
+Aider à prendre en charge ce modèle	Ayudar a admitir este modelo
+Copier le rapport	Copiar el informe
+Copié. Collez-le dans un ticket sur GitHub ou envoyez-le au développeur.	Copiado. Pégalo en una incidencia de GitHub o envíaselo al desarrollador.
+Modèle, version d’Android, écrans et touches testées. Aucun numéro de série ni compte.	Modelo, versión de Android, pantallas y teclas probadas. Sin número de serie ni cuenta.
+Afficher toutes les options	Mostrar todas las opciones
+À utiliser si la détection se trompe. Une option absente de ce téléphone s’affichera sans fonctionner.	Úsalo si la detección se equivoca. Las opciones que este teléfono no tiene aparecerán, pero no funcionarán.
+Appuyez sur la touche à tester	Pulsa la tecla que quieres probar
+Voir quelle touche l’app reçoit	Ver qué tecla recibe la app
+Les touches gardent leur rôle normal. Le test s’arrête seul après 30 secondes.	Las teclas conservan su función normal. La prueba se detiene sola tras 30 segundos.
+Activez d’abord le service d’accessibilité ou Shizuku.	Activa primero el servicio de accesibilidad o Shizuku.
+Utile pour un bouton IA, photo ou raccourci que l’app ne connaît pas encore.	Útil para un botón de IA, cámara o acceso directo que la app aún no conoce.
+Rien ne s’affiche ? Le téléphone garde cette touche pour lui. Réessayez avec Shizuku.	¿No aparece nada? El teléfono se reserva esa tecla. Inténtalo de nuevo con Shizuku.
+Lancer le test	Iniciar la prueba
+Prêt	Listo
+Accessibilité à activer	Accesibilidad por activar
+Mon téléphone	Mi teléfono
+Ce qu’il permet, test des touches et rapport à copier	Lo que permite, prueba de teclas e informe para copiar
+Sur un Samsung, le double appui ouvre déjà l’appareil photo : changez-le dans Paramètres → Fonctions avancées → Bouton latéral.	En un Samsung, la doble pulsación ya abre la cámara: cámbialo en Ajustes → Funciones avanzadas → Botón lateral.
+Sur un Pixel, le double appui ouvre déjà l’appareil photo : désactivez-le dans Paramètres → Système → Gestes.	En un Pixel, la doble pulsación ya abre la cámara: desactívalo en Ajustes → Sistema → Gestos.
+Si votre téléphone lance déjà quelque chose au double appui, désactivez-le dans ses paramètres.	Si tu teléfono ya abre algo con la doble pulsación, desactívalo en sus ajustes.
+Android garde toujours l’action normale du bouton : l’écran s’allume ou s’éteint à chaque appui, et l’appui long ouvre le menu ou l’assistant. {0} Cinq appuis rapides peuvent déclencher l’appel d’urgence.	Android siempre conserva la acción normal del botón: la pantalla se enciende o se apaga con cada pulsación, y la pulsación larga abre el menú o el asistente. {0} Cinco pulsaciones rápidas pueden iniciar una llamada de emergencia.

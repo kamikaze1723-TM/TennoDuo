@@ -1521,3 +1521,47 @@ Choisir un fichier .json traduit	Übersetzte .json-Datei wählen
 Dans le fichier, remplacez le code et le nom de la langue, puis traduisez seulement le texte à droite de chaque « : ». Un texte manquant s’affiche en anglais. Avec le code d’une langue déjà présente, comme « es », le fichier corrige ses textes.	Ersetze in der Datei Code und Name der Sprache und übersetze dann nur den Text rechts von jedem „:“. Fehlende Texte erscheinen auf Englisch. Mit dem Code einer vorhandenen Sprache wie „es“ korrigiert die Datei deren Texte.
 Le fichier d’origine n’est pas touché. Vous pourrez l’importer à nouveau.	Die Originaldatei bleibt unverändert. Du kannst sie erneut importieren.
 {0} {1}	{1} {0}
+Autorisez l’accès pour l’écran arrière et le bouton d’allumage.	Erlaube den Zugriff für den Rückbildschirm und die Ein-/Aus-Taste.
+Écran arrière, bouton IA, volume et allumage	Rückbildschirm, KI-Taste, Lautstärke und Ein/Aus
+Écran arrière, volume et allumage	Rückbildschirm, Lautstärke und Ein/Aus
+Bouton IA, volume et allumage	KI-Taste, Lautstärke und Ein/Aus
+Boutons de volume et d’allumage	Lautstärke- und Ein-/Aus-Taste
+Oui	Ja
+À tester	Zu testen
+Non	Nein
+Fonds, horloges, éléments, panneaux et thèmes	Hintergründe, Uhren, Elemente, Bereiche und Designs
+Un deuxième écran de {0} × {1} est détecté, mais l’app ne le gère pas encore. Envoyez le rapport pour aider.	Ein zweiter Bildschirm mit {0} × {1} wurde gefunden, wird aber noch nicht unterstützt. Sende den Bericht, um zu helfen.
+Téléphone pliable : son écran externe n’est pas encore géré.	Faltbares Telefon: Der Außenbildschirm wird noch nicht unterstützt.
+Aucun écran arrière détecté	Kein Rückbildschirm gefunden
+Bouton en plus	Zusätzliche Taste
+Appui simple, double, triple ou long	Einfach, doppelt, dreifach oder lang drücken
+Certains modèles de cette marque ont un bouton en plus. Testez-le plus bas, puis envoyez le rapport.	Einige Modelle dieser Marke haben eine zusätzliche Taste. Teste sie unten und sende dann den Bericht.
+Aucun bouton en plus connu pour ce modèle	Keine zusätzliche Taste für dieses Modell bekannt
+Boutons de volume	Lautstärketasten
+Prêts : le service d’accessibilité est actif	Bereit: Der Bedienungshilfen-Dienst ist aktiv
+Il faut activer le service d’accessibilité	Der Bedienungshilfen-Dienst muss aktiviert werden
+Bouton d’allumage	Ein-/Aus-Taste
+Appui double ou triple	Doppelt oder dreifach drücken
+Appui double ou triple, avec Shizuku	Doppelt oder dreifach drücken, mit Shizuku
+Tester une touche	Taste testen
+Aider à prendre en charge ce modèle	Hilf, dieses Modell zu unterstützen
+Copier le rapport	Bericht kopieren
+Copié. Collez-le dans un ticket sur GitHub ou envoyez-le au développeur.	Kopiert. Füge ihn in ein GitHub-Issue ein oder sende ihn an den Entwickler.
+Modèle, version d’Android, écrans et touches testées. Aucun numéro de série ni compte.	Modell, Android-Version, Bildschirme und getestete Tasten. Keine Seriennummer und kein Konto.
+Afficher toutes les options	Alle Optionen anzeigen
+À utiliser si la détection se trompe. Une option absente de ce téléphone s’affichera sans fonctionner.	Nutze dies, wenn die Erkennung falsch liegt. Optionen, die diesem Telefon fehlen, erscheinen, funktionieren aber nicht.
+Appuyez sur la touche à tester	Drücke die Taste, die du testen möchtest
+Voir quelle touche l’app reçoit	Sehen, welche Taste die App empfängt
+Les touches gardent leur rôle normal. Le test s’arrête seul après 30 secondes.	Die Tasten behalten ihre normale Funktion. Der Test endet nach 30 Sekunden von selbst.
+Activez d’abord le service d’accessibilité ou Shizuku.	Aktiviere zuerst den Bedienungshilfen-Dienst oder Shizuku.
+Utile pour un bouton IA, photo ou raccourci que l’app ne connaît pas encore.	Nützlich für eine KI-, Kamera- oder Schnelltaste, die die App noch nicht kennt.
+Rien ne s’affiche ? Le téléphone garde cette touche pour lui. Réessayez avec Shizuku.	Es erscheint nichts? Das Telefon behält diese Taste für sich. Versuche es mit Shizuku erneut.
+Lancer le test	Test starten
+Prêt	Bereit
+Accessibilité à activer	Bedienungshilfe aktivieren
+Mon téléphone	Mein Telefon
+Ce qu’il permet, test des touches et rapport à copier	Was es kann, Tastentest und Bericht zum Kopieren
+Sur un Samsung, le double appui ouvre déjà l’appareil photo : changez-le dans Paramètres → Fonctions avancées → Bouton latéral.	Auf einem Samsung öffnet doppeltes Drücken bereits die Kamera: Ändere das unter Einstellungen → Erweiterte Funktionen → Seitentaste.
+Sur un Pixel, le double appui ouvre déjà l’appareil photo : désactivez-le dans Paramètres → Système → Gestes.	Auf einem Pixel öffnet doppeltes Drücken bereits die Kamera: Schalte es unter Einstellungen → System → Gesten aus.
+Si votre téléphone lance déjà quelque chose au double appui, désactivez-le dans ses paramètres.	Wenn dein Telefon beim doppelten Drücken schon etwas startet, schalte das in den Einstellungen aus.
+Android garde toujours l’action normale du bouton : l’écran s’allume ou s’éteint à chaque appui, et l’appui long ouvre le menu ou l’assistant. {0} Cinq appuis rapides peuvent déclencher l’appel d’urgence.	Android behält immer die normale Funktion der Taste: Der Bildschirm geht bei jedem Drücken an oder aus, und langes Drücken öffnet das Menü oder den Assistenten. {0} Fünfmaliges schnelles Drücken kann einen Notruf auslösen.

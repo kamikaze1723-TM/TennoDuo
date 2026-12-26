@@ -28,7 +28,7 @@ class GitHubUpdatesTest {
         val asset = release.getJSONArray("assets").getJSONObject(0)
         asset.put(
             "browser_download_url",
-            "https://github.com/another/repo/releases/download/v0.2.20/Xiaomi-Action-Remapper.apk")
+            "https://github.com/another/repo/releases/download/v0.2.20/TennoDuo.apk")
         assertNull(newerGitHubRelease(release, "0.2.19"))
         asset.put("browser_download_url", releaseApkUrl("0.2.20")).put("state", "new")
         assertNull(newerGitHubRelease(release, "0.2.19"))
@@ -73,11 +73,11 @@ class GitHubUpdatesTest {
                 JSONArray()
                     .put(
                         JSONObject()
-                            .put("name", "Xiaomi-Action-Remapper.apk")
+                            .put("name", "TennoDuo.apk")
                             .put("state", "uploaded")
                             .put("size", 3)
                             .put("digest", "sha256:$hash")
                             .put(
                                 "browser_download_url",
-                                "https://github.com/nezorflame/Xiaomi-Action-Remapper/releases/download/v$version/Xiaomi-Action-Remapper.apk")))
+                                "https://github.com/kamikaze1723-TM/TennoDuo/releases/download/v$version/TennoDuo.apk")))
 }
