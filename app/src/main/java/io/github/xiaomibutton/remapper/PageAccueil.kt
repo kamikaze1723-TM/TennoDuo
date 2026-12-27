@@ -46,8 +46,8 @@ internal fun PageAccueil(
         Text(
             when {
                 tel.boutonsSeuls -> if (vert) tr("Prêt") else tr("Accessibilité à activer")
-                vert -> tr("Shizuku prêt")
-                else -> tr("Shizuku à configurer")
+                vert -> if (status.autonome) tr("Accès prêt") else tr("Shizuku prêt")
+                else -> tr("Accès à configurer")
             },
             Modifier.clip(CircleShape)
                 .background(if (vert) c.primaryContainer else c.errorContainer)

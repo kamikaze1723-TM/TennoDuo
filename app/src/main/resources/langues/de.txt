@@ -1565,3 +1565,52 @@ Sur un Samsung, le double appui ouvre déjà l’appareil photo : changez-le dan
 Sur un Pixel, le double appui ouvre déjà l’appareil photo : désactivez-le dans Paramètres → Système → Gestes.	Auf einem Pixel öffnet doppeltes Drücken bereits die Kamera: Schalte es unter Einstellungen → System → Gesten aus.
 Si votre téléphone lance déjà quelque chose au double appui, désactivez-le dans ses paramètres.	Wenn dein Telefon beim doppelten Drücken schon etwas startet, schalte das in den Einstellungen aus.
 Android garde toujours l’action normale du bouton : l’écran s’allume ou s’éteint à chaque appui, et l’appui long ouvre le menu ou l’assistant. {0} Cinq appuis rapides peuvent déclencher l’appel d’urgence.	Android behält immer die normale Funktion der Taste: Der Bildschirm geht bei jedem Drücken an oder aus, und langes Drücken öffnet das Menü oder den Assistenten. {0} Fünfmaliges schnelles Drücken kann einen Notruf auslösen.
+Accès actif	Aktiver Zugriff
+Accès avancé	Erweiterter Zugriff
+Accès prêt	Zugriff bereit
+Accès à configurer	Zugriff einrichten
+Activation sans Shizuku	Aktivierung ohne Shizuku
+Activer sans Shizuku	Ohne Shizuku aktivieren
+Activez aussi « Débogage USB (paramètres de sécurité) » : sans lui, HyperOS bloque les actions.	Aktiviere auch „USB-Debugging (Sicherheitseinstellungen)“: Ohne diese Option blockiert HyperOS die Aktionen.
+Android a refusé de démarrer le service ({0}).	Android hat den Start des Dienstes verweigert ({0}).
+Android a refusé la recherche ({0}).	Android hat die Suche verweigert ({0}).
+Arrêter le service	Dienst beenden
+Association abandonnée après 5 minutes.	Kopplung nach 5 Minuten abgebrochen.
+Association impossible ({0}).	Kopplung fehlgeschlagen ({0}).
+Associer	Koppeln
+Avec Shizuku, ou par TennoDuo lui-même	Mit Shizuku oder durch TennoDuo selbst
+Code refusé. Rouvrez « Associer l’appareil avec un code » et recommencez.	Code abgelehnt. Öffne „Gerät über Kopplungscode koppeln“ erneut und versuche es noch einmal.
+Code à 6 chiffres	6-stelliger Code
+Commencer	Loslegen
+Connectez le téléphone à un Wi-Fi.	Verbinde das Telefon mit einem WLAN.
+Dans les options pour les développeurs, activez « Débogage USB » et « Débogage sans fil ». Options absentes ? Touchez sept fois la version du système dans « À propos du téléphone ».	Aktiviere in den Entwickleroptionen „USB-Debugging“ und „Debugging über WLAN“. Nicht vorhanden? Tippe unter „Über das Telefon“ siebenmal auf die Systemversion.
+Dans « Débogage sans fil », ouvrez « Associer l’appareil avec un code ». TennoDuo vous demandera le code dans une notification.	Öffne unter „Debugging über WLAN“ „Gerät über Kopplungscode koppeln“. TennoDuo fragt in einer Benachrichtigung nach dem Code.
+Donné par Shizuku. Pour vous en passer, arrêtez-le dans son app, puis revenez ici.	Von Shizuku gewährt. Um darauf zu verzichten, beende es in seiner App und komm dann hierher zurück.
+Donné par TennoDuo, sans Shizuku	Von TennoDuo gewährt, ohne Shizuku
+Donné par TennoDuo, sans Shizuku. À redémarrer après chaque redémarrage du téléphone.	Von TennoDuo gewährt, ohne Shizuku. Nach jedem Neustart des Telefons erneut starten.
+Débogage sans fil introuvable. Vérifiez qu’il est activé et que le Wi-Fi est connecté.	Debugging über WLAN nicht gefunden. Prüfe, ob es aktiviert und das WLAN verbunden ist.
+Démarrage du service…	Dienst wird gestartet …
+Démarrer	Starten
+Entrer le code	Code eingeben
+Entrez le code à 6 chiffres affiché par Android	Gib den 6-stelligen Code ein, den Android anzeigt
+Laissez cette fenêtre ouverte et tapez le code dans la notification de TennoDuo.	Lass dieses Fenster offen und gib den Code in der Benachrichtigung von TennoDuo ein.
+Le code compte 6 chiffres. Réessayez.	Der Code hat 6 Ziffern. Versuche es noch einmal.
+Le service n’a pas démarré ({0}).	Der Dienst wurde nicht gestartet ({0}).
+Le service n’a pas répondu. Le détail est dans Réglages → Diagnostic → journal.	Der Dienst hat nicht geantwortet. Details unter Einstellungen → Diagnose → Protokoll.
+Le téléphone ne reconnaît plus TennoDuo. Refaites l’association.	Das Telefon erkennt TennoDuo nicht mehr. Kopple es erneut.
+L’écran arrière et certains boutons demandent plus d’accès qu’une app normale. Shizuku peut les donner, ou TennoDuo tout seul.	Der hintere Bildschirm und einige Tasten brauchen mehr Zugriff als eine normale App. Shizuku kann ihn gewähren oder TennoDuo selbst.
+Ouvrez TennoDuo pour démarrer son service	Öffne TennoDuo, um seinen Dienst zu starten
+Ouvrez « Associer l’appareil avec un code »	Öffne „Gerät über Kopplungscode koppeln“
+Ouvrir les options	Optionen öffnen
+Pas de champ dans la notification ? Choisissez le style de notification « Android » dans les réglages, ou ouvrez TennoDuo en fenêtre flottante pour y taper le code.	Kein Eingabefeld in der Benachrichtigung? Wähle in den Einstellungen den Benachrichtigungsstil „Android“ oder öffne TennoDuo in einem schwebenden Fenster und gib den Code dort ein.
+Refaire l’association	Erneut koppeln
+Se passer de Shizuku demande Android 16 ou plus récent.	Ohne Shizuku geht es erst ab Android 16.
+Service TennoDuo arrêté	TennoDuo-Dienst beendet
+Service TennoDuo connecté	TennoDuo-Dienst verbunden
+Service TennoDuo démarré	TennoDuo-Dienst gestartet
+TennoDuo associé au débogage sans fil	TennoDuo mit Debugging über WLAN gekoppelt
+TennoDuo est activé, sans Shizuku.	TennoDuo ist aktiviert, ohne Shizuku.
+TennoDuo est déjà associé. Activez le débogage sans fil, en Wi-Fi, puis touchez « Démarrer ».	TennoDuo ist bereits gekoppelt. Aktiviere im WLAN das Debugging über WLAN und tippe dann auf „Starten“.
+Touchez « Commencer », puis « Débogage sans fil » et « Associer l’appareil avec un code ».	Tippe auf „Loslegen“, dann auf „Debugging über WLAN“ und „Gerät über Kopplungscode koppeln“.
+Vérification du code…	Code wird geprüft …
+À faire une seule fois, en deux minutes.	Nur einmal nötig, dauert zwei Minuten.

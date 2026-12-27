@@ -2,7 +2,7 @@
 
 <p align="center">
   Personnalisez l’écran arrière et les boutons des Xiaomi 17 Pro et 18 Pro.<br>
-  Avec Shizuku, sans root.
+  Avec ou sans Shizuku, sans root.
 </p>
 
 <p align="center">
@@ -50,7 +50,17 @@ L’app détecte ce que le téléphone possède et n’affiche que les options u
 3. Ouvrez TennoDuo et autorisez Shizuku.
 4. Pour les boutons de volume et d’allumage, activez TennoDuo dans l’accessibilité : **Réglages → Autorisations → Service d’accessibilité**. Si l’option est grisée : Infos sur l’app → ⋮ → **Autoriser les paramètres restreints**.
 
-Après un redémarrage du téléphone, relancez Shizuku. N’utilisez pas TennoDuo et Xiaomi Action Remapper en même temps : les deux se disputeraient le bouton IA et l’écran arrière.
+### Sans Shizuku (Android 16 ou plus récent)
+
+TennoDuo peut démarrer lui-même son service, par le débogage sans fil du téléphone. Si Shizuku tourne déjà, l’app continue de l’utiliser.
+
+1. Connectez-vous à un Wi-Fi, puis activez **Débogage USB** et **Débogage sans fil** dans les options pour les développeurs. Sur Xiaomi, activez aussi **Débogage USB (paramètres de sécurité)**.
+2. Dans TennoDuo : **Activer sans Shizuku → Commencer**.
+3. Ouvrez **Débogage sans fil → Associer l’appareil avec un code** et tapez le code dans la notification de TennoDuo, sans fermer la fenêtre.
+
+L’association se fait une seule fois. Le service n’accepte que TennoDuo et ne se connecte qu’au téléphone lui-même.
+
+Après un redémarrage du téléphone, relancez Shizuku, ou touchez **Démarrer** dans TennoDuo avec le débogage sans fil activé. N’utilisez pas TennoDuo et Xiaomi Action Remapper en même temps : les deux se disputeraient le bouton IA et l’écran arrière.
 
 Avant de désinstaller, ramenez toute app affichée à l’arrière et remettez la durée d’éclairage sur « Par défaut » pour rendre ses réglages à Xiaomi.
 

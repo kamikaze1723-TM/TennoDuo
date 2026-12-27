@@ -1565,3 +1565,52 @@ Sur un Samsung, le double appui ouvre déjà l’appareil photo : changez-le dan
 Sur un Pixel, le double appui ouvre déjà l’appareil photo : désactivez-le dans Paramètres → Système → Gestes.	En un Pixel, la doble pulsación ya abre la cámara: desactívalo en Ajustes → Sistema → Gestos.
 Si votre téléphone lance déjà quelque chose au double appui, désactivez-le dans ses paramètres.	Si tu teléfono ya abre algo con la doble pulsación, desactívalo en sus ajustes.
 Android garde toujours l’action normale du bouton : l’écran s’allume ou s’éteint à chaque appui, et l’appui long ouvre le menu ou l’assistant. {0} Cinq appuis rapides peuvent déclencher l’appel d’urgence.	Android siempre conserva la acción normal del botón: la pantalla se enciende o se apaga con cada pulsación, y la pulsación larga abre el menú o el asistente. {0} Cinco pulsaciones rápidas pueden iniciar una llamada de emergencia.
+Accès actif	Acceso activo
+Accès avancé	Acceso avanzado
+Accès prêt	Acceso listo
+Accès à configurer	Acceso por configurar
+Activation sans Shizuku	Activación sin Shizuku
+Activer sans Shizuku	Activar sin Shizuku
+Activez aussi « Débogage USB (paramètres de sécurité) » : sans lui, HyperOS bloque les actions.	Activa también «Depuración USB (Ajustes de seguridad)»: sin ella, HyperOS bloquea las acciones.
+Android a refusé de démarrer le service ({0}).	Android no permitió iniciar el servicio ({0}).
+Android a refusé la recherche ({0}).	Android no permitió la búsqueda ({0}).
+Arrêter le service	Detener el servicio
+Association abandonnée après 5 minutes.	Vinculación cancelada tras 5 minutos.
+Association impossible ({0}).	No se pudo vincular ({0}).
+Associer	Vincular
+Avec Shizuku, ou par TennoDuo lui-même	Con Shizuku o con el propio TennoDuo
+Code refusé. Rouvrez « Associer l’appareil avec un code » et recommencez.	Código rechazado. Vuelve a abrir «Vincular dispositivo con código» e inténtalo de nuevo.
+Code à 6 chiffres	Código de 6 cifras
+Commencer	Empezar
+Connectez le téléphone à un Wi-Fi.	Conecta el teléfono a una red Wi-Fi.
+Dans les options pour les développeurs, activez « Débogage USB » et « Débogage sans fil ». Options absentes ? Touchez sept fois la version du système dans « À propos du téléphone ».	En Opciones para desarrolladores, activa «Depuración por USB» y «Depuración inalámbrica». ¿No aparecen? Toca siete veces la versión del sistema en «Información del teléfono».
+Dans « Débogage sans fil », ouvrez « Associer l’appareil avec un code ». TennoDuo vous demandera le code dans une notification.	En «Depuración inalámbrica», abre «Vincular dispositivo con código». TennoDuo te pedirá el código en una notificación.
+Donné par Shizuku. Pour vous en passer, arrêtez-le dans son app, puis revenez ici.	Lo da Shizuku. Para prescindir de él, detenlo en su app y vuelve aquí.
+Donné par TennoDuo, sans Shizuku	Lo da TennoDuo, sin Shizuku
+Donné par TennoDuo, sans Shizuku. À redémarrer après chaque redémarrage du téléphone.	Lo da TennoDuo, sin Shizuku. Hay que iniciarlo de nuevo cada vez que se reinicia el teléfono.
+Débogage sans fil introuvable. Vérifiez qu’il est activé et que le Wi-Fi est connecté.	No se encontró la depuración inalámbrica. Comprueba que está activada y que hay conexión Wi-Fi.
+Démarrage du service…	Iniciando el servicio…
+Démarrer	Iniciar
+Entrer le code	Introducir el código
+Entrez le code à 6 chiffres affiché par Android	Introduce el código de 6 cifras que muestra Android
+Laissez cette fenêtre ouverte et tapez le code dans la notification de TennoDuo.	Deja esa ventana abierta y escribe el código en la notificación de TennoDuo.
+Le code compte 6 chiffres. Réessayez.	El código tiene 6 cifras. Inténtalo de nuevo.
+Le service n’a pas démarré ({0}).	El servicio no se inició ({0}).
+Le service n’a pas répondu. Le détail est dans Réglages → Diagnostic → journal.	El servicio no respondió. Los detalles están en Ajustes → Diagnóstico → registro.
+Le téléphone ne reconnaît plus TennoDuo. Refaites l’association.	El teléfono ya no reconoce a TennoDuo. Vuelve a vincularlo.
+L’écran arrière et certains boutons demandent plus d’accès qu’une app normale. Shizuku peut les donner, ou TennoDuo tout seul.	La pantalla trasera y algunos botones necesitan más acceso que una app normal. Puede darlo Shizuku o el propio TennoDuo.
+Ouvrez TennoDuo pour démarrer son service	Abre TennoDuo para iniciar su servicio
+Ouvrez « Associer l’appareil avec un code »	Abre «Vincular dispositivo con código»
+Ouvrir les options	Abrir las opciones
+Pas de champ dans la notification ? Choisissez le style de notification « Android » dans les réglages, ou ouvrez TennoDuo en fenêtre flottante pour y taper le code.	¿No hay campo en la notificación? Elige el estilo de notificaciones «Android» en los ajustes, o abre TennoDuo en una ventana flotante y escribe allí el código.
+Refaire l’association	Vincular de nuevo
+Se passer de Shizuku demande Android 16 ou plus récent.	Prescindir de Shizuku requiere Android 16 o posterior.
+Service TennoDuo arrêté	Servicio de TennoDuo detenido
+Service TennoDuo connecté	Servicio de TennoDuo conectado
+Service TennoDuo démarré	Servicio de TennoDuo iniciado
+TennoDuo associé au débogage sans fil	TennoDuo vinculado a la depuración inalámbrica
+TennoDuo est activé, sans Shizuku.	TennoDuo está activado, sin Shizuku.
+TennoDuo est déjà associé. Activez le débogage sans fil, en Wi-Fi, puis touchez « Démarrer ».	TennoDuo ya está vinculado. Activa la depuración inalámbrica, con Wi-Fi, y toca «Iniciar».
+Touchez « Commencer », puis « Débogage sans fil » et « Associer l’appareil avec un code ».	Toca «Empezar», luego «Depuración inalámbrica» y «Vincular dispositivo con código».
+Vérification du code…	Comprobando el código…
+À faire une seule fois, en deux minutes.	Solo hay que hacerlo una vez; son dos minutos.

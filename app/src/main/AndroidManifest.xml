@@ -226,7 +226,7 @@
                 android:value="true" />
         </service>
 
-        <provider android:name="rikka.shizuku.ShizukuProvider"
+        <provider android:name=".autonome.FournisseurTenno"
             android:authorities="${applicationId}.shizuku"
             android:enabled="true"
             android:exported="true"
@@ -236,6 +236,11 @@
             android:foregroundServiceType="specialUse">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
                 android:value="User-enabled physical AI button remapping with an emergency stop and a leased Shizuku input helper" />
+        </service>
+        <service android:name=".autonome.AssociationService" android:exported="false"
+            android:foregroundServiceType="specialUse">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Guides the user-started pairing with this phone's own wireless debugging while they read the code in Android settings" />
         </service>
         <service
             android:name=".runtime.StartupRecoveryService"

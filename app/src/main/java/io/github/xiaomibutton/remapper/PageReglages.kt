@@ -28,11 +28,12 @@ import kotlinx.coroutines.withContext
 
 internal enum class Rubrique(private val titreFr: String, private val resumeFr: String, val icone: Int) {
     TELEPHONE("Mon téléphone", "Ce qu’il permet, test des touches et rapport à copier", R.drawable.action_smartphone),
+    ACCES("Accès avancé", "Avec Shizuku, ou par TennoDuo lui-même", R.drawable.action_lock),
     APPARENCE("Apparence", "Couleur, mode sombre, arrondis, taille du texte", R.drawable.action_brightness_auto),
     LANGUE("Langue", "Choisir une langue ou en ajouter une", R.drawable.action_message),
     GESTES("Bouton IA", "Délais, conditions et profils par app", R.drawable.action_touch_app),
     DEMARRAGE("Démarrage", "Reprendre les fonctions après un redémarrage", R.drawable.action_replay),
-    AUTORISATIONS("Autorisations", "Accessibilité, notifications, Ne pas déranger", R.drawable.action_lock),
+    AUTORISATIONS("Autorisations", "Accessibilité, notifications, Ne pas déranger", R.drawable.action_notifications),
     SAUVEGARDE("Sauvegarde", "Exporter, importer ou réinitialiser", R.drawable.action_content_paste),
     DIAGNOSTIC("Diagnostic", "État des boutons, de l’écran arrière et journal", R.drawable.action_info);
 
@@ -81,6 +82,7 @@ internal fun PageReglages(
     }
     when (ouverte) {
         Rubrique.TELEPHONE -> PageTelephone(status, version)
+        Rubrique.ACCES -> PageAcces(status, launchSystem)
         Rubrique.APPARENCE -> ReglagesApparence()
         Rubrique.LANGUE -> ReglagesLangue()
         Rubrique.GESTES -> {

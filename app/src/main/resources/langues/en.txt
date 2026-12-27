@@ -1565,3 +1565,52 @@ Sur un Samsung, le double appui ouvre déjà l’appareil photo : changez-le dan
 Sur un Pixel, le double appui ouvre déjà l’appareil photo : désactivez-le dans Paramètres → Système → Gestes.	On a Pixel, a double press already opens the camera: turn it off in Settings → System → Gestures.
 Si votre téléphone lance déjà quelque chose au double appui, désactivez-le dans ses paramètres.	If your phone already launches something on a double press, turn that off in its settings.
 Android garde toujours l’action normale du bouton : l’écran s’allume ou s’éteint à chaque appui, et l’appui long ouvre le menu ou l’assistant. {0} Cinq appuis rapides peuvent déclencher l’appel d’urgence.	Android always keeps the button’s normal action: the screen turns on or off with each press, and a long press opens the menu or the assistant. {0} Five quick presses can start an emergency call.
+Accès actif	Active access
+Accès avancé	Advanced access
+Accès prêt	Access ready
+Accès à configurer	Access to set up
+Activation sans Shizuku	Setup without Shizuku
+Activer sans Shizuku	Turn on without Shizuku
+Activez aussi « Débogage USB (paramètres de sécurité) » : sans lui, HyperOS bloque les actions.	Also turn on “USB debugging (Security settings)”: without it, HyperOS blocks the actions.
+Android a refusé de démarrer le service ({0}).	Android refused to start the service ({0}).
+Android a refusé la recherche ({0}).	Android refused the search ({0}).
+Arrêter le service	Stop the service
+Association abandonnée après 5 minutes.	Pairing cancelled after 5 minutes.
+Association impossible ({0}).	Pairing failed ({0}).
+Associer	Pair
+Avec Shizuku, ou par TennoDuo lui-même	With Shizuku, or by TennoDuo itself
+Code refusé. Rouvrez « Associer l’appareil avec un code » et recommencez.	Code rejected. Open “Pair device with pairing code” again and retry.
+Code à 6 chiffres	6-digit code
+Commencer	Get started
+Connectez le téléphone à un Wi-Fi.	Connect the phone to Wi-Fi.
+Dans les options pour les développeurs, activez « Débogage USB » et « Débogage sans fil ». Options absentes ? Touchez sept fois la version du système dans « À propos du téléphone ».	In Developer options, turn on “USB debugging” and “Wireless debugging”. No such options? Tap the system version seven times in “About phone”.
+Dans « Débogage sans fil », ouvrez « Associer l’appareil avec un code ». TennoDuo vous demandera le code dans une notification.	In “Wireless debugging”, open “Pair device with pairing code”. TennoDuo will ask for the code in a notification.
+Donné par Shizuku. Pour vous en passer, arrêtez-le dans son app, puis revenez ici.	Granted by Shizuku. To do without it, stop it in its app, then come back here.
+Donné par TennoDuo, sans Shizuku	Granted by TennoDuo, without Shizuku
+Donné par TennoDuo, sans Shizuku. À redémarrer après chaque redémarrage du téléphone.	Granted by TennoDuo, without Shizuku. Start it again after each phone restart.
+Débogage sans fil introuvable. Vérifiez qu’il est activé et que le Wi-Fi est connecté.	Wireless debugging not found. Check that it is on and that Wi-Fi is connected.
+Démarrage du service…	Starting the service…
+Démarrer	Start
+Entrer le code	Enter the code
+Entrez le code à 6 chiffres affiché par Android	Enter the 6-digit code shown by Android
+Laissez cette fenêtre ouverte et tapez le code dans la notification de TennoDuo.	Leave that window open and type the code in the TennoDuo notification.
+Le code compte 6 chiffres. Réessayez.	The code has 6 digits. Try again.
+Le service n’a pas démarré ({0}).	The service did not start ({0}).
+Le service n’a pas répondu. Le détail est dans Réglages → Diagnostic → journal.	The service did not answer. Details are in Settings → Diagnostics → log.
+Le téléphone ne reconnaît plus TennoDuo. Refaites l’association.	The phone no longer recognizes TennoDuo. Pair it again.
+L’écran arrière et certains boutons demandent plus d’accès qu’une app normale. Shizuku peut les donner, ou TennoDuo tout seul.	The rear screen and some buttons need more access than a normal app has. Shizuku can grant it, or TennoDuo on its own.
+Ouvrez TennoDuo pour démarrer son service	Open TennoDuo to start its service
+Ouvrez « Associer l’appareil avec un code »	Open “Pair device with pairing code”
+Ouvrir les options	Open the options
+Pas de champ dans la notification ? Choisissez le style de notification « Android » dans les réglages, ou ouvrez TennoDuo en fenêtre flottante pour y taper le code.	No text field in the notification? Pick the “Android” notification style in the settings, or open TennoDuo in a floating window and type the code there.
+Refaire l’association	Pair again
+Se passer de Shizuku demande Android 16 ou plus récent.	Going without Shizuku requires Android 16 or newer.
+Service TennoDuo arrêté	TennoDuo service stopped
+Service TennoDuo connecté	TennoDuo service connected
+Service TennoDuo démarré	TennoDuo service started
+TennoDuo associé au débogage sans fil	TennoDuo paired with wireless debugging
+TennoDuo est activé, sans Shizuku.	TennoDuo is on, without Shizuku.
+TennoDuo est déjà associé. Activez le débogage sans fil, en Wi-Fi, puis touchez « Démarrer ».	TennoDuo is already paired. Turn on wireless debugging, on Wi-Fi, then tap “Start”.
+Touchez « Commencer », puis « Débogage sans fil » et « Associer l’appareil avec un code ».	Tap “Get started”, then “Wireless debugging” and “Pair device with pairing code”.
+Vérification du code…	Checking the code…
+À faire une seule fois, en deux minutes.	Do this once. It takes two minutes.

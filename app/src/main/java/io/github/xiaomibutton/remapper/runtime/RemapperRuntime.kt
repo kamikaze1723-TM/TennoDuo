@@ -19,6 +19,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.getAndUpdate
 import kotlinx.coroutines.launch
+import io.github.xiaomibutton.remapper.autonome.Autonome
 import rikka.shizuku.Shizuku
 
 data class ButtonEvent(val value: Int, val timeMs: Long, val wallTimeMs: Long)
@@ -27,6 +28,8 @@ data class RuntimeStatus(
     val shizukuInstalled: Boolean = false,
     val shizukuRunning: Boolean = false,
     val shizukuAuthorized: Boolean = false,
+    /** L’accès vient du service de TennoDuo, pas de Shizuku. */
+    val autonome: Boolean = false,
     val shizukuPermissionPending: Boolean = false,
     val accessibilityConnected: Boolean = false,
     val uiActionsEnabled: Boolean = false,
@@ -102,13 +105,15 @@ object RemapperRuntime {
         if (previous.shizukuInstalled != installed || previous.shizukuRunning != running ||
             previous.shizukuAuthorized != authorized) {
             AppLog.add(LogArea.SHIZUKU, when {
+                authorized && Autonome.relie -> tr("Service TennoDuo connecté")
                 authorized -> tr("Connecté et autorisé")
                 running -> tr("Connecté · autorisation requise")
                 installed -> tr("Installé et déconnecté")
                 else -> tr("Déconnecté")
             })
         }
-        change { it.copy(shizukuInstalled = installed, shizukuRunning = running, shizukuAuthorized = authorized) }
+        change { it.copy(shizukuInstalled = installed, shizukuRunning = running, shizukuAuthorized = authorized,
+            autonome = running && Autonome.relie) }
     }
 
     fun uiResumed(context: Context) {

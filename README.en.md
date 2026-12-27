@@ -2,7 +2,7 @@
 
 <p align="center">
   Customize the back screen and buttons of the Xiaomi 17 Pro and 18 Pro.<br>
-  Powered by Shizuku, no root.
+  With or without Shizuku, no root.
 </p>
 
 <p align="center">
@@ -49,7 +49,17 @@ The app detects what the phone has and only shows useful options: **Settings →
 3. Open TennoDuo and allow Shizuku.
 4. For the volume and power buttons, turn on TennoDuo in accessibility: **Settings → Permissions → Accessibility service**. If it is grayed out: App info → ⋮ → **Allow restricted settings**.
 
-Start Shizuku again after restarting the phone. Do not run TennoDuo and Xiaomi Action Remapper together. Before uninstalling, bring back any app from the back screen and set **Stays lit for** to **As set**.
+### Without Shizuku (Android 16 or newer)
+
+TennoDuo can start its own service through the phone's wireless debugging. If Shizuku is already running, the app keeps using it.
+
+1. Connect to Wi-Fi, then turn on **USB debugging** and **Wireless debugging** in Developer options. On Xiaomi, also turn on **USB debugging (Security settings)**.
+2. In TennoDuo: **Turn on without Shizuku → Get started**.
+3. Open **Wireless debugging → Pair device with pairing code** and type the code in the TennoDuo notification, without closing the window.
+
+You only pair once. The service only accepts TennoDuo and only connects to the phone itself.
+
+After restarting the phone, start Shizuku again, or tap **Start** in TennoDuo with wireless debugging on. Do not run TennoDuo and Xiaomi Action Remapper together. Before uninstalling, bring back any app from the back screen and set **Stays lit for** to **As set**.
 
 ## Privacy
 

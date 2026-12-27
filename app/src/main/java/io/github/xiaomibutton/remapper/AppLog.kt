@@ -25,6 +25,7 @@ class RemapperApplication : Application() {
         AppLog.initialize(this)
         PacksLangue.preparer(this)
         Apparence.charger(this)
+        io.github.xiaomibutton.remapper.autonome.Autonome.charger(this)
         val version = packageManager.getPackageInfo(packageName, 0).versionName
         AppLog.add(LogArea.APP, tr("App démarrée · {0} · {1} · Android {2}", version.orEmpty(), Build.MODEL, Build.VERSION.RELEASE))
     }

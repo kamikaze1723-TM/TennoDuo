@@ -14,6 +14,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -24,6 +25,8 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import io.github.xiaomibutton.remapper.runtime.RemapperRuntime
+import io.github.xiaomibutton.remapper.autonome.Autonome
+import io.github.xiaomibutton.remapper.autonome.Etape
 import io.github.xiaomibutton.remapper.runtime.RuntimeStatus
 import io.github.xiaomibutton.remapper.backscreen.RearScreenActivity
 import io.github.xiaomibutton.remapper.backscreen.core.isRearScreenPlatform
@@ -139,6 +142,10 @@ internal fun ShizukuSetup(status: RuntimeStatus, launchSystem: (Intent) -> Unit)
         Detection.lire(context).boutonIa -> tr("Autorisez l’accès pour que l’app puisse lire le bouton IA.")
         else -> tr("Autorisez l’accès pour l’écran arrière et le bouton d’allumage.")
     }
+    val etatAutonome by Autonome.etat.collectAsState()
+    val sansShizuku = Autonome.possible && !status.shizukuRunning
+    var demande by rememberSaveable { mutableStateOf(false) }
+    val deplie = demande || etatAutonome.associe || etatAutonome.etape != Etape.REPOS
     Panel(color = colors.surfaceContainerLow) {
         SettingRow(tr("Configuration de Shizuku"), instruction, mark = Mark.LINK)
         FlowRow(
@@ -157,11 +164,15 @@ internal fun ShizukuSetup(status: RuntimeStatus, launchSystem: (Intent) -> Unit)
                 }
             }
         }
+        if (sansShizuku && !deplie) TextButton({ demande = true }, Modifier.padding(start = 8.dp, bottom = 10.dp).heightIn(min = 48.dp)) {
+            Text(tr("Activer sans Shizuku"))
+        }
         val diagnostic = status.diagnostics
         if (diagnostic.isNotBlank() && status.shizukuRunning && !status.shizukuPermissionPending) {
             SelectionContainer { QuietText(diagnostic, Modifier.padding(start = 16.dp, end = 16.dp, bottom = 14.dp)) }
         }
     }
+    if (sansShizuku && deplie) CarteAutonome(launchSystem)
 }
 
 @Composable
@@ -174,7 +185,8 @@ internal fun Diagnostics(status: RuntimeStatus, launchSystem: (Intent) -> Unit, 
     }
     if (!showsButton) {
         Panel {
-            SettingRow("Shizuku", when {
+            SettingRow(if (status.autonome) tr("Accès avancé") else "Shizuku", when {
+                status.autonome -> tr("Donné par TennoDuo, sans Shizuku")
                 status.shizukuAuthorized -> tr("Autorisé")
                 status.shizukuRunning -> tr("Démarré · autorisez l’accès dans Écran arrière")
                 else -> tr("Déconnecté")
@@ -183,7 +195,7 @@ internal fun Diagnostics(status: RuntimeStatus, launchSystem: (Intent) -> Unit, 
     } else if (!status.shizukuAuthorized) ShizukuSetup(status, launchSystem)
     else {
         Panel(color = colors.surfaceContainerLow) {
-            SettingRow(tr("Connexion d’entrée"), tr("Shizuku autorisé"), mark = Mark.LINK)
+            SettingRow(tr("Connexion d’entrée"), if (status.autonome) tr("Donné par TennoDuo, sans Shizuku") else tr("Shizuku autorisé"), mark = Mark.LINK)
             RowDivider(start = 68)
             SettingRow(tr("État du bouton"), when {
                 status.running -> tr("Personnalisation active")

@@ -22,6 +22,7 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import io.github.xiaomibutton.remapper.autonome.Autonome
 import rikka.shizuku.Shizuku
 
 /**
@@ -68,7 +69,8 @@ class StartupRecoveryService : Service() {
             }
             RemapperRuntime.refresh(this)
             if (!RemapperRuntime.status.value.shizukuAuthorized) {
-                foreground(tr("En attente de Shizuku · ouvrez-le pour terminer le démarrage"))
+                foreground(if (Autonome.etat.value.associe) tr("Ouvrez TennoDuo pour démarrer son service")
+                    else tr("En attente de Shizuku · ouvrez-le pour terminer le démarrage"))
                 return
             }
             AppLog.add(LogArea.BUTTON, tr("Shizuku prêt · reprise de la personnalisation du bouton"))
